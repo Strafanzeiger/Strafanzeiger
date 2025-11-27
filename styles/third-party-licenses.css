@@ -1,0 +1,210 @@
+body {
+  font-family: Arial, sans-serif;
+
+  line-height: 1.6;
+
+  margin: 0;
+
+  padding: 0;
+
+  background-color: #f9f9f9;
+
+  color: #333;
+}
+
+.licenses-container {
+  display: flex;
+
+  height: 100vh;
+}
+
+.licenses-content {
+  flex: 1;
+
+  padding: 20px 40px;
+
+  overflow-y: auto;
+
+  max-width: 1200px;
+
+  margin: 0 auto;
+}
+
+h1 {
+  font-size: 2em;
+
+  color: #0056b3;
+
+  margin-bottom: 20px;
+}
+
+h2 {
+  font-size: 1.5em;
+
+  color: #0056b3;
+
+  margin-top: 30px;
+
+  margin-bottom: 15px;
+}
+
+h3 {
+  font-size: 1.2em;
+
+  color: #333;
+
+  margin-top: 20px;
+
+  margin-bottom: 10px;
+}
+
+p {
+  margin: 5px 0;
+}
+
+a {
+  color: #0056b3;
+
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+hr {
+  border: 0;
+
+  border-top: 1px solid #ddd;
+
+  margin: 20px 0;
+}
+
+.license-overview-table {
+  width: 100%;
+
+  max-width: 600px;
+
+  border-collapse: collapse;
+
+  margin: 20px 0;
+
+  background-color: #fff;
+}
+
+.license-overview-table th,
+.license-overview-table td {
+  border: 1px solid #ddd;
+
+  padding: 12px 15px;
+
+  text-align: left;
+}
+
+.license-overview-table th {
+  background-color: #0056b3;
+
+  color: white;
+
+  font-weight: bold;
+}
+
+.license-overview-table tbody tr:nth-child(even) {
+  background-color: #f2f2f2;
+}
+
+.license-overview-table tbody tr:hover {
+  background-color: #e6f2ff;
+}
+
+.license-entry {
+  background-color: #fff;
+
+  padding: 20px;
+
+  margin: 20px 0;
+
+  border-radius: 5px;
+
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.license-entry h3 {
+  margin-top: 0;
+
+  color: #0056b3;
+}
+
+details {
+  margin-top: 15px;
+}
+
+details summary {
+  cursor: pointer;
+
+  font-weight: bold;
+
+  color: #0056b3;
+
+  padding: 10px;
+
+  background-color: #f4f4f4;
+
+  border-radius: 4px;
+
+  user-select: none;
+}
+
+details summary:hover {
+  background-color: #e6f2ff;
+}
+
+.license-text {
+  background-color: #f4f4f4;
+
+  padding: 15px;
+
+  border-radius: 5px;
+
+  overflow-x: auto;
+
+  white-space: pre-wrap;
+
+  word-wrap: break-word;
+
+  font-size: 0.9em;
+
+  margin-top: 10px;
+
+  border: 1px solid #ddd;
+}
+
+.warning {
+  color: #856404;
+
+  background-color: #fff3cd;
+
+  padding: 10px;
+
+  border-radius: 4px;
+
+  border: 1px solid #ffeaa7;
+}
+
+@media (max-width: 768px) {
+  .licenses-content {
+    padding: 15px 20px;
+  }
+
+  h1 {
+    font-size: 1.5em;
+  }
+
+  h2 {
+    font-size: 1.2em;
+  }
+
+  h3 {
+    font-size: 1em;
+  }
+}

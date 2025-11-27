@@ -1,0 +1,50 @@
+
+# Build outputs
+build/
+.plasmo/
+.parcel-cache/
+
+# Dependencies
+node_modules/
+
+# Environment & secrets
+.env
+.env.local
+*.pem
+*.key
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE & editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Logs
+*.log
+npm-debug.log*
+pnpm-debug.log*
+
+# Testing & coverage
+coverage/
+.nyc_output/
+
+# Temporary files
+*.tmp
+*.temp
+.cache/
+licenses.json
+
+# Package manager
+.pnpm-store/
+
+# Extension development
+*.crx
+*.pem
+*.zip
+web-ext-artifacts/

@@ -1,0 +1,79 @@
+{
+  "name": "strafanzeiger",
+  "packageManager": "pnpm@9.12.1",
+  "displayName": "Strafanzeiger",
+  "version": "0.1.0",
+  "description": "extension to combat online harassment on Twitter/X",
+  "author": "strafanzeiger contributors",
+  "scripts": {
+    "generate-licenses": "pnpm licenses list --json | node scripts/generate-licenses.js",
+    "clean": "node scripts/clean.mjs",
+    "dev:clean": "pnpm clean && pnpm dev",
+    "build:clean": "pnpm clean && pnpm build",
+    "dev": "pnpm generate-licenses && plasmo dev",
+    "build": "pnpm generate-licenses && plasmo build --target=chrome-mv3",
+    "package": "pnpm generate-licenses && plasmo package",
+    "lint": "eslint . && prettier --check .",
+    "fix": "eslint . --fix && prettier --write .",
+    "fmt": "prettier --write .",
+    "check": "pnpm clean && pnpm generate-licenses && pnpm lint",
+    "release": "pnpm check && pnpm build && pnpm package"
+  },
+  "dependencies": {
+    "jszip": "3.10.1",
+    "plasmo": "0.89.3",
+    "react": "18.2.0",
+    "react-dom": "18.2.0"
+  },
+  "devDependencies": {
+    "@ianvs/prettier-plugin-sort-imports": "4.1.1",
+    "eslint": "8.57.0",
+    "eslint-config-prettier": "9.1.0",
+    "eslint-plugin-import": "2.29.1",
+    "eslint-plugin-jsdoc": "46.9.1",
+    "eslint-plugin-promise": "6.1.1",
+    "prettier": "3.2.4",
+    "rimraf": "^6.0.0"
+  },
+  "manifest": {
+    "host_permissions": [
+      "<all_urls>",
+      "https://api.perplexity.ai/*",
+      "https://api.openai.com/*",
+      "https://www.timeapi.io/*",
+      "https://x.com/*"
+    ],
+    "permissions": [
+      "sidePanel",
+      "activeTab",
+      "tabs",
+      "scripting",
+      "storage",
+      "unlimitedStorage",
+      "offscreen",
+      "downloads"
+    ],
+    "action": {
+      "default_title": "Click to open panel"
+    },
+    "side_panel": {
+      "default_path": "sidepanel.html"
+    },
+    "web_accessible_resources": [
+      {
+        "resources": [
+          "tabs/anzeigen-neu-generieren.html",
+          "tabs/uber-strafanzeiger.html",
+          "tabs/ThirdPartyLicenses.html",
+          "utils/capture.js"
+        ],
+        "matches": [
+          "<all_urls>"
+        ]
+      }
+    ],
+    "content_security_policy": {
+      "extension_pages": "script-src 'self'; object-src 'self'"
+    }
+  }
+}

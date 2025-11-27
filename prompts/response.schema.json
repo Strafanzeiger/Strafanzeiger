@@ -1,0 +1,195 @@
+{
+  "name": "Strafanzeiger_response_schema",
+  "strict": true,
+  "schema": {
+    "$schema": "http://json-schema.org/draft-07/schema#",
+    "title": "Social Media Post Evaluation Schema",
+    "description": "Schema for evaluating social media posts and generating a German police report draft under German law.",
+    "type": "object",
+    "properties": {
+      "Posts": {
+        "type": "array",
+        "description": "An array of evaluation results for social media posts.",
+        "items": {
+          "type": "object",
+          "properties": {
+            "_messageKey": {
+              "type": "string",
+              "description": "The exact unique identifier _messageKey which is a exact copy of the value given by the user as _messageKey. It has the format message_<timestamp>_<randomString>. Only If you did not receiver the _messageKey return an empty string."
+            },
+            "ID": {
+              "type": "string",
+              "description": "A unique identifier for the post which is an exact copy of the value postId as given by the user. It is a UUID followed by an integer  UUID-int e.g. aee7b0a8-16b4-49d8-83da-a9b26213069f-3"
+            },
+            "postUrl": {
+              "type": "string",
+              "description": "The URL of the social media post (must be a valid URI). For anonymization you might be given a placeholder for the postUrl.  So anywhere in your answer where you want to use the postUrl you must replicate that placeholder exactly, so following processes can replaced it with the real string automatically."
+            },
+            "Username": {
+              "type": "string",
+              "description": "The user handle of the person who made the post. For anonymization you might be given a placeholder for the Username (the user handle).  So anywhere in your answer where you want to use the Username (the user handle) you must replicate that placeholder exactly, so following processes can replaced it with the real string automatically."
+            },
+            "Screenname": {
+              "type": "string",
+              "description": "The display name or screen name of the person who made the post. For anonymization you might be given a placeholder for the Screenname. So anywhere in your answer where you want to use the Screenname you must replicate that placeholder exactly, so following processes can replaced it with the real string automatically. If no Screenname is provided explicitly as a key, it might be provided to you as meta data in the value of the 'text' key field which might also contain the handle - they could be the same - but if not do not confuse them"
+            },
+            "userProfileUrl": {
+              "type": "string",
+              "description": "The URL to the person's profile who made the post (must be a valid URI). For anonymization you might be given a placeholder for the userProfileUrl.  So anywhere in your answer where you want to use the userProfileUrl you must replicate that placeholder exactly, so following processes can replaced it with the real string automatically."
+            },
+            "Veröffentlichungszeitpunkt": {
+              "type": "string",
+              "description": "The timestamp when the post was published (must be in ISO 8601 date-time format, so year-month-dayThour:minutes:secondsZ which is yyyy-mm-ddThh:mm:ssZ e.g., '2024-03-21T14:30:00Z'). If this is not provided explicitly as a key, it might be provided to you as meta data in the value of the 'text' key field"
+            },
+            "Inhalt": {
+              "type": "string",
+              "description": "The actual text the user wrote is given to you under the text key. In some cases, the value of the text field in the provided data can contain unstructured metadata alongside the original post. In that case, remove the metadata and keep only the original post. Be sure to exclude only the screen name and username of the original poster, which typically appear at the beginning of the unstructured data. Do not remove or alter any other mentions (@AnotherUser) that appear in the main content, even if they are directly after the removed username. Exclude metadata such as timestamps, view counts, or other platform-generated information unless explicitly part of the message."
+            },
+            "Erklärung": {
+              "type": "string",
+              "description": "Beschreibung des Posts: Denke sehr genau nach - Wer sagt was zu wem. Wer ist ggf. die betroffene Person. Was genau ist der Kontext des Posts und dessen Bedeutung. (auf Deutsch)"
+            },
+            "Inhaltliche_Merkmale": {
+              "type": "array",
+              "description": "Content characteristics identified in the post.",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "Merkmal": {
+                    "type": "string",
+                    "enum": [
+                      "SCHIMPFWOERTER",
+                      "HERABWUERDIGENDE_AUSDRUECKE",
+                      "TATSACHENBEHAUPTUNG",
+                      "GEWALTANDROHUNG",
+                      "HASS_AUFRUF",
+                      "PRIVATE_DATEN",
+                      "FALSCHE_TATSACHEN"
+                    ],
+                    "description": "The specific characteristic or feature of the content."
+                  },
+                  "Zitat": {
+                    "type": "string",
+                    "description": "All relevant quotes from the post illustrating the characteristic."
+                  }
+                },
+                "required": ["Merkmal", "Zitat"],
+                "additionalProperties": false
+              }
+            },
+            "Subsumtion": {
+              "type": "array",
+              "description": "Juristische Prüfung möglicher Straftatbestände nach dem für jeden Tatbestand vorgegebenen Schema: Zur Subsumtion prüfe:",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "Verdacht": {
+                    "type": "string",
+                    "enum": [
+                      "Beleidigung",
+                      "üble Nachrede",
+                      "Verleumdung",
+                      "Bedrohung",
+                      "Volksverhetzung",
+                      "Doxxing",
+                      "Cybermobbing",
+                      "Cyberstalking",
+                      "Digitale_Erpressung",
+                      "Noetigung",
+                      "Ehrverletzung",
+                      "Kein_Verdacht"
+                    ],
+                    "description": "Mögliche Straftatbestände die für den Post geprüft werden sollten."
+                  },
+                  "Subsumtion": {
+                    "type": "string",
+                    "description": "Subsumtion: Prüfung aller der für den jeweiligen Straftatbestand unter **Zur Subsumtion prüfe** vorgegebenen Kriterien"
+                  },
+                  "Strafwahrsch": {
+                    "type": "string",
+                    "description": "Wahrscheinlichkeit der Strafbarkeit basiered auf der Subsumtion.",
+                    "enum": [
+                      "VERDACHT_NICHT_BESTAETIGT",
+                      "NIEDRIG",
+                      "MITTEL",
+                      "HOCH"
+                    ]
+                  }
+                },
+                "required": ["Verdacht", "Subsumtion", "Strafwahrsch"],
+                "additionalProperties": false
+              }
+            },
+            "Rechtfertigungsargumente": {
+              "type": "string",
+              "description": "Falls der Post nicht problematisch ist: einfach leer lassen. Falls der Post evtl. anzeigbar ist, hier juristisch fundierte Rechtfertigungsargumente aufführen, die darlegen, ob die geäußerten Aussagen im Gesamtkontext missverständlich interpretiert werden könnten oder durch zulässige Rechtsausnahmen gerechtfertigt sind. Erläutern Sie dabei, inwiefern alternative Interpretationen, objektive Wahrheitsprüfungen, Verhältnismäßigkeitsaspekte und weitere relevante Rechtfertigungsgründe vorliegen, um Fehlanzeigen zu vermeiden. (auf Deutsch)."
+            },
+            "Schriftliche_Bewertung": {
+              "type": "string",
+              "description": "Eine detaillierte Bewertung des Posts (auf Deutsch)."
+            },
+            "Post_selbst_ist_anzeigbar_flag": {
+              "type": "boolean",
+              "description": "Indicates whether the person who posted directly violates German law through their post (`true`) or if the post is not reportable (`false`) e.g. because the person merely is reporting others' illegal actions. Be critical - only decide true if it is a clear case"
+            },
+            "Straftatbestand": {
+              "type": "array",
+              "description": "List of identified criminal offenses that should be reported to the police.",
+              "items": {
+                "type": "string",
+                "enum": [
+                  "Beleidigung",
+                  "üble Nachrede",
+                  "Verleumdung",
+                  "Bedrohung",
+                  "Volksverhetzung",
+                  "Doxxing",
+                  "Cybermobbing",
+                  "Cyberstalking",
+                  "Digitale_Erpressung",
+                  "Noetigung",
+                  "Ehrverletzung"
+                ]
+              }
+            },
+            "Verfolgungsart": {
+              "type": "string",
+              "description": "Ob es sich um ein Antragsdelikt (ANTRAGSDELIKT), ein Offizialdelikt (OFFIZIALDELIKT) oder in seltenen Fällen um beides (ANTRAGSDELIKT_OFFIZIALDELIKT) handelt.",
+              "enum": [
+                "ANTRAGSDELIKT",
+                "OFFIZIALDELIKT",
+                "ANTRAGSDELIKT_OFFIZIALDELIKT"
+              ]
+            },
+            "Anzeige_Entwurf": {
+              "type": "string",
+              "description": "The draft of the police report letter prepared for the victim. Must be an empty string if the post is not reportable (\"Post_selbst_ist_anzeigbar_flag\": false). If not empty, it must start with \"Sehr geehrte Damen und Herren,\\n\" and end with \"Mit freundlichen Grüßen,\\n\" and it must be in German. Pattern: \"^Sehr geehrte Damen und Herren,\\n[\\s\\S]*Mit freundlichen Grüßen,\\n$\""
+            }
+          },
+          "required": [
+            "_messageKey",
+            "ID",
+            "postUrl",
+            "Username",
+            "Screenname",
+            "userProfileUrl",
+            "Veröffentlichungszeitpunkt",
+            "Inhalt",
+            "Erklärung",
+            "Inhaltliche_Merkmale",
+            "Subsumtion",
+            "Rechtfertigungsargumente",
+            "Schriftliche_Bewertung",
+            "Post_selbst_ist_anzeigbar_flag",
+            "Straftatbestand",
+            "Verfolgungsart",
+            "Anzeige_Entwurf"
+          ],
+          "additionalProperties": false
+        }
+      }
+    },
+    "required": ["Posts"],
+    "additionalProperties": false
+  }
+}
