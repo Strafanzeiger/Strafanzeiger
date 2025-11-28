@@ -462,6 +462,16 @@ The extension requests `<all_urls>` permission to capture full-page screenshots 
 
 For details, read the [Privacy Policy](docs/PRIVACY.md) and [Security Policy](docs/SECURITY.md).
 
+### Development dependencies and GitHub security alerts
+
+This project uses the Plasmo / Parcel / esbuild toolchain for development.  
+Some GitHub alerts refer to vulnerabilities in development-only packages.
+
+The final MV3 extension built via `pnpm build` is a static bundle without any dev-server or tooling functionality.  
+It includes only the Parcel runtime loader and license texts (as plain text), but none of the dev-server code paths referenced by the alerts.
+
+See `docs/SECURITY.md` for full details.
+
 ---
 
 ## Support

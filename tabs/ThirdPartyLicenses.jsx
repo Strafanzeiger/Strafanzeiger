@@ -34,16 +34,16 @@ const ThirdPartyLicenses = () => {
               <td>1</td>
             </tr>
             <tr>
-              <td>{"(MIT OR WTFPL)"}</td>
-              <td>1</td>
-            </tr>
-            <tr>
               <td>{"0BSD"}</td>
               <td>1</td>
             </tr>
             <tr>
               <td>{"Apache-2.0"}</td>
-              <td>30</td>
+              <td>20</td>
+            </tr>
+            <tr>
+              <td>{"Apache-2.0 AND LGPL-3.0-or-later"}</td>
+              <td>1</td>
             </tr>
             <tr>
               <td>{"Apache-2.0 AND MIT"}</td>
@@ -75,11 +75,11 @@ const ThirdPartyLicenses = () => {
             </tr>
             <tr>
               <td>{"ISC"}</td>
-              <td>33</td>
+              <td>32</td>
             </tr>
             <tr>
               <td>{"MIT"}</td>
-              <td>552</td>
+              <td>541</td>
             </tr>
             <tr>
               <td>{"MPL-2.0"}</td>
@@ -171,7 +171,8 @@ const ThirdPartyLicenses = () => {
             <strong>License:</strong> {"(MIT OR CC0-1.0)"}
           </p>
           <p>
-            <strong>Version(s):</strong> {"0.20.2, 0.21.3, 1.4.0, 2.19.0"}
+            <strong>Version(s):</strong>{" "}
+            {"0.20.2, 0.21.3, 1.4.0, 2.19.0, 4.41.0"}
           </p>
           <p>
             <strong>Description:</strong>{" "}
@@ -232,44 +233,6 @@ const ThirdPartyLicenses = () => {
           <p className="warning">
             ⚠️ <em>No license text available for this package.</em>
           </p>
-        </div>
-
-        <hr />
-
-        <h2>License: {"(MIT OR WTFPL)"}</h2>
-
-        <div className="license-entry">
-          <h3>{"expand-template"}</h3>
-          <p>
-            <strong>License:</strong> {"(MIT OR WTFPL)"}
-          </p>
-          <p>
-            <strong>Version(s):</strong> {"2.0.3"}
-          </p>
-          <p>
-            <strong>Description:</strong>{" "}
-            {"Expand placeholders in a template string"}
-          </p>
-          <p>
-            <strong>Author:</strong> {"LM"}
-          </p>
-          <p>
-            <strong>Homepage:</strong>{" "}
-            <a
-              href={"https://github.com/ralphtheninja/expand-template"}
-              target="_blank"
-              rel="noopener noreferrer">
-              Link
-            </a>
-          </p>
-          <details>
-            <summary>Full License Text</summary>
-            <pre className="license-text">
-              {
-                'The MIT License (MIT)\n\nCopyright (c) 2018 Lars-Magnus Skog\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the "Software"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in\nall copies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN\nTHE SOFTWARE.'
-              }
-            </pre>
-          </details>
         </div>
 
         <hr />
@@ -663,262 +626,12 @@ const ThirdPartyLicenses = () => {
         <hr />
 
         <div className="license-entry">
-          <h3>{"b4a"}</h3>
-          <p>
-            <strong>License:</strong> {"Apache-2.0"}
-          </p>
-          <p>
-            <strong>Version(s):</strong> {"1.7.3"}
-          </p>
-          <p>
-            <strong>Description:</strong>{" "}
-            {"Bridging the gap between buffers and typed arrays"}
-          </p>
-          <p>
-            <strong>Author:</strong> {"Holepunch"}
-          </p>
-          <p>
-            <strong>Homepage:</strong>{" "}
-            <a
-              href={"https://github.com/holepunchto/b4a#readme"}
-              target="_blank"
-              rel="noopener noreferrer">
-              Link
-            </a>
-          </p>
-          <details>
-            <summary>Full License Text</summary>
-            <pre className="license-text">
-              {
-                '                                 Apache License\n                           Version 2.0, January 2004\n                        http://www.apache.org/licenses/\n\n   TERMS AND CONDITIONS FOR USE, REPRODUCTION, AND DISTRIBUTION\n\n   1. Definitions.\n\n      "License" shall mean the terms and conditions for use, reproduction,\n      and distribution as defined by Sections 1 through 9 of this document.\n\n      "Licensor" shall mean the copyright owner or entity authorized by\n      the copyright owner that is granting the License.\n\n      "Legal Entity" shall mean the union of the acting entity and all\n      other entities that control, are controlled by, or are under common\n      control with that entity. For the purposes of this definition,\n      "control" means (i) the power, direct or indirect, to cause the\n      direction or management of such entity, whether by contract or\n      otherwise, or (ii) ownership of fifty percent (50%) or more of the\n      outstanding shares, or (iii) beneficial ownership of such entity.\n\n      "You" (or "Your") shall mean an individual or Legal Entity\n      exercising permissions granted by this License.\n\n      "Source" form shall mean the preferred form for making modifications,\n      including but not limited to software source code, documentation\n      source, and configuration files.\n\n      "Object" form shall mean any form resulting from mechanical\n      transformation or translation of a Source form, including but\n      not limited to compiled object code, generated documentation,\n      and conversions to other media types.\n\n      "Work" shall mean the work of authorship, whether in Source or\n      Object form, made available under the License, as indicated by a\n      copyright notice that is included in or attached to the work\n      (an example is provided in the Appendix below).\n\n      "Derivative Works" shall mean any work, whether in Source or Object\n      form, that is based on (or derived from) the Work and for which the\n      editorial revisions, annotations, elaborations, or other modifications\n      represent, as a whole, an original work of authorship. For the purposes\n      of this License, Derivative Works shall not include works that remain\n      separable from, or merely link (or bind by name) to the interfaces of,\n      the Work and Derivative Works thereof.\n\n      "Contribution" shall mean any work of authorship, including\n      the original version of the Work and any modifications or additions\n      to that Work or Derivative Works thereof, that is intentionally\n      submitted to Licensor for inclusion in the Work by the copyright owner\n      or by an individual or Legal Entity authorized to submit on behalf of\n      the copyright owner. For the purposes of this definition, "submitted"\n      means any form of electronic, verbal, or written communication sent\n      to the Licensor or its representatives, including but not limited to\n      communication on electronic mailing lists, source code control systems,\n      and issue tracking systems that are managed by, or on behalf of, the\n      Licensor for the purpose of discussing and improving the Work, but\n      excluding communication that is conspicuously marked or otherwise\n      designated in writing by the copyright owner as "Not a Contribution."\n\n      "Contributor" shall mean Licensor and any individual or Legal Entity\n      on behalf of whom a Contribution has been received by Licensor and\n      subsequently incorporated within the Work.\n\n   2. Grant of Copyright License. Subject to the terms and conditions of\n      this License, each Contributor hereby grants to You a perpetual,\n      worldwide, non-exclusive, no-charge, royalty-free, irrevocable\n      copyright license to reproduce, prepare Derivative Works of,\n      publicly display, publicly perform, sublicense, and distribute the\n      Work and such Derivative Works in Source or Object form.\n\n   3. Grant of Patent License. Subject to the terms and conditions of\n      this License, each Contributor hereby grants to You a perpetual,\n      worldwide, non-exclusive, no-charge, royalty-free, irrevocable\n      (except as stated in this section) patent license to make, have made,\n      use, offer to sell, sell, import, and otherwise transfer the Work,\n      where such license applies only to those patent claims licensable\n      by such Contributor that are necessarily infringed by their\n      Contribution(s) alone or by combination of their Contribution(s)\n      with the Work to which such Contribution(s) was submitted. If You\n      institute patent litigation against any entity (including a\n      cross-claim or counterclaim in a lawsuit) alleging that the Work\n      or a Contribution incorporated within the Work constitutes direct\n      or contributory patent infringement, then any patent licenses\n      granted to You under this License for that Work shall terminate\n      as of the date such litigation is filed.\n\n   4. Redistribution. You may reproduce and distribute copies of the\n      Work or Derivative Works thereof in any medium, with or without\n      modifications, and in Source or Object form, provided that You\n      meet the following conditions:\n\n      (a) You must give any other recipients of the Work or\n          Derivative Works a copy of this License; and\n\n      (b) You must cause any modified files to carry prominent notices\n          stating that You changed the files; and\n\n      (c) You must retain, in the Source form of any Derivative Works\n          that You distribute, all copyright, patent, trademark, and\n          attribution notices from the Source form of the Work,\n          excluding those notices that do not pertain to any part of\n          the Derivative Works; and\n\n      (d) If the Work includes a "NOTICE" text file as part of its\n          distribution, then any Derivative Works that You distribute must\n          include a readable copy of the attribution notices contained\n          within such NOTICE file, excluding those notices that do not\n          pertain to any part of the Derivative Works, in at least one\n          of the following places: within a NOTICE text file distributed\n          as part of the Derivative Works; within the Source form or\n          documentation, if provided along with the Derivative Works; or,\n          within a display generated by the Derivative Works, if and\n          wherever such third-party notices normally appear. The contents\n          of the NOTICE file are for informational purposes only and\n          do not modify the License. You may add Your own attribution\n          notices within Derivative Works that You distribute, alongside\n          or as an addendum to the NOTICE text from the Work, provided\n          that such additional attribution notices cannot be construed\n          as modifying the License.\n\n      You may add Your own copyright statement to Your modifications and\n      may provide additional or different license terms and conditions\n      for use, reproduction, or distribution of Your modifications, or\n      for any such Derivative Works as a whole, provided Your use,\n      reproduction, and distribution of the Work otherwise complies with\n      the conditions stated in this License.\n\n   5. Submission of Contributions. Unless You explicitly state otherwise,\n      any Contribution intentionally submitted for inclusion in the Work\n      by You to the Licensor shall be under the terms and conditions of\n      this License, without any additional terms or conditions.\n      Notwithstanding the above, nothing herein shall supersede or modify\n      the terms of any separate license agreement you may have executed\n      with Licensor regarding such Contributions.\n\n   6. Trademarks. This License does not grant permission to use the trade\n      names, trademarks, service marks, or product names of the Licensor,\n      except as required for reasonable and customary use in describing the\n      origin of the Work and reproducing the content of the NOTICE file.\n\n   7. Disclaimer of Warranty. Unless required by applicable law or\n      agreed to in writing, Licensor provides the Work (and each\n      Contributor provides its Contributions) on an "AS IS" BASIS,\n      WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or\n      implied, including, without limitation, any warranties or conditions\n      of TITLE, NON-INFRINGEMENT, MERCHANTABILITY, or FITNESS FOR A\n      PARTICULAR PURPOSE. You are solely responsible for determining the\n      appropriateness of using or redistributing the Work and assume any\n      risks associated with Your exercise of permissions under this License.\n\n   8. Limitation of Liability. In no event and under no legal theory,\n      whether in tort (including negligence), contract, or otherwise,\n      unless required by applicable law (such as deliberate and grossly\n      negligent acts) or agreed to in writing, shall any Contributor be\n      liable to You for damages, including any direct, indirect, special,\n      incidental, or consequential damages of any character arising as a\n      result of this License or out of the use or inability to use the\n      Work (including but not limited to damages for loss of goodwill,\n      work stoppage, computer failure or malfunction, or any and all\n      other commercial damages or losses), even if such Contributor\n      has been advised of the possibility of such damages.\n\n   9. Accepting Warranty or Additional Liability. While redistributing\n      the Work or Derivative Works thereof, You may choose to offer,\n      and charge a fee for, acceptance of support, warranty, indemnity,\n      or other liability obligations and/or rights consistent with this\n      License. However, in accepting such obligations, You may act only\n      on Your own behalf and on Your sole responsibility, not on behalf\n      of any other Contributor, and only if You agree to indemnify,\n      defend, and hold each Contributor harmless for any liability\n      incurred by, or claims asserted against, such Contributor by reason\n      of your accepting any such warranty or additional liability.\n\n   END OF TERMS AND CONDITIONS\n\n   APPENDIX: How to apply the Apache License to your work.\n\n      To apply the Apache License to your work, attach the following\n      boilerplate notice, with the fields enclosed by brackets "[]"\n      replaced with your own identifying information. (Don\'t include\n      the brackets!)  The text should be enclosed in the appropriate\n      comment syntax for the file format. We also recommend that a\n      file or class name and description of purpose be included on the\n      same "printed page" as the copyright notice for easier\n      identification within third-party archives.\n\n   Copyright [yyyy] [name of copyright owner]\n\n   Licensed under the Apache License, Version 2.0 (the "License");\n   you may not use this file except in compliance with the License.\n   You may obtain a copy of the License at\n\n       http://www.apache.org/licenses/LICENSE-2.0\n\n   Unless required by applicable law or agreed to in writing, software\n   distributed under the License is distributed on an "AS IS" BASIS,\n   WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.\n   See the License for the specific language governing permissions and\n   limitations under the License.\n'
-              }
-            </pre>
-          </details>
-        </div>
-
-        <hr />
-
-        <div className="license-entry">
-          <h3>{"bare-events"}</h3>
-          <p>
-            <strong>License:</strong> {"Apache-2.0"}
-          </p>
-          <p>
-            <strong>Version(s):</strong> {"2.8.2"}
-          </p>
-          <p>
-            <strong>Description:</strong> {"Event emitters for JavaScript"}
-          </p>
-          <p>
-            <strong>Author:</strong> {"Holepunch"}
-          </p>
-          <p>
-            <strong>Homepage:</strong>{" "}
-            <a
-              href={"https://github.com/holepunchto/bare-events#readme"}
-              target="_blank"
-              rel="noopener noreferrer">
-              Link
-            </a>
-          </p>
-          <details>
-            <summary>Full License Text</summary>
-            <pre className="license-text">
-              {
-                '                                 Apache License\n                           Version 2.0, January 2004\n                        http://www.apache.org/licenses/\n\n   TERMS AND CONDITIONS FOR USE, REPRODUCTION, AND DISTRIBUTION\n\n   1. Definitions.\n\n      "License" shall mean the terms and conditions for use, reproduction,\n      and distribution as defined by Sections 1 through 9 of this document.\n\n      "Licensor" shall mean the copyright owner or entity authorized by\n      the copyright owner that is granting the License.\n\n      "Legal Entity" shall mean the union of the acting entity and all\n      other entities that control, are controlled by, or are under common\n      control with that entity. For the purposes of this definition,\n      "control" means (i) the power, direct or indirect, to cause the\n      direction or management of such entity, whether by contract or\n      otherwise, or (ii) ownership of fifty percent (50%) or more of the\n      outstanding shares, or (iii) beneficial ownership of such entity.\n\n      "You" (or "Your") shall mean an individual or Legal Entity\n      exercising permissions granted by this License.\n\n      "Source" form shall mean the preferred form for making modifications,\n      including but not limited to software source code, documentation\n      source, and configuration files.\n\n      "Object" form shall mean any form resulting from mechanical\n      transformation or translation of a Source form, including but\n      not limited to compiled object code, generated documentation,\n      and conversions to other media types.\n\n      "Work" shall mean the work of authorship, whether in Source or\n      Object form, made available under the License, as indicated by a\n      copyright notice that is included in or attached to the work\n      (an example is provided in the Appendix below).\n\n      "Derivative Works" shall mean any work, whether in Source or Object\n      form, that is based on (or derived from) the Work and for which the\n      editorial revisions, annotations, elaborations, or other modifications\n      represent, as a whole, an original work of authorship. For the purposes\n      of this License, Derivative Works shall not include works that remain\n      separable from, or merely link (or bind by name) to the interfaces of,\n      the Work and Derivative Works thereof.\n\n      "Contribution" shall mean any work of authorship, including\n      the original version of the Work and any modifications or additions\n      to that Work or Derivative Works thereof, that is intentionally\n      submitted to Licensor for inclusion in the Work by the copyright owner\n      or by an individual or Legal Entity authorized to submit on behalf of\n      the copyright owner. For the purposes of this definition, "submitted"\n      means any form of electronic, verbal, or written communication sent\n      to the Licensor or its representatives, including but not limited to\n      communication on electronic mailing lists, source code control systems,\n      and issue tracking systems that are managed by, or on behalf of, the\n      Licensor for the purpose of discussing and improving the Work, but\n      excluding communication that is conspicuously marked or otherwise\n      designated in writing by the copyright owner as "Not a Contribution."\n\n      "Contributor" shall mean Licensor and any individual or Legal Entity\n      on behalf of whom a Contribution has been received by Licensor and\n      subsequently incorporated within the Work.\n\n   2. Grant of Copyright License. Subject to the terms and conditions of\n      this License, each Contributor hereby grants to You a perpetual,\n      worldwide, non-exclusive, no-charge, royalty-free, irrevocable\n      copyright license to reproduce, prepare Derivative Works of,\n      publicly display, publicly perform, sublicense, and distribute the\n      Work and such Derivative Works in Source or Object form.\n\n   3. Grant of Patent License. Subject to the terms and conditions of\n      this License, each Contributor hereby grants to You a perpetual,\n      worldwide, non-exclusive, no-charge, royalty-free, irrevocable\n      (except as stated in this section) patent license to make, have made,\n      use, offer to sell, sell, import, and otherwise transfer the Work,\n      where such license applies only to those patent claims licensable\n      by such Contributor that are necessarily infringed by their\n      Contribution(s) alone or by combination of their Contribution(s)\n      with the Work to which such Contribution(s) was submitted. If You\n      institute patent litigation against any entity (including a\n      cross-claim or counterclaim in a lawsuit) alleging that the Work\n      or a Contribution incorporated within the Work constitutes direct\n      or contributory patent infringement, then any patent licenses\n      granted to You under this License for that Work shall terminate\n      as of the date such litigation is filed.\n\n   4. Redistribution. You may reproduce and distribute copies of the\n      Work or Derivative Works thereof in any medium, with or without\n      modifications, and in Source or Object form, provided that You\n      meet the following conditions:\n\n      (a) You must give any other recipients of the Work or\n          Derivative Works a copy of this License; and\n\n      (b) You must cause any modified files to carry prominent notices\n          stating that You changed the files; and\n\n      (c) You must retain, in the Source form of any Derivative Works\n          that You distribute, all copyright, patent, trademark, and\n          attribution notices from the Source form of the Work,\n          excluding those notices that do not pertain to any part of\n          the Derivative Works; and\n\n      (d) If the Work includes a "NOTICE" text file as part of its\n          distribution, then any Derivative Works that You distribute must\n          include a readable copy of the attribution notices contained\n          within such NOTICE file, excluding those notices that do not\n          pertain to any part of the Derivative Works, in at least one\n          of the following places: within a NOTICE text file distributed\n          as part of the Derivative Works; within the Source form or\n          documentation, if provided along with the Derivative Works; or,\n          within a display generated by the Derivative Works, if and\n          wherever such third-party notices normally appear. The contents\n          of the NOTICE file are for informational purposes only and\n          do not modify the License. You may add Your own attribution\n          notices within Derivative Works that You distribute, alongside\n          or as an addendum to the NOTICE text from the Work, provided\n          that such additional attribution notices cannot be construed\n          as modifying the License.\n\n      You may add Your own copyright statement to Your modifications and\n      may provide additional or different license terms and conditions\n      for use, reproduction, or distribution of Your modifications, or\n      for any such Derivative Works as a whole, provided Your use,\n      reproduction, and distribution of the Work otherwise complies with\n      the conditions stated in this License.\n\n   5. Submission of Contributions. Unless You explicitly state otherwise,\n      any Contribution intentionally submitted for inclusion in the Work\n      by You to the Licensor shall be under the terms and conditions of\n      this License, without any additional terms or conditions.\n      Notwithstanding the above, nothing herein shall supersede or modify\n      the terms of any separate license agreement you may have executed\n      with Licensor regarding such Contributions.\n\n   6. Trademarks. This License does not grant permission to use the trade\n      names, trademarks, service marks, or product names of the Licensor,\n      except as required for reasonable and customary use in describing the\n      origin of the Work and reproducing the content of the NOTICE file.\n\n   7. Disclaimer of Warranty. Unless required by applicable law or\n      agreed to in writing, Licensor provides the Work (and each\n      Contributor provides its Contributions) on an "AS IS" BASIS,\n      WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or\n      implied, including, without limitation, any warranties or conditions\n      of TITLE, NON-INFRINGEMENT, MERCHANTABILITY, or FITNESS FOR A\n      PARTICULAR PURPOSE. You are solely responsible for determining the\n      appropriateness of using or redistributing the Work and assume any\n      risks associated with Your exercise of permissions under this License.\n\n   8. Limitation of Liability. In no event and under no legal theory,\n      whether in tort (including negligence), contract, or otherwise,\n      unless required by applicable law (such as deliberate and grossly\n      negligent acts) or agreed to in writing, shall any Contributor be\n      liable to You for damages, including any direct, indirect, special,\n      incidental, or consequential damages of any character arising as a\n      result of this License or out of the use or inability to use the\n      Work (including but not limited to damages for loss of goodwill,\n      work stoppage, computer failure or malfunction, or any and all\n      other commercial damages or losses), even if such Contributor\n      has been advised of the possibility of such damages.\n\n   9. Accepting Warranty or Additional Liability. While redistributing\n      the Work or Derivative Works thereof, You may choose to offer,\n      and charge a fee for, acceptance of support, warranty, indemnity,\n      or other liability obligations and/or rights consistent with this\n      License. However, in accepting such obligations, You may act only\n      on Your own behalf and on Your sole responsibility, not on behalf\n      of any other Contributor, and only if You agree to indemnify,\n      defend, and hold each Contributor harmless for any liability\n      incurred by, or claims asserted against, such Contributor by reason\n      of your accepting any such warranty or additional liability.\n\n   END OF TERMS AND CONDITIONS\n\n   APPENDIX: How to apply the Apache License to your work.\n\n      To apply the Apache License to your work, attach the following\n      boilerplate notice, with the fields enclosed by brackets "[]"\n      replaced with your own identifying information. (Don\'t include\n      the brackets!)  The text should be enclosed in the appropriate\n      comment syntax for the file format. We also recommend that a\n      file or class name and description of purpose be included on the\n      same "printed page" as the copyright notice for easier\n      identification within third-party archives.\n\n   Copyright [yyyy] [name of copyright owner]\n\n   Licensed under the Apache License, Version 2.0 (the "License");\n   you may not use this file except in compliance with the License.\n   You may obtain a copy of the License at\n\n       http://www.apache.org/licenses/LICENSE-2.0\n\n   Unless required by applicable law or agreed to in writing, software\n   distributed under the License is distributed on an "AS IS" BASIS,\n   WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.\n   See the License for the specific language governing permissions and\n   limitations under the License.\n'
-              }
-            </pre>
-          </details>
-        </div>
-
-        <hr />
-
-        <div className="license-entry">
-          <h3>{"bare-fs"}</h3>
-          <p>
-            <strong>License:</strong> {"Apache-2.0"}
-          </p>
-          <p>
-            <strong>Version(s):</strong> {"4.5.1"}
-          </p>
-          <p>
-            <strong>Description:</strong>{" "}
-            {"Native file system operations for Javascript"}
-          </p>
-          <p>
-            <strong>Author:</strong> {"Holepunch"}
-          </p>
-          <p>
-            <strong>Homepage:</strong>{" "}
-            <a
-              href={"https://github.com/holepunchto/bare-fs#readme"}
-              target="_blank"
-              rel="noopener noreferrer">
-              Link
-            </a>
-          </p>
-          <details>
-            <summary>Full License Text</summary>
-            <pre className="license-text">
-              {
-                '                                 Apache License\n                           Version 2.0, January 2004\n                        http://www.apache.org/licenses/\n\n   TERMS AND CONDITIONS FOR USE, REPRODUCTION, AND DISTRIBUTION\n\n   1. Definitions.\n\n      "License" shall mean the terms and conditions for use, reproduction,\n      and distribution as defined by Sections 1 through 9 of this document.\n\n      "Licensor" shall mean the copyright owner or entity authorized by\n      the copyright owner that is granting the License.\n\n      "Legal Entity" shall mean the union of the acting entity and all\n      other entities that control, are controlled by, or are under common\n      control with that entity. For the purposes of this definition,\n      "control" means (i) the power, direct or indirect, to cause the\n      direction or management of such entity, whether by contract or\n      otherwise, or (ii) ownership of fifty percent (50%) or more of the\n      outstanding shares, or (iii) beneficial ownership of such entity.\n\n      "You" (or "Your") shall mean an individual or Legal Entity\n      exercising permissions granted by this License.\n\n      "Source" form shall mean the preferred form for making modifications,\n      including but not limited to software source code, documentation\n      source, and configuration files.\n\n      "Object" form shall mean any form resulting from mechanical\n      transformation or translation of a Source form, including but\n      not limited to compiled object code, generated documentation,\n      and conversions to other media types.\n\n      "Work" shall mean the work of authorship, whether in Source or\n      Object form, made available under the License, as indicated by a\n      copyright notice that is included in or attached to the work\n      (an example is provided in the Appendix below).\n\n      "Derivative Works" shall mean any work, whether in Source or Object\n      form, that is based on (or derived from) the Work and for which the\n      editorial revisions, annotations, elaborations, or other modifications\n      represent, as a whole, an original work of authorship. For the purposes\n      of this License, Derivative Works shall not include works that remain\n      separable from, or merely link (or bind by name) to the interfaces of,\n      the Work and Derivative Works thereof.\n\n      "Contribution" shall mean any work of authorship, including\n      the original version of the Work and any modifications or additions\n      to that Work or Derivative Works thereof, that is intentionally\n      submitted to Licensor for inclusion in the Work by the copyright owner\n      or by an individual or Legal Entity authorized to submit on behalf of\n      the copyright owner. For the purposes of this definition, "submitted"\n      means any form of electronic, verbal, or written communication sent\n      to the Licensor or its representatives, including but not limited to\n      communication on electronic mailing lists, source code control systems,\n      and issue tracking systems that are managed by, or on behalf of, the\n      Licensor for the purpose of discussing and improving the Work, but\n      excluding communication that is conspicuously marked or otherwise\n      designated in writing by the copyright owner as "Not a Contribution."\n\n      "Contributor" shall mean Licensor and any individual or Legal Entity\n      on behalf of whom a Contribution has been received by Licensor and\n      subsequently incorporated within the Work.\n\n   2. Grant of Copyright License. Subject to the terms and conditions of\n      this License, each Contributor hereby grants to You a perpetual,\n      worldwide, non-exclusive, no-charge, royalty-free, irrevocable\n      copyright license to reproduce, prepare Derivative Works of,\n      publicly display, publicly perform, sublicense, and distribute the\n      Work and such Derivative Works in Source or Object form.\n\n   3. Grant of Patent License. Subject to the terms and conditions of\n      this License, each Contributor hereby grants to You a perpetual,\n      worldwide, non-exclusive, no-charge, royalty-free, irrevocable\n      (except as stated in this section) patent license to make, have made,\n      use, offer to sell, sell, import, and otherwise transfer the Work,\n      where such license applies only to those patent claims licensable\n      by such Contributor that are necessarily infringed by their\n      Contribution(s) alone or by combination of their Contribution(s)\n      with the Work to which such Contribution(s) was submitted. If You\n      institute patent litigation against any entity (including a\n      cross-claim or counterclaim in a lawsuit) alleging that the Work\n      or a Contribution incorporated within the Work constitutes direct\n      or contributory patent infringement, then any patent licenses\n      granted to You under this License for that Work shall terminate\n      as of the date such litigation is filed.\n\n   4. Redistribution. You may reproduce and distribute copies of the\n      Work or Derivative Works thereof in any medium, with or without\n      modifications, and in Source or Object form, provided that You\n      meet the following conditions:\n\n      (a) You must give any other recipients of the Work or\n          Derivative Works a copy of this License; and\n\n      (b) You must cause any modified files to carry prominent notices\n          stating that You changed the files; and\n\n      (c) You must retain, in the Source form of any Derivative Works\n          that You distribute, all copyright, patent, trademark, and\n          attribution notices from the Source form of the Work,\n          excluding those notices that do not pertain to any part of\n          the Derivative Works; and\n\n      (d) If the Work includes a "NOTICE" text file as part of its\n          distribution, then any Derivative Works that You distribute must\n          include a readable copy of the attribution notices contained\n          within such NOTICE file, excluding those notices that do not\n          pertain to any part of the Derivative Works, in at least one\n          of the following places: within a NOTICE text file distributed\n          as part of the Derivative Works; within the Source form or\n          documentation, if provided along with the Derivative Works; or,\n          within a display generated by the Derivative Works, if and\n          wherever such third-party notices normally appear. The contents\n          of the NOTICE file are for informational purposes only and\n          do not modify the License. You may add Your own attribution\n          notices within Derivative Works that You distribute, alongside\n          or as an addendum to the NOTICE text from the Work, provided\n          that such additional attribution notices cannot be construed\n          as modifying the License.\n\n      You may add Your own copyright statement to Your modifications and\n      may provide additional or different license terms and conditions\n      for use, reproduction, or distribution of Your modifications, or\n      for any such Derivative Works as a whole, provided Your use,\n      reproduction, and distribution of the Work otherwise complies with\n      the conditions stated in this License.\n\n   5. Submission of Contributions. Unless You explicitly state otherwise,\n      any Contribution intentionally submitted for inclusion in the Work\n      by You to the Licensor shall be under the terms and conditions of\n      this License, without any additional terms or conditions.\n      Notwithstanding the above, nothing herein shall supersede or modify\n      the terms of any separate license agreement you may have executed\n      with Licensor regarding such Contributions.\n\n   6. Trademarks. This License does not grant permission to use the trade\n      names, trademarks, service marks, or product names of the Licensor,\n      except as required for reasonable and customary use in describing the\n      origin of the Work and reproducing the content of the NOTICE file.\n\n   7. Disclaimer of Warranty. Unless required by applicable law or\n      agreed to in writing, Licensor provides the Work (and each\n      Contributor provides its Contributions) on an "AS IS" BASIS,\n      WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or\n      implied, including, without limitation, any warranties or conditions\n      of TITLE, NON-INFRINGEMENT, MERCHANTABILITY, or FITNESS FOR A\n      PARTICULAR PURPOSE. You are solely responsible for determining the\n      appropriateness of using or redistributing the Work and assume any\n      risks associated with Your exercise of permissions under this License.\n\n   8. Limitation of Liability. In no event and under no legal theory,\n      whether in tort (including negligence), contract, or otherwise,\n      unless required by applicable law (such as deliberate and grossly\n      negligent acts) or agreed to in writing, shall any Contributor be\n      liable to You for damages, including any direct, indirect, special,\n      incidental, or consequential damages of any character arising as a\n      result of this License or out of the use or inability to use the\n      Work (including but not limited to damages for loss of goodwill,\n      work stoppage, computer failure or malfunction, or any and all\n      other commercial damages or losses), even if such Contributor\n      has been advised of the possibility of such damages.\n\n   9. Accepting Warranty or Additional Liability. While redistributing\n      the Work or Derivative Works thereof, You may choose to offer,\n      and charge a fee for, acceptance of support, warranty, indemnity,\n      or other liability obligations and/or rights consistent with this\n      License. However, in accepting such obligations, You may act only\n      on Your own behalf and on Your sole responsibility, not on behalf\n      of any other Contributor, and only if You agree to indemnify,\n      defend, and hold each Contributor harmless for any liability\n      incurred by, or claims asserted against, such Contributor by reason\n      of your accepting any such warranty or additional liability.\n\n   END OF TERMS AND CONDITIONS\n\n   APPENDIX: How to apply the Apache License to your work.\n\n      To apply the Apache License to your work, attach the following\n      boilerplate notice, with the fields enclosed by brackets "[]"\n      replaced with your own identifying information. (Don\'t include\n      the brackets!)  The text should be enclosed in the appropriate\n      comment syntax for the file format. We also recommend that a\n      file or class name and description of purpose be included on the\n      same "printed page" as the copyright notice for easier\n      identification within third-party archives.\n\n   Copyright [yyyy] [name of copyright owner]\n\n   Licensed under the Apache License, Version 2.0 (the "License");\n   you may not use this file except in compliance with the License.\n   You may obtain a copy of the License at\n\n       http://www.apache.org/licenses/LICENSE-2.0\n\n   Unless required by applicable law or agreed to in writing, software\n   distributed under the License is distributed on an "AS IS" BASIS,\n   WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.\n   See the License for the specific language governing permissions and\n   limitations under the License.\n'
-              }
-            </pre>
-          </details>
-        </div>
-
-        <hr />
-
-        <div className="license-entry">
-          <h3>{"bare-os"}</h3>
-          <p>
-            <strong>License:</strong> {"Apache-2.0"}
-          </p>
-          <p>
-            <strong>Version(s):</strong> {"3.6.2"}
-          </p>
-          <p>
-            <strong>Description:</strong>{" "}
-            {"Operating system utilities for Javascript"}
-          </p>
-          <p>
-            <strong>Author:</strong> {"Holepunch"}
-          </p>
-          <p>
-            <strong>Homepage:</strong>{" "}
-            <a
-              href={"https://github.com/holepunchto/bare-os#readme"}
-              target="_blank"
-              rel="noopener noreferrer">
-              Link
-            </a>
-          </p>
-          <details>
-            <summary>Full License Text</summary>
-            <pre className="license-text">
-              {
-                '                                 Apache License\n                           Version 2.0, January 2004\n                        http://www.apache.org/licenses/\n\n   TERMS AND CONDITIONS FOR USE, REPRODUCTION, AND DISTRIBUTION\n\n   1. Definitions.\n\n      "License" shall mean the terms and conditions for use, reproduction,\n      and distribution as defined by Sections 1 through 9 of this document.\n\n      "Licensor" shall mean the copyright owner or entity authorized by\n      the copyright owner that is granting the License.\n\n      "Legal Entity" shall mean the union of the acting entity and all\n      other entities that control, are controlled by, or are under common\n      control with that entity. For the purposes of this definition,\n      "control" means (i) the power, direct or indirect, to cause the\n      direction or management of such entity, whether by contract or\n      otherwise, or (ii) ownership of fifty percent (50%) or more of the\n      outstanding shares, or (iii) beneficial ownership of such entity.\n\n      "You" (or "Your") shall mean an individual or Legal Entity\n      exercising permissions granted by this License.\n\n      "Source" form shall mean the preferred form for making modifications,\n      including but not limited to software source code, documentation\n      source, and configuration files.\n\n      "Object" form shall mean any form resulting from mechanical\n      transformation or translation of a Source form, including but\n      not limited to compiled object code, generated documentation,\n      and conversions to other media types.\n\n      "Work" shall mean the work of authorship, whether in Source or\n      Object form, made available under the License, as indicated by a\n      copyright notice that is included in or attached to the work\n      (an example is provided in the Appendix below).\n\n      "Derivative Works" shall mean any work, whether in Source or Object\n      form, that is based on (or derived from) the Work and for which the\n      editorial revisions, annotations, elaborations, or other modifications\n      represent, as a whole, an original work of authorship. For the purposes\n      of this License, Derivative Works shall not include works that remain\n      separable from, or merely link (or bind by name) to the interfaces of,\n      the Work and Derivative Works thereof.\n\n      "Contribution" shall mean any work of authorship, including\n      the original version of the Work and any modifications or additions\n      to that Work or Derivative Works thereof, that is intentionally\n      submitted to Licensor for inclusion in the Work by the copyright owner\n      or by an individual or Legal Entity authorized to submit on behalf of\n      the copyright owner. For the purposes of this definition, "submitted"\n      means any form of electronic, verbal, or written communication sent\n      to the Licensor or its representatives, including but not limited to\n      communication on electronic mailing lists, source code control systems,\n      and issue tracking systems that are managed by, or on behalf of, the\n      Licensor for the purpose of discussing and improving the Work, but\n      excluding communication that is conspicuously marked or otherwise\n      designated in writing by the copyright owner as "Not a Contribution."\n\n      "Contributor" shall mean Licensor and any individual or Legal Entity\n      on behalf of whom a Contribution has been received by Licensor and\n      subsequently incorporated within the Work.\n\n   2. Grant of Copyright License. Subject to the terms and conditions of\n      this License, each Contributor hereby grants to You a perpetual,\n      worldwide, non-exclusive, no-charge, royalty-free, irrevocable\n      copyright license to reproduce, prepare Derivative Works of,\n      publicly display, publicly perform, sublicense, and distribute the\n      Work and such Derivative Works in Source or Object form.\n\n   3. Grant of Patent License. Subject to the terms and conditions of\n      this License, each Contributor hereby grants to You a perpetual,\n      worldwide, non-exclusive, no-charge, royalty-free, irrevocable\n      (except as stated in this section) patent license to make, have made,\n      use, offer to sell, sell, import, and otherwise transfer the Work,\n      where such license applies only to those patent claims licensable\n      by such Contributor that are necessarily infringed by their\n      Contribution(s) alone or by combination of their Contribution(s)\n      with the Work to which such Contribution(s) was submitted. If You\n      institute patent litigation against any entity (including a\n      cross-claim or counterclaim in a lawsuit) alleging that the Work\n      or a Contribution incorporated within the Work constitutes direct\n      or contributory patent infringement, then any patent licenses\n      granted to You under this License for that Work shall terminate\n      as of the date such litigation is filed.\n\n   4. Redistribution. You may reproduce and distribute copies of the\n      Work or Derivative Works thereof in any medium, with or without\n      modifications, and in Source or Object form, provided that You\n      meet the following conditions:\n\n      (a) You must give any other recipients of the Work or\n          Derivative Works a copy of this License; and\n\n      (b) You must cause any modified files to carry prominent notices\n          stating that You changed the files; and\n\n      (c) You must retain, in the Source form of any Derivative Works\n          that You distribute, all copyright, patent, trademark, and\n          attribution notices from the Source form of the Work,\n          excluding those notices that do not pertain to any part of\n          the Derivative Works; and\n\n      (d) If the Work includes a "NOTICE" text file as part of its\n          distribution, then any Derivative Works that You distribute must\n          include a readable copy of the attribution notices contained\n          within such NOTICE file, excluding those notices that do not\n          pertain to any part of the Derivative Works, in at least one\n          of the following places: within a NOTICE text file distributed\n          as part of the Derivative Works; within the Source form or\n          documentation, if provided along with the Derivative Works; or,\n          within a display generated by the Derivative Works, if and\n          wherever such third-party notices normally appear. The contents\n          of the NOTICE file are for informational purposes only and\n          do not modify the License. You may add Your own attribution\n          notices within Derivative Works that You distribute, alongside\n          or as an addendum to the NOTICE text from the Work, provided\n          that such additional attribution notices cannot be construed\n          as modifying the License.\n\n      You may add Your own copyright statement to Your modifications and\n      may provide additional or different license terms and conditions\n      for use, reproduction, or distribution of Your modifications, or\n      for any such Derivative Works as a whole, provided Your use,\n      reproduction, and distribution of the Work otherwise complies with\n      the conditions stated in this License.\n\n   5. Submission of Contributions. Unless You explicitly state otherwise,\n      any Contribution intentionally submitted for inclusion in the Work\n      by You to the Licensor shall be under the terms and conditions of\n      this License, without any additional terms or conditions.\n      Notwithstanding the above, nothing herein shall supersede or modify\n      the terms of any separate license agreement you may have executed\n      with Licensor regarding such Contributions.\n\n   6. Trademarks. This License does not grant permission to use the trade\n      names, trademarks, service marks, or product names of the Licensor,\n      except as required for reasonable and customary use in describing the\n      origin of the Work and reproducing the content of the NOTICE file.\n\n   7. Disclaimer of Warranty. Unless required by applicable law or\n      agreed to in writing, Licensor provides the Work (and each\n      Contributor provides its Contributions) on an "AS IS" BASIS,\n      WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or\n      implied, including, without limitation, any warranties or conditions\n      of TITLE, NON-INFRINGEMENT, MERCHANTABILITY, or FITNESS FOR A\n      PARTICULAR PURPOSE. You are solely responsible for determining the\n      appropriateness of using or redistributing the Work and assume any\n      risks associated with Your exercise of permissions under this License.\n\n   8. Limitation of Liability. In no event and under no legal theory,\n      whether in tort (including negligence), contract, or otherwise,\n      unless required by applicable law (such as deliberate and grossly\n      negligent acts) or agreed to in writing, shall any Contributor be\n      liable to You for damages, including any direct, indirect, special,\n      incidental, or consequential damages of any character arising as a\n      result of this License or out of the use or inability to use the\n      Work (including but not limited to damages for loss of goodwill,\n      work stoppage, computer failure or malfunction, or any and all\n      other commercial damages or losses), even if such Contributor\n      has been advised of the possibility of such damages.\n\n   9. Accepting Warranty or Additional Liability. While redistributing\n      the Work or Derivative Works thereof, You may choose to offer,\n      and charge a fee for, acceptance of support, warranty, indemnity,\n      or other liability obligations and/or rights consistent with this\n      License. However, in accepting such obligations, You may act only\n      on Your own behalf and on Your sole responsibility, not on behalf\n      of any other Contributor, and only if You agree to indemnify,\n      defend, and hold each Contributor harmless for any liability\n      incurred by, or claims asserted against, such Contributor by reason\n      of your accepting any such warranty or additional liability.\n\n   END OF TERMS AND CONDITIONS\n\n   APPENDIX: How to apply the Apache License to your work.\n\n      To apply the Apache License to your work, attach the following\n      boilerplate notice, with the fields enclosed by brackets "[]"\n      replaced with your own identifying information. (Don\'t include\n      the brackets!)  The text should be enclosed in the appropriate\n      comment syntax for the file format. We also recommend that a\n      file or class name and description of purpose be included on the\n      same "printed page" as the copyright notice for easier\n      identification within third-party archives.\n\n   Copyright [yyyy] [name of copyright owner]\n\n   Licensed under the Apache License, Version 2.0 (the "License");\n   you may not use this file except in compliance with the License.\n   You may obtain a copy of the License at\n\n       http://www.apache.org/licenses/LICENSE-2.0\n\n   Unless required by applicable law or agreed to in writing, software\n   distributed under the License is distributed on an "AS IS" BASIS,\n   WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.\n   See the License for the specific language governing permissions and\n   limitations under the License.\n'
-              }
-            </pre>
-          </details>
-        </div>
-
-        <hr />
-
-        <div className="license-entry">
-          <h3>{"bare-path"}</h3>
-          <p>
-            <strong>License:</strong> {"Apache-2.0"}
-          </p>
-          <p>
-            <strong>Version(s):</strong> {"3.0.0"}
-          </p>
-          <p>
-            <strong>Description:</strong>{" "}
-            {"Path manipulation library for JavaScript"}
-          </p>
-          <p>
-            <strong>Author:</strong> {"Holepunch"}
-          </p>
-          <p>
-            <strong>Homepage:</strong>{" "}
-            <a
-              href={"https://github.com/holepunchto/bare-path#readme"}
-              target="_blank"
-              rel="noopener noreferrer">
-              Link
-            </a>
-          </p>
-          <details>
-            <summary>Full License Text</summary>
-            <pre className="license-text">
-              {
-                '                                 Apache License\n                           Version 2.0, January 2004\n                        http://www.apache.org/licenses/\n\n   TERMS AND CONDITIONS FOR USE, REPRODUCTION, AND DISTRIBUTION\n\n   1. Definitions.\n\n      "License" shall mean the terms and conditions for use, reproduction,\n      and distribution as defined by Sections 1 through 9 of this document.\n\n      "Licensor" shall mean the copyright owner or entity authorized by\n      the copyright owner that is granting the License.\n\n      "Legal Entity" shall mean the union of the acting entity and all\n      other entities that control, are controlled by, or are under common\n      control with that entity. For the purposes of this definition,\n      "control" means (i) the power, direct or indirect, to cause the\n      direction or management of such entity, whether by contract or\n      otherwise, or (ii) ownership of fifty percent (50%) or more of the\n      outstanding shares, or (iii) beneficial ownership of such entity.\n\n      "You" (or "Your") shall mean an individual or Legal Entity\n      exercising permissions granted by this License.\n\n      "Source" form shall mean the preferred form for making modifications,\n      including but not limited to software source code, documentation\n      source, and configuration files.\n\n      "Object" form shall mean any form resulting from mechanical\n      transformation or translation of a Source form, including but\n      not limited to compiled object code, generated documentation,\n      and conversions to other media types.\n\n      "Work" shall mean the work of authorship, whether in Source or\n      Object form, made available under the License, as indicated by a\n      copyright notice that is included in or attached to the work\n      (an example is provided in the Appendix below).\n\n      "Derivative Works" shall mean any work, whether in Source or Object\n      form, that is based on (or derived from) the Work and for which the\n      editorial revisions, annotations, elaborations, or other modifications\n      represent, as a whole, an original work of authorship. For the purposes\n      of this License, Derivative Works shall not include works that remain\n      separable from, or merely link (or bind by name) to the interfaces of,\n      the Work and Derivative Works thereof.\n\n      "Contribution" shall mean any work of authorship, including\n      the original version of the Work and any modifications or additions\n      to that Work or Derivative Works thereof, that is intentionally\n      submitted to Licensor for inclusion in the Work by the copyright owner\n      or by an individual or Legal Entity authorized to submit on behalf of\n      the copyright owner. For the purposes of this definition, "submitted"\n      means any form of electronic, verbal, or written communication sent\n      to the Licensor or its representatives, including but not limited to\n      communication on electronic mailing lists, source code control systems,\n      and issue tracking systems that are managed by, or on behalf of, the\n      Licensor for the purpose of discussing and improving the Work, but\n      excluding communication that is conspicuously marked or otherwise\n      designated in writing by the copyright owner as "Not a Contribution."\n\n      "Contributor" shall mean Licensor and any individual or Legal Entity\n      on behalf of whom a Contribution has been received by Licensor and\n      subsequently incorporated within the Work.\n\n   2. Grant of Copyright License. Subject to the terms and conditions of\n      this License, each Contributor hereby grants to You a perpetual,\n      worldwide, non-exclusive, no-charge, royalty-free, irrevocable\n      copyright license to reproduce, prepare Derivative Works of,\n      publicly display, publicly perform, sublicense, and distribute the\n      Work and such Derivative Works in Source or Object form.\n\n   3. Grant of Patent License. Subject to the terms and conditions of\n      this License, each Contributor hereby grants to You a perpetual,\n      worldwide, non-exclusive, no-charge, royalty-free, irrevocable\n      (except as stated in this section) patent license to make, have made,\n      use, offer to sell, sell, import, and otherwise transfer the Work,\n      where such license applies only to those patent claims licensable\n      by such Contributor that are necessarily infringed by their\n      Contribution(s) alone or by combination of their Contribution(s)\n      with the Work to which such Contribution(s) was submitted. If You\n      institute patent litigation against any entity (including a\n      cross-claim or counterclaim in a lawsuit) alleging that the Work\n      or a Contribution incorporated within the Work constitutes direct\n      or contributory patent infringement, then any patent licenses\n      granted to You under this License for that Work shall terminate\n      as of the date such litigation is filed.\n\n   4. Redistribution. You may reproduce and distribute copies of the\n      Work or Derivative Works thereof in any medium, with or without\n      modifications, and in Source or Object form, provided that You\n      meet the following conditions:\n\n      (a) You must give any other recipients of the Work or\n          Derivative Works a copy of this License; and\n\n      (b) You must cause any modified files to carry prominent notices\n          stating that You changed the files; and\n\n      (c) You must retain, in the Source form of any Derivative Works\n          that You distribute, all copyright, patent, trademark, and\n          attribution notices from the Source form of the Work,\n          excluding those notices that do not pertain to any part of\n          the Derivative Works; and\n\n      (d) If the Work includes a "NOTICE" text file as part of its\n          distribution, then any Derivative Works that You distribute must\n          include a readable copy of the attribution notices contained\n          within such NOTICE file, excluding those notices that do not\n          pertain to any part of the Derivative Works, in at least one\n          of the following places: within a NOTICE text file distributed\n          as part of the Derivative Works; within the Source form or\n          documentation, if provided along with the Derivative Works; or,\n          within a display generated by the Derivative Works, if and\n          wherever such third-party notices normally appear. The contents\n          of the NOTICE file are for informational purposes only and\n          do not modify the License. You may add Your own attribution\n          notices within Derivative Works that You distribute, alongside\n          or as an addendum to the NOTICE text from the Work, provided\n          that such additional attribution notices cannot be construed\n          as modifying the License.\n\n      You may add Your own copyright statement to Your modifications and\n      may provide additional or different license terms and conditions\n      for use, reproduction, or distribution of Your modifications, or\n      for any such Derivative Works as a whole, provided Your use,\n      reproduction, and distribution of the Work otherwise complies with\n      the conditions stated in this License.\n\n   5. Submission of Contributions. Unless You explicitly state otherwise,\n      any Contribution intentionally submitted for inclusion in the Work\n      by You to the Licensor shall be under the terms and conditions of\n      this License, without any additional terms or conditions.\n      Notwithstanding the above, nothing herein shall supersede or modify\n      the terms of any separate license agreement you may have executed\n      with Licensor regarding such Contributions.\n\n   6. Trademarks. This License does not grant permission to use the trade\n      names, trademarks, service marks, or product names of the Licensor,\n      except as required for reasonable and customary use in describing the\n      origin of the Work and reproducing the content of the NOTICE file.\n\n   7. Disclaimer of Warranty. Unless required by applicable law or\n      agreed to in writing, Licensor provides the Work (and each\n      Contributor provides its Contributions) on an "AS IS" BASIS,\n      WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or\n      implied, including, without limitation, any warranties or conditions\n      of TITLE, NON-INFRINGEMENT, MERCHANTABILITY, or FITNESS FOR A\n      PARTICULAR PURPOSE. You are solely responsible for determining the\n      appropriateness of using or redistributing the Work and assume any\n      risks associated with Your exercise of permissions under this License.\n\n   8. Limitation of Liability. In no event and under no legal theory,\n      whether in tort (including negligence), contract, or otherwise,\n      unless required by applicable law (such as deliberate and grossly\n      negligent acts) or agreed to in writing, shall any Contributor be\n      liable to You for damages, including any direct, indirect, special,\n      incidental, or consequential damages of any character arising as a\n      result of this License or out of the use or inability to use the\n      Work (including but not limited to damages for loss of goodwill,\n      work stoppage, computer failure or malfunction, or any and all\n      other commercial damages or losses), even if such Contributor\n      has been advised of the possibility of such damages.\n\n   9. Accepting Warranty or Additional Liability. While redistributing\n      the Work or Derivative Works thereof, You may choose to offer,\n      and charge a fee for, acceptance of support, warranty, indemnity,\n      or other liability obligations and/or rights consistent with this\n      License. However, in accepting such obligations, You may act only\n      on Your own behalf and on Your sole responsibility, not on behalf\n      of any other Contributor, and only if You agree to indemnify,\n      defend, and hold each Contributor harmless for any liability\n      incurred by, or claims asserted against, such Contributor by reason\n      of your accepting any such warranty or additional liability.\n\n   END OF TERMS AND CONDITIONS\n\n   APPENDIX: How to apply the Apache License to your work.\n\n      To apply the Apache License to your work, attach the following\n      boilerplate notice, with the fields enclosed by brackets "[]"\n      replaced with your own identifying information. (Don\'t include\n      the brackets!)  The text should be enclosed in the appropriate\n      comment syntax for the file format. We also recommend that a\n      file or class name and description of purpose be included on the\n      same "printed page" as the copyright notice for easier\n      identification within third-party archives.\n\n   Copyright [yyyy] [name of copyright owner]\n\n   Licensed under the Apache License, Version 2.0 (the "License");\n   you may not use this file except in compliance with the License.\n   You may obtain a copy of the License at\n\n       http://www.apache.org/licenses/LICENSE-2.0\n\n   Unless required by applicable law or agreed to in writing, software\n   distributed under the License is distributed on an "AS IS" BASIS,\n   WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.\n   See the License for the specific language governing permissions and\n   limitations under the License.\n'
-              }
-            </pre>
-          </details>
-        </div>
-
-        <hr />
-
-        <div className="license-entry">
-          <h3>{"bare-stream"}</h3>
-          <p>
-            <strong>License:</strong> {"Apache-2.0"}
-          </p>
-          <p>
-            <strong>Version(s):</strong> {"2.7.0"}
-          </p>
-          <p>
-            <strong>Description:</strong> {"Streaming data for JavaScript"}
-          </p>
-          <p>
-            <strong>Author:</strong> {"Holepunch"}
-          </p>
-          <p>
-            <strong>Homepage:</strong>{" "}
-            <a
-              href={"https://github.com/holepunchto/bare-stream#readme"}
-              target="_blank"
-              rel="noopener noreferrer">
-              Link
-            </a>
-          </p>
-          <details>
-            <summary>Full License Text</summary>
-            <pre className="license-text">
-              {
-                '                                 Apache License\n                           Version 2.0, January 2004\n                        http://www.apache.org/licenses/\n\n   TERMS AND CONDITIONS FOR USE, REPRODUCTION, AND DISTRIBUTION\n\n   1. Definitions.\n\n      "License" shall mean the terms and conditions for use, reproduction,\n      and distribution as defined by Sections 1 through 9 of this document.\n\n      "Licensor" shall mean the copyright owner or entity authorized by\n      the copyright owner that is granting the License.\n\n      "Legal Entity" shall mean the union of the acting entity and all\n      other entities that control, are controlled by, or are under common\n      control with that entity. For the purposes of this definition,\n      "control" means (i) the power, direct or indirect, to cause the\n      direction or management of such entity, whether by contract or\n      otherwise, or (ii) ownership of fifty percent (50%) or more of the\n      outstanding shares, or (iii) beneficial ownership of such entity.\n\n      "You" (or "Your") shall mean an individual or Legal Entity\n      exercising permissions granted by this License.\n\n      "Source" form shall mean the preferred form for making modifications,\n      including but not limited to software source code, documentation\n      source, and configuration files.\n\n      "Object" form shall mean any form resulting from mechanical\n      transformation or translation of a Source form, including but\n      not limited to compiled object code, generated documentation,\n      and conversions to other media types.\n\n      "Work" shall mean the work of authorship, whether in Source or\n      Object form, made available under the License, as indicated by a\n      copyright notice that is included in or attached to the work\n      (an example is provided in the Appendix below).\n\n      "Derivative Works" shall mean any work, whether in Source or Object\n      form, that is based on (or derived from) the Work and for which the\n      editorial revisions, annotations, elaborations, or other modifications\n      represent, as a whole, an original work of authorship. For the purposes\n      of this License, Derivative Works shall not include works that remain\n      separable from, or merely link (or bind by name) to the interfaces of,\n      the Work and Derivative Works thereof.\n\n      "Contribution" shall mean any work of authorship, including\n      the original version of the Work and any modifications or additions\n      to that Work or Derivative Works thereof, that is intentionally\n      submitted to Licensor for inclusion in the Work by the copyright owner\n      or by an individual or Legal Entity authorized to submit on behalf of\n      the copyright owner. For the purposes of this definition, "submitted"\n      means any form of electronic, verbal, or written communication sent\n      to the Licensor or its representatives, including but not limited to\n      communication on electronic mailing lists, source code control systems,\n      and issue tracking systems that are managed by, or on behalf of, the\n      Licensor for the purpose of discussing and improving the Work, but\n      excluding communication that is conspicuously marked or otherwise\n      designated in writing by the copyright owner as "Not a Contribution."\n\n      "Contributor" shall mean Licensor and any individual or Legal Entity\n      on behalf of whom a Contribution has been received by Licensor and\n      subsequently incorporated within the Work.\n\n   2. Grant of Copyright License. Subject to the terms and conditions of\n      this License, each Contributor hereby grants to You a perpetual,\n      worldwide, non-exclusive, no-charge, royalty-free, irrevocable\n      copyright license to reproduce, prepare Derivative Works of,\n      publicly display, publicly perform, sublicense, and distribute the\n      Work and such Derivative Works in Source or Object form.\n\n   3. Grant of Patent License. Subject to the terms and conditions of\n      this License, each Contributor hereby grants to You a perpetual,\n      worldwide, non-exclusive, no-charge, royalty-free, irrevocable\n      (except as stated in this section) patent license to make, have made,\n      use, offer to sell, sell, import, and otherwise transfer the Work,\n      where such license applies only to those patent claims licensable\n      by such Contributor that are necessarily infringed by their\n      Contribution(s) alone or by combination of their Contribution(s)\n      with the Work to which such Contribution(s) was submitted. If You\n      institute patent litigation against any entity (including a\n      cross-claim or counterclaim in a lawsuit) alleging that the Work\n      or a Contribution incorporated within the Work constitutes direct\n      or contributory patent infringement, then any patent licenses\n      granted to You under this License for that Work shall terminate\n      as of the date such litigation is filed.\n\n   4. Redistribution. You may reproduce and distribute copies of the\n      Work or Derivative Works thereof in any medium, with or without\n      modifications, and in Source or Object form, provided that You\n      meet the following conditions:\n\n      (a) You must give any other recipients of the Work or\n          Derivative Works a copy of this License; and\n\n      (b) You must cause any modified files to carry prominent notices\n          stating that You changed the files; and\n\n      (c) You must retain, in the Source form of any Derivative Works\n          that You distribute, all copyright, patent, trademark, and\n          attribution notices from the Source form of the Work,\n          excluding those notices that do not pertain to any part of\n          the Derivative Works; and\n\n      (d) If the Work includes a "NOTICE" text file as part of its\n          distribution, then any Derivative Works that You distribute must\n          include a readable copy of the attribution notices contained\n          within such NOTICE file, excluding those notices that do not\n          pertain to any part of the Derivative Works, in at least one\n          of the following places: within a NOTICE text file distributed\n          as part of the Derivative Works; within the Source form or\n          documentation, if provided along with the Derivative Works; or,\n          within a display generated by the Derivative Works, if and\n          wherever such third-party notices normally appear. The contents\n          of the NOTICE file are for informational purposes only and\n          do not modify the License. You may add Your own attribution\n          notices within Derivative Works that You distribute, alongside\n          or as an addendum to the NOTICE text from the Work, provided\n          that such additional attribution notices cannot be construed\n          as modifying the License.\n\n      You may add Your own copyright statement to Your modifications and\n      may provide additional or different license terms and conditions\n      for use, reproduction, or distribution of Your modifications, or\n      for any such Derivative Works as a whole, provided Your use,\n      reproduction, and distribution of the Work otherwise complies with\n      the conditions stated in this License.\n\n   5. Submission of Contributions. Unless You explicitly state otherwise,\n      any Contribution intentionally submitted for inclusion in the Work\n      by You to the Licensor shall be under the terms and conditions of\n      this License, without any additional terms or conditions.\n      Notwithstanding the above, nothing herein shall supersede or modify\n      the terms of any separate license agreement you may have executed\n      with Licensor regarding such Contributions.\n\n   6. Trademarks. This License does not grant permission to use the trade\n      names, trademarks, service marks, or product names of the Licensor,\n      except as required for reasonable and customary use in describing the\n      origin of the Work and reproducing the content of the NOTICE file.\n\n   7. Disclaimer of Warranty. Unless required by applicable law or\n      agreed to in writing, Licensor provides the Work (and each\n      Contributor provides its Contributions) on an "AS IS" BASIS,\n      WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or\n      implied, including, without limitation, any warranties or conditions\n      of TITLE, NON-INFRINGEMENT, MERCHANTABILITY, or FITNESS FOR A\n      PARTICULAR PURPOSE. You are solely responsible for determining the\n      appropriateness of using or redistributing the Work and assume any\n      risks associated with Your exercise of permissions under this License.\n\n   8. Limitation of Liability. In no event and under no legal theory,\n      whether in tort (including negligence), contract, or otherwise,\n      unless required by applicable law (such as deliberate and grossly\n      negligent acts) or agreed to in writing, shall any Contributor be\n      liable to You for damages, including any direct, indirect, special,\n      incidental, or consequential damages of any character arising as a\n      result of this License or out of the use or inability to use the\n      Work (including but not limited to damages for loss of goodwill,\n      work stoppage, computer failure or malfunction, or any and all\n      other commercial damages or losses), even if such Contributor\n      has been advised of the possibility of such damages.\n\n   9. Accepting Warranty or Additional Liability. While redistributing\n      the Work or Derivative Works thereof, You may choose to offer,\n      and charge a fee for, acceptance of support, warranty, indemnity,\n      or other liability obligations and/or rights consistent with this\n      License. However, in accepting such obligations, You may act only\n      on Your own behalf and on Your sole responsibility, not on behalf\n      of any other Contributor, and only if You agree to indemnify,\n      defend, and hold each Contributor harmless for any liability\n      incurred by, or claims asserted against, such Contributor by reason\n      of your accepting any such warranty or additional liability.\n\n   END OF TERMS AND CONDITIONS\n\n   APPENDIX: How to apply the Apache License to your work.\n\n      To apply the Apache License to your work, attach the following\n      boilerplate notice, with the fields enclosed by brackets "[]"\n      replaced with your own identifying information. (Don\'t include\n      the brackets!)  The text should be enclosed in the appropriate\n      comment syntax for the file format. We also recommend that a\n      file or class name and description of purpose be included on the\n      same "printed page" as the copyright notice for easier\n      identification within third-party archives.\n\n   Copyright [yyyy] [name of copyright owner]\n\n   Licensed under the Apache License, Version 2.0 (the "License");\n   you may not use this file except in compliance with the License.\n   You may obtain a copy of the License at\n\n       http://www.apache.org/licenses/LICENSE-2.0\n\n   Unless required by applicable law or agreed to in writing, software\n   distributed under the License is distributed on an "AS IS" BASIS,\n   WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.\n   See the License for the specific language governing permissions and\n   limitations under the License.\n'
-              }
-            </pre>
-          </details>
-        </div>
-
-        <hr />
-
-        <div className="license-entry">
-          <h3>{"bare-url"}</h3>
-          <p>
-            <strong>License:</strong> {"Apache-2.0"}
-          </p>
-          <p>
-            <strong>Version(s):</strong> {"2.3.2"}
-          </p>
-          <p>
-            <strong>Description:</strong>{" "}
-            {"WHATWG URL implementation for JavaScript"}
-          </p>
-          <p>
-            <strong>Author:</strong> {"Holepunch"}
-          </p>
-          <p>
-            <strong>Homepage:</strong>{" "}
-            <a
-              href={"https://github.com/holepunchto/bare-url"}
-              target="_blank"
-              rel="noopener noreferrer">
-              Link
-            </a>
-          </p>
-          <details>
-            <summary>Full License Text</summary>
-            <pre className="license-text">
-              {
-                '                                 Apache License\n                           Version 2.0, January 2004\n                        http://www.apache.org/licenses/\n\n   TERMS AND CONDITIONS FOR USE, REPRODUCTION, AND DISTRIBUTION\n\n   1. Definitions.\n\n      "License" shall mean the terms and conditions for use, reproduction,\n      and distribution as defined by Sections 1 through 9 of this document.\n\n      "Licensor" shall mean the copyright owner or entity authorized by\n      the copyright owner that is granting the License.\n\n      "Legal Entity" shall mean the union of the acting entity and all\n      other entities that control, are controlled by, or are under common\n      control with that entity. For the purposes of this definition,\n      "control" means (i) the power, direct or indirect, to cause the\n      direction or management of such entity, whether by contract or\n      otherwise, or (ii) ownership of fifty percent (50%) or more of the\n      outstanding shares, or (iii) beneficial ownership of such entity.\n\n      "You" (or "Your") shall mean an individual or Legal Entity\n      exercising permissions granted by this License.\n\n      "Source" form shall mean the preferred form for making modifications,\n      including but not limited to software source code, documentation\n      source, and configuration files.\n\n      "Object" form shall mean any form resulting from mechanical\n      transformation or translation of a Source form, including but\n      not limited to compiled object code, generated documentation,\n      and conversions to other media types.\n\n      "Work" shall mean the work of authorship, whether in Source or\n      Object form, made available under the License, as indicated by a\n      copyright notice that is included in or attached to the work\n      (an example is provided in the Appendix below).\n\n      "Derivative Works" shall mean any work, whether in Source or Object\n      form, that is based on (or derived from) the Work and for which the\n      editorial revisions, annotations, elaborations, or other modifications\n      represent, as a whole, an original work of authorship. For the purposes\n      of this License, Derivative Works shall not include works that remain\n      separable from, or merely link (or bind by name) to the interfaces of,\n      the Work and Derivative Works thereof.\n\n      "Contribution" shall mean any work of authorship, including\n      the original version of the Work and any modifications or additions\n      to that Work or Derivative Works thereof, that is intentionally\n      submitted to Licensor for inclusion in the Work by the copyright owner\n      or by an individual or Legal Entity authorized to submit on behalf of\n      the copyright owner. For the purposes of this definition, "submitted"\n      means any form of electronic, verbal, or written communication sent\n      to the Licensor or its representatives, including but not limited to\n      communication on electronic mailing lists, source code control systems,\n      and issue tracking systems that are managed by, or on behalf of, the\n      Licensor for the purpose of discussing and improving the Work, but\n      excluding communication that is conspicuously marked or otherwise\n      designated in writing by the copyright owner as "Not a Contribution."\n\n      "Contributor" shall mean Licensor and any individual or Legal Entity\n      on behalf of whom a Contribution has been received by Licensor and\n      subsequently incorporated within the Work.\n\n   2. Grant of Copyright License. Subject to the terms and conditions of\n      this License, each Contributor hereby grants to You a perpetual,\n      worldwide, non-exclusive, no-charge, royalty-free, irrevocable\n      copyright license to reproduce, prepare Derivative Works of,\n      publicly display, publicly perform, sublicense, and distribute the\n      Work and such Derivative Works in Source or Object form.\n\n   3. Grant of Patent License. Subject to the terms and conditions of\n      this License, each Contributor hereby grants to You a perpetual,\n      worldwide, non-exclusive, no-charge, royalty-free, irrevocable\n      (except as stated in this section) patent license to make, have made,\n      use, offer to sell, sell, import, and otherwise transfer the Work,\n      where such license applies only to those patent claims licensable\n      by such Contributor that are necessarily infringed by their\n      Contribution(s) alone or by combination of their Contribution(s)\n      with the Work to which such Contribution(s) was submitted. If You\n      institute patent litigation against any entity (including a\n      cross-claim or counterclaim in a lawsuit) alleging that the Work\n      or a Contribution incorporated within the Work constitutes direct\n      or contributory patent infringement, then any patent licenses\n      granted to You under this License for that Work shall terminate\n      as of the date such litigation is filed.\n\n   4. Redistribution. You may reproduce and distribute copies of the\n      Work or Derivative Works thereof in any medium, with or without\n      modifications, and in Source or Object form, provided that You\n      meet the following conditions:\n\n      (a) You must give any other recipients of the Work or\n          Derivative Works a copy of this License; and\n\n      (b) You must cause any modified files to carry prominent notices\n          stating that You changed the files; and\n\n      (c) You must retain, in the Source form of any Derivative Works\n          that You distribute, all copyright, patent, trademark, and\n          attribution notices from the Source form of the Work,\n          excluding those notices that do not pertain to any part of\n          the Derivative Works; and\n\n      (d) If the Work includes a "NOTICE" text file as part of its\n          distribution, then any Derivative Works that You distribute must\n          include a readable copy of the attribution notices contained\n          within such NOTICE file, excluding those notices that do not\n          pertain to any part of the Derivative Works, in at least one\n          of the following places: within a NOTICE text file distributed\n          as part of the Derivative Works; within the Source form or\n          documentation, if provided along with the Derivative Works; or,\n          within a display generated by the Derivative Works, if and\n          wherever such third-party notices normally appear. The contents\n          of the NOTICE file are for informational purposes only and\n          do not modify the License. You may add Your own attribution\n          notices within Derivative Works that You distribute, alongside\n          or as an addendum to the NOTICE text from the Work, provided\n          that such additional attribution notices cannot be construed\n          as modifying the License.\n\n      You may add Your own copyright statement to Your modifications and\n      may provide additional or different license terms and conditions\n      for use, reproduction, or distribution of Your modifications, or\n      for any such Derivative Works as a whole, provided Your use,\n      reproduction, and distribution of the Work otherwise complies with\n      the conditions stated in this License.\n\n   5. Submission of Contributions. Unless You explicitly state otherwise,\n      any Contribution intentionally submitted for inclusion in the Work\n      by You to the Licensor shall be under the terms and conditions of\n      this License, without any additional terms or conditions.\n      Notwithstanding the above, nothing herein shall supersede or modify\n      the terms of any separate license agreement you may have executed\n      with Licensor regarding such Contributions.\n\n   6. Trademarks. This License does not grant permission to use the trade\n      names, trademarks, service marks, or product names of the Licensor,\n      except as required for reasonable and customary use in describing the\n      origin of the Work and reproducing the content of the NOTICE file.\n\n   7. Disclaimer of Warranty. Unless required by applicable law or\n      agreed to in writing, Licensor provides the Work (and each\n      Contributor provides its Contributions) on an "AS IS" BASIS,\n      WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or\n      implied, including, without limitation, any warranties or conditions\n      of TITLE, NON-INFRINGEMENT, MERCHANTABILITY, or FITNESS FOR A\n      PARTICULAR PURPOSE. You are solely responsible for determining the\n      appropriateness of using or redistributing the Work and assume any\n      risks associated with Your exercise of permissions under this License.\n\n   8. Limitation of Liability. In no event and under no legal theory,\n      whether in tort (including negligence), contract, or otherwise,\n      unless required by applicable law (such as deliberate and grossly\n      negligent acts) or agreed to in writing, shall any Contributor be\n      liable to You for damages, including any direct, indirect, special,\n      incidental, or consequential damages of any character arising as a\n      result of this License or out of the use or inability to use the\n      Work (including but not limited to damages for loss of goodwill,\n      work stoppage, computer failure or malfunction, or any and all\n      other commercial damages or losses), even if such Contributor\n      has been advised of the possibility of such damages.\n\n   9. Accepting Warranty or Additional Liability. While redistributing\n      the Work or Derivative Works thereof, You may choose to offer,\n      and charge a fee for, acceptance of support, warranty, indemnity,\n      or other liability obligations and/or rights consistent with this\n      License. However, in accepting such obligations, You may act only\n      on Your own behalf and on Your sole responsibility, not on behalf\n      of any other Contributor, and only if You agree to indemnify,\n      defend, and hold each Contributor harmless for any liability\n      incurred by, or claims asserted against, such Contributor by reason\n      of your accepting any such warranty or additional liability.\n\n   END OF TERMS AND CONDITIONS\n\n   APPENDIX: How to apply the Apache License to your work.\n\n      To apply the Apache License to your work, attach the following\n      boilerplate notice, with the fields enclosed by brackets "[]"\n      replaced with your own identifying information. (Don\'t include\n      the brackets!)  The text should be enclosed in the appropriate\n      comment syntax for the file format. We also recommend that a\n      file or class name and description of purpose be included on the\n      same "printed page" as the copyright notice for easier\n      identification within third-party archives.\n\n   Copyright [yyyy] [name of copyright owner]\n\n   Licensed under the Apache License, Version 2.0 (the "License");\n   you may not use this file except in compliance with the License.\n   You may obtain a copy of the License at\n\n       http://www.apache.org/licenses/LICENSE-2.0\n\n   Unless required by applicable law or agreed to in writing, software\n   distributed under the License is distributed on an "AS IS" BASIS,\n   WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.\n   See the License for the specific language governing permissions and\n   limitations under the License.\n'
-              }
-            </pre>
-          </details>
-        </div>
-
-        <hr />
-
-        <div className="license-entry">
           <h3>{"baseline-browser-mapping"}</h3>
           <p>
             <strong>License:</strong> {"Apache-2.0"}
           </p>
           <p>
-            <strong>Version(s):</strong> {"2.8.30"}
+            <strong>Version(s):</strong> {"2.8.31"}
           </p>
           <p>
             <strong>Description:</strong>{" "}
@@ -1051,42 +764,6 @@ const ThirdPartyLicenses = () => {
         <hr />
 
         <div className="license-entry">
-          <h3>{"events-universal"}</h3>
-          <p>
-            <strong>License:</strong> {"Apache-2.0"}
-          </p>
-          <p>
-            <strong>Version(s):</strong> {"1.0.1"}
-          </p>
-          <p>
-            <strong>Description:</strong>{" "}
-            {"Universal wrapper for the Node.js events module"}
-          </p>
-          <p>
-            <strong>Author:</strong> {"Holepunch"}
-          </p>
-          <p>
-            <strong>Homepage:</strong>{" "}
-            <a
-              href={"https://github.com/holepunchto/events-universal#readme"}
-              target="_blank"
-              rel="noopener noreferrer">
-              Link
-            </a>
-          </p>
-          <details>
-            <summary>Full License Text</summary>
-            <pre className="license-text">
-              {
-                '                                 Apache License\n                           Version 2.0, January 2004\n                        http://www.apache.org/licenses/\n\n   TERMS AND CONDITIONS FOR USE, REPRODUCTION, AND DISTRIBUTION\n\n   1. Definitions.\n\n      "License" shall mean the terms and conditions for use, reproduction,\n      and distribution as defined by Sections 1 through 9 of this document.\n\n      "Licensor" shall mean the copyright owner or entity authorized by\n      the copyright owner that is granting the License.\n\n      "Legal Entity" shall mean the union of the acting entity and all\n      other entities that control, are controlled by, or are under common\n      control with that entity. For the purposes of this definition,\n      "control" means (i) the power, direct or indirect, to cause the\n      direction or management of such entity, whether by contract or\n      otherwise, or (ii) ownership of fifty percent (50%) or more of the\n      outstanding shares, or (iii) beneficial ownership of such entity.\n\n      "You" (or "Your") shall mean an individual or Legal Entity\n      exercising permissions granted by this License.\n\n      "Source" form shall mean the preferred form for making modifications,\n      including but not limited to software source code, documentation\n      source, and configuration files.\n\n      "Object" form shall mean any form resulting from mechanical\n      transformation or translation of a Source form, including but\n      not limited to compiled object code, generated documentation,\n      and conversions to other media types.\n\n      "Work" shall mean the work of authorship, whether in Source or\n      Object form, made available under the License, as indicated by a\n      copyright notice that is included in or attached to the work\n      (an example is provided in the Appendix below).\n\n      "Derivative Works" shall mean any work, whether in Source or Object\n      form, that is based on (or derived from) the Work and for which the\n      editorial revisions, annotations, elaborations, or other modifications\n      represent, as a whole, an original work of authorship. For the purposes\n      of this License, Derivative Works shall not include works that remain\n      separable from, or merely link (or bind by name) to the interfaces of,\n      the Work and Derivative Works thereof.\n\n      "Contribution" shall mean any work of authorship, including\n      the original version of the Work and any modifications or additions\n      to that Work or Derivative Works thereof, that is intentionally\n      submitted to Licensor for inclusion in the Work by the copyright owner\n      or by an individual or Legal Entity authorized to submit on behalf of\n      the copyright owner. For the purposes of this definition, "submitted"\n      means any form of electronic, verbal, or written communication sent\n      to the Licensor or its representatives, including but not limited to\n      communication on electronic mailing lists, source code control systems,\n      and issue tracking systems that are managed by, or on behalf of, the\n      Licensor for the purpose of discussing and improving the Work, but\n      excluding communication that is conspicuously marked or otherwise\n      designated in writing by the copyright owner as "Not a Contribution."\n\n      "Contributor" shall mean Licensor and any individual or Legal Entity\n      on behalf of whom a Contribution has been received by Licensor and\n      subsequently incorporated within the Work.\n\n   2. Grant of Copyright License. Subject to the terms and conditions of\n      this License, each Contributor hereby grants to You a perpetual,\n      worldwide, non-exclusive, no-charge, royalty-free, irrevocable\n      copyright license to reproduce, prepare Derivative Works of,\n      publicly display, publicly perform, sublicense, and distribute the\n      Work and such Derivative Works in Source or Object form.\n\n   3. Grant of Patent License. Subject to the terms and conditions of\n      this License, each Contributor hereby grants to You a perpetual,\n      worldwide, non-exclusive, no-charge, royalty-free, irrevocable\n      (except as stated in this section) patent license to make, have made,\n      use, offer to sell, sell, import, and otherwise transfer the Work,\n      where such license applies only to those patent claims licensable\n      by such Contributor that are necessarily infringed by their\n      Contribution(s) alone or by combination of their Contribution(s)\n      with the Work to which such Contribution(s) was submitted. If You\n      institute patent litigation against any entity (including a\n      cross-claim or counterclaim in a lawsuit) alleging that the Work\n      or a Contribution incorporated within the Work constitutes direct\n      or contributory patent infringement, then any patent licenses\n      granted to You under this License for that Work shall terminate\n      as of the date such litigation is filed.\n\n   4. Redistribution. You may reproduce and distribute copies of the\n      Work or Derivative Works thereof in any medium, with or without\n      modifications, and in Source or Object form, provided that You\n      meet the following conditions:\n\n      (a) You must give any other recipients of the Work or\n          Derivative Works a copy of this License; and\n\n      (b) You must cause any modified files to carry prominent notices\n          stating that You changed the files; and\n\n      (c) You must retain, in the Source form of any Derivative Works\n          that You distribute, all copyright, patent, trademark, and\n          attribution notices from the Source form of the Work,\n          excluding those notices that do not pertain to any part of\n          the Derivative Works; and\n\n      (d) If the Work includes a "NOTICE" text file as part of its\n          distribution, then any Derivative Works that You distribute must\n          include a readable copy of the attribution notices contained\n          within such NOTICE file, excluding those notices that do not\n          pertain to any part of the Derivative Works, in at least one\n          of the following places: within a NOTICE text file distributed\n          as part of the Derivative Works; within the Source form or\n          documentation, if provided along with the Derivative Works; or,\n          within a display generated by the Derivative Works, if and\n          wherever such third-party notices normally appear. The contents\n          of the NOTICE file are for informational purposes only and\n          do not modify the License. You may add Your own attribution\n          notices within Derivative Works that You distribute, alongside\n          or as an addendum to the NOTICE text from the Work, provided\n          that such additional attribution notices cannot be construed\n          as modifying the License.\n\n      You may add Your own copyright statement to Your modifications and\n      may provide additional or different license terms and conditions\n      for use, reproduction, or distribution of Your modifications, or\n      for any such Derivative Works as a whole, provided Your use,\n      reproduction, and distribution of the Work otherwise complies with\n      the conditions stated in this License.\n\n   5. Submission of Contributions. Unless You explicitly state otherwise,\n      any Contribution intentionally submitted for inclusion in the Work\n      by You to the Licensor shall be under the terms and conditions of\n      this License, without any additional terms or conditions.\n      Notwithstanding the above, nothing herein shall supersede or modify\n      the terms of any separate license agreement you may have executed\n      with Licensor regarding such Contributions.\n\n   6. Trademarks. This License does not grant permission to use the trade\n      names, trademarks, service marks, or product names of the Licensor,\n      except as required for reasonable and customary use in describing the\n      origin of the Work and reproducing the content of the NOTICE file.\n\n   7. Disclaimer of Warranty. Unless required by applicable law or\n      agreed to in writing, Licensor provides the Work (and each\n      Contributor provides its Contributions) on an "AS IS" BASIS,\n      WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or\n      implied, including, without limitation, any warranties or conditions\n      of TITLE, NON-INFRINGEMENT, MERCHANTABILITY, or FITNESS FOR A\n      PARTICULAR PURPOSE. You are solely responsible for determining the\n      appropriateness of using or redistributing the Work and assume any\n      risks associated with Your exercise of permissions under this License.\n\n   8. Limitation of Liability. In no event and under no legal theory,\n      whether in tort (including negligence), contract, or otherwise,\n      unless required by applicable law (such as deliberate and grossly\n      negligent acts) or agreed to in writing, shall any Contributor be\n      liable to You for damages, including any direct, indirect, special,\n      incidental, or consequential damages of any character arising as a\n      result of this License or out of the use or inability to use the\n      Work (including but not limited to damages for loss of goodwill,\n      work stoppage, computer failure or malfunction, or any and all\n      other commercial damages or losses), even if such Contributor\n      has been advised of the possibility of such damages.\n\n   9. Accepting Warranty or Additional Liability. While redistributing\n      the Work or Derivative Works thereof, You may choose to offer,\n      and charge a fee for, acceptance of support, warranty, indemnity,\n      or other liability obligations and/or rights consistent with this\n      License. However, in accepting such obligations, You may act only\n      on Your own behalf and on Your sole responsibility, not on behalf\n      of any other Contributor, and only if You agree to indemnify,\n      defend, and hold each Contributor harmless for any liability\n      incurred by, or claims asserted against, such Contributor by reason\n      of your accepting any such warranty or additional liability.\n\n   END OF TERMS AND CONDITIONS\n\n   APPENDIX: How to apply the Apache License to your work.\n\n      To apply the Apache License to your work, attach the following\n      boilerplate notice, with the fields enclosed by brackets "[]"\n      replaced with your own identifying information. (Don\'t include\n      the brackets!)  The text should be enclosed in the appropriate\n      comment syntax for the file format. We also recommend that a\n      file or class name and description of purpose be included on the\n      same "printed page" as the copyright notice for easier\n      identification within third-party archives.\n\n   Copyright [yyyy] [name of copyright owner]\n\n   Licensed under the Apache License, Version 2.0 (the "License");\n   you may not use this file except in compliance with the License.\n   You may obtain a copy of the License at\n\n       http://www.apache.org/licenses/LICENSE-2.0\n\n   Unless required by applicable law or agreed to in writing, software\n   distributed under the License is distributed on an "AS IS" BASIS,\n   WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.\n   See the License for the specific language governing permissions and\n   limitations under the License.\n'
-              }
-            </pre>
-          </details>
-        </div>
-
-        <hr />
-
-        <div className="license-entry">
           <h3>{"human-signals"}</h3>
           <p>
             <strong>License:</strong> {"Apache-2.0"}
@@ -1188,7 +865,7 @@ const ThirdPartyLicenses = () => {
             <strong>License:</strong> {"Apache-2.0"}
           </p>
           <p>
-            <strong>Version(s):</strong> {"0.32.6"}
+            <strong>Version(s):</strong> {"0.33.5"}
           </p>
           <p>
             <strong>Description:</strong>{" "}
@@ -1202,7 +879,7 @@ const ThirdPartyLicenses = () => {
           <p>
             <strong>Homepage:</strong>{" "}
             <a
-              href={"https://github.com/lovell/sharp"}
+              href={"https://sharp.pixelplumbing.com"}
               target="_blank"
               rel="noopener noreferrer">
               Link
@@ -1213,44 +890,6 @@ const ThirdPartyLicenses = () => {
             <pre className="license-text">
               {
                 'Apache License\nVersion 2.0, January 2004\nhttp://www.apache.org/licenses/\n\nTERMS AND CONDITIONS FOR USE, REPRODUCTION, AND DISTRIBUTION\n\n1. Definitions.\n\n"License" shall mean the terms and conditions for use, reproduction, and\ndistribution as defined by Sections 1 through 9 of this document.\n\n"Licensor" shall mean the copyright owner or entity authorized by the copyright\nowner that is granting the License.\n\n"Legal Entity" shall mean the union of the acting entity and all other entities\nthat control, are controlled by, or are under common control with that entity.\nFor the purposes of this definition, "control" means (i) the power, direct or\nindirect, to cause the direction or management of such entity, whether by\ncontract or otherwise, or (ii) ownership of fifty percent (50%) or more of the\noutstanding shares, or (iii) beneficial ownership of such entity.\n\n"You" (or "Your") shall mean an individual or Legal Entity exercising\npermissions granted by this License.\n\n"Source" form shall mean the preferred form for making modifications, including\nbut not limited to software source code, documentation source, and configuration\nfiles.\n\n"Object" form shall mean any form resulting from mechanical transformation or\ntranslation of a Source form, including but not limited to compiled object code,\ngenerated documentation, and conversions to other media types.\n\n"Work" shall mean the work of authorship, whether in Source or Object form, made\navailable under the License, as indicated by a copyright notice that is included\nin or attached to the work (an example is provided in the Appendix below).\n\n"Derivative Works" shall mean any work, whether in Source or Object form, that\nis based on (or derived from) the Work and for which the editorial revisions,\nannotations, elaborations, or other modifications represent, as a whole, an\noriginal work of authorship. For the purposes of this License, Derivative Works\nshall not include works that remain separable from, or merely link (or bind by\nname) to the interfaces of, the Work and Derivative Works thereof.\n\n"Contribution" shall mean any work of authorship, including the original version\nof the Work and any modifications or additions to that Work or Derivative Works\nthereof, that is intentionally submitted to Licensor for inclusion in the Work\nby the copyright owner or by an individual or Legal Entity authorized to submit\non behalf of the copyright owner. For the purposes of this definition,\n"submitted" means any form of electronic, verbal, or written communication sent\nto the Licensor or its representatives, including but not limited to\ncommunication on electronic mailing lists, source code control systems, and\nissue tracking systems that are managed by, or on behalf of, the Licensor for\nthe purpose of discussing and improving the Work, but excluding communication\nthat is conspicuously marked or otherwise designated in writing by the copyright\nowner as "Not a Contribution."\n\n"Contributor" shall mean Licensor and any individual or Legal Entity on behalf\nof whom a Contribution has been received by Licensor and subsequently\nincorporated within the Work.\n\n2. Grant of Copyright License.\n\nSubject to the terms and conditions of this License, each Contributor hereby\ngrants to You a perpetual, worldwide, non-exclusive, no-charge, royalty-free,\nirrevocable copyright license to reproduce, prepare Derivative Works of,\npublicly display, publicly perform, sublicense, and distribute the Work and such\nDerivative Works in Source or Object form.\n\n3. Grant of Patent License.\n\nSubject to the terms and conditions of this License, each Contributor hereby\ngrants to You a perpetual, worldwide, non-exclusive, no-charge, royalty-free,\nirrevocable (except as stated in this section) patent license to make, have\nmade, use, offer to sell, sell, import, and otherwise transfer the Work, where\nsuch license applies only to those patent claims licensable by such Contributor\nthat are necessarily infringed by their Contribution(s) alone or by combination\nof their Contribution(s) with the Work to which such Contribution(s) was\nsubmitted. If You institute patent litigation against any entity (including a\ncross-claim or counterclaim in a lawsuit) alleging that the Work or a\nContribution incorporated within the Work constitutes direct or contributory\npatent infringement, then any patent licenses granted to You under this License\nfor that Work shall terminate as of the date such litigation is filed.\n\n4. Redistribution.\n\nYou may reproduce and distribute copies of the Work or Derivative Works thereof\nin any medium, with or without modifications, and in Source or Object form,\nprovided that You meet the following conditions:\n\nYou must give any other recipients of the Work or Derivative Works a copy of\nthis License; and\nYou must cause any modified files to carry prominent notices stating that You\nchanged the files; and\nYou must retain, in the Source form of any Derivative Works that You distribute,\nall copyright, patent, trademark, and attribution notices from the Source form\nof the Work, excluding those notices that do not pertain to any part of the\nDerivative Works; and\nIf the Work includes a "NOTICE" text file as part of its distribution, then any\nDerivative Works that You distribute must include a readable copy of the\nattribution notices contained within such NOTICE file, excluding those notices\nthat do not pertain to any part of the Derivative Works, in at least one of the\nfollowing places: within a NOTICE text file distributed as part of the\nDerivative Works; within the Source form or documentation, if provided along\nwith the Derivative Works; or, within a display generated by the Derivative\nWorks, if and wherever such third-party notices normally appear. The contents of\nthe NOTICE file are for informational purposes only and do not modify the\nLicense. You may add Your own attribution notices within Derivative Works that\nYou distribute, alongside or as an addendum to the NOTICE text from the Work,\nprovided that such additional attribution notices cannot be construed as\nmodifying the License.\nYou may add Your own copyright statement to Your modifications and may provide\nadditional or different license terms and conditions for use, reproduction, or\ndistribution of Your modifications, or for any such Derivative Works as a whole,\nprovided Your use, reproduction, and distribution of the Work otherwise complies\nwith the conditions stated in this License.\n\n5. Submission of Contributions.\n\nUnless You explicitly state otherwise, any Contribution intentionally submitted\nfor inclusion in the Work by You to the Licensor shall be under the terms and\nconditions of this License, without any additional terms or conditions.\nNotwithstanding the above, nothing herein shall supersede or modify the terms of\nany separate license agreement you may have executed with Licensor regarding\nsuch Contributions.\n\n6. Trademarks.\n\nThis License does not grant permission to use the trade names, trademarks,\nservice marks, or product names of the Licensor, except as required for\nreasonable and customary use in describing the origin of the Work and\nreproducing the content of the NOTICE file.\n\n7. Disclaimer of Warranty.\n\nUnless required by applicable law or agreed to in writing, Licensor provides the\nWork (and each Contributor provides its Contributions) on an "AS IS" BASIS,\nWITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied,\nincluding, without limitation, any warranties or conditions of TITLE,\nNON-INFRINGEMENT, MERCHANTABILITY, or FITNESS FOR A PARTICULAR PURPOSE. You are\nsolely responsible for determining the appropriateness of using or\nredistributing the Work and assume any risks associated with Your exercise of\npermissions under this License.\n\n8. Limitation of Liability.\n\nIn no event and under no legal theory, whether in tort (including negligence),\ncontract, or otherwise, unless required by applicable law (such as deliberate\nand grossly negligent acts) or agreed to in writing, shall any Contributor be\nliable to You for damages, including any direct, indirect, special, incidental,\nor consequential damages of any character arising as a result of this License or\nout of the use or inability to use the Work (including but not limited to\ndamages for loss of goodwill, work stoppage, computer failure or malfunction, or\nany and all other commercial damages or losses), even if such Contributor has\nbeen advised of the possibility of such damages.\n\n9. Accepting Warranty or Additional Liability.\n\nWhile redistributing the Work or Derivative Works thereof, You may choose to\noffer, and charge a fee for, acceptance of support, warranty, indemnity, or\nother liability obligations and/or rights consistent with this License. However,\nin accepting such obligations, You may act only on Your own behalf and on Your\nsole responsibility, not on behalf of any other Contributor, and only if You\nagree to indemnify, defend, and hold each Contributor harmless for any liability\nincurred by, or claims asserted against, such Contributor by reason of your\naccepting any such warranty or additional liability.\n\nEND OF TERMS AND CONDITIONS\n\nAPPENDIX: How to apply the Apache License to your work\n\nTo apply the Apache License to your work, attach the following boilerplate\nnotice, with the fields enclosed by brackets "[]" replaced with your own\nidentifying information. (Don\'t include the brackets!) The text should be\nenclosed in the appropriate comment syntax for the file format. We also\nrecommend that a file or class name and description of purpose be included on\nthe same "printed page" as the copyright notice for easier identification within\nthird-party archives.\n\n   Copyright [yyyy] [name of copyright owner]\n\n   Licensed under the Apache License, Version 2.0 (the "License");\n   you may not use this file except in compliance with the License.\n   You may obtain a copy of the License at\n\n     http://www.apache.org/licenses/LICENSE-2.0\n\n   Unless required by applicable law or agreed to in writing, software\n   distributed under the License is distributed on an "AS IS" BASIS,\n   WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.\n   See the License for the specific language governing permissions and\n   limitations under the License.\n'
-              }
-            </pre>
-          </details>
-        </div>
-
-        <hr />
-
-        <div className="license-entry">
-          <h3>{"text-decoder"}</h3>
-          <p>
-            <strong>License:</strong> {"Apache-2.0"}
-          </p>
-          <p>
-            <strong>Version(s):</strong> {"1.2.3"}
-          </p>
-          <p>
-            <strong>Description:</strong>{" "}
-            {
-              "Streaming text decoder that preserves multibyte Unicode characters"
-            }
-          </p>
-          <p>
-            <strong>Author:</strong> {"Holepunch"}
-          </p>
-          <p>
-            <strong>Homepage:</strong>{" "}
-            <a
-              href={"https://github.com/holepunchto/text-decoder#readme"}
-              target="_blank"
-              rel="noopener noreferrer">
-              Link
-            </a>
-          </p>
-          <details>
-            <summary>Full License Text</summary>
-            <pre className="license-text">
-              {
-                '                                 Apache License\n                           Version 2.0, January 2004\n                        http://www.apache.org/licenses/\n\n   TERMS AND CONDITIONS FOR USE, REPRODUCTION, AND DISTRIBUTION\n\n   1. Definitions.\n\n      "License" shall mean the terms and conditions for use, reproduction,\n      and distribution as defined by Sections 1 through 9 of this document.\n\n      "Licensor" shall mean the copyright owner or entity authorized by\n      the copyright owner that is granting the License.\n\n      "Legal Entity" shall mean the union of the acting entity and all\n      other entities that control, are controlled by, or are under common\n      control with that entity. For the purposes of this definition,\n      "control" means (i) the power, direct or indirect, to cause the\n      direction or management of such entity, whether by contract or\n      otherwise, or (ii) ownership of fifty percent (50%) or more of the\n      outstanding shares, or (iii) beneficial ownership of such entity.\n\n      "You" (or "Your") shall mean an individual or Legal Entity\n      exercising permissions granted by this License.\n\n      "Source" form shall mean the preferred form for making modifications,\n      including but not limited to software source code, documentation\n      source, and configuration files.\n\n      "Object" form shall mean any form resulting from mechanical\n      transformation or translation of a Source form, including but\n      not limited to compiled object code, generated documentation,\n      and conversions to other media types.\n\n      "Work" shall mean the work of authorship, whether in Source or\n      Object form, made available under the License, as indicated by a\n      copyright notice that is included in or attached to the work\n      (an example is provided in the Appendix below).\n\n      "Derivative Works" shall mean any work, whether in Source or Object\n      form, that is based on (or derived from) the Work and for which the\n      editorial revisions, annotations, elaborations, or other modifications\n      represent, as a whole, an original work of authorship. For the purposes\n      of this License, Derivative Works shall not include works that remain\n      separable from, or merely link (or bind by name) to the interfaces of,\n      the Work and Derivative Works thereof.\n\n      "Contribution" shall mean any work of authorship, including\n      the original version of the Work and any modifications or additions\n      to that Work or Derivative Works thereof, that is intentionally\n      submitted to Licensor for inclusion in the Work by the copyright owner\n      or by an individual or Legal Entity authorized to submit on behalf of\n      the copyright owner. For the purposes of this definition, "submitted"\n      means any form of electronic, verbal, or written communication sent\n      to the Licensor or its representatives, including but not limited to\n      communication on electronic mailing lists, source code control systems,\n      and issue tracking systems that are managed by, or on behalf of, the\n      Licensor for the purpose of discussing and improving the Work, but\n      excluding communication that is conspicuously marked or otherwise\n      designated in writing by the copyright owner as "Not a Contribution."\n\n      "Contributor" shall mean Licensor and any individual or Legal Entity\n      on behalf of whom a Contribution has been received by Licensor and\n      subsequently incorporated within the Work.\n\n   2. Grant of Copyright License. Subject to the terms and conditions of\n      this License, each Contributor hereby grants to You a perpetual,\n      worldwide, non-exclusive, no-charge, royalty-free, irrevocable\n      copyright license to reproduce, prepare Derivative Works of,\n      publicly display, publicly perform, sublicense, and distribute the\n      Work and such Derivative Works in Source or Object form.\n\n   3. Grant of Patent License. Subject to the terms and conditions of\n      this License, each Contributor hereby grants to You a perpetual,\n      worldwide, non-exclusive, no-charge, royalty-free, irrevocable\n      (except as stated in this section) patent license to make, have made,\n      use, offer to sell, sell, import, and otherwise transfer the Work,\n      where such license applies only to those patent claims licensable\n      by such Contributor that are necessarily infringed by their\n      Contribution(s) alone or by combination of their Contribution(s)\n      with the Work to which such Contribution(s) was submitted. If You\n      institute patent litigation against any entity (including a\n      cross-claim or counterclaim in a lawsuit) alleging that the Work\n      or a Contribution incorporated within the Work constitutes direct\n      or contributory patent infringement, then any patent licenses\n      granted to You under this License for that Work shall terminate\n      as of the date such litigation is filed.\n\n   4. Redistribution. You may reproduce and distribute copies of the\n      Work or Derivative Works thereof in any medium, with or without\n      modifications, and in Source or Object form, provided that You\n      meet the following conditions:\n\n      (a) You must give any other recipients of the Work or\n          Derivative Works a copy of this License; and\n\n      (b) You must cause any modified files to carry prominent notices\n          stating that You changed the files; and\n\n      (c) You must retain, in the Source form of any Derivative Works\n          that You distribute, all copyright, patent, trademark, and\n          attribution notices from the Source form of the Work,\n          excluding those notices that do not pertain to any part of\n          the Derivative Works; and\n\n      (d) If the Work includes a "NOTICE" text file as part of its\n          distribution, then any Derivative Works that You distribute must\n          include a readable copy of the attribution notices contained\n          within such NOTICE file, excluding those notices that do not\n          pertain to any part of the Derivative Works, in at least one\n          of the following places: within a NOTICE text file distributed\n          as part of the Derivative Works; within the Source form or\n          documentation, if provided along with the Derivative Works; or,\n          within a display generated by the Derivative Works, if and\n          wherever such third-party notices normally appear. The contents\n          of the NOTICE file are for informational purposes only and\n          do not modify the License. You may add Your own attribution\n          notices within Derivative Works that You distribute, alongside\n          or as an addendum to the NOTICE text from the Work, provided\n          that such additional attribution notices cannot be construed\n          as modifying the License.\n\n      You may add Your own copyright statement to Your modifications and\n      may provide additional or different license terms and conditions\n      for use, reproduction, or distribution of Your modifications, or\n      for any such Derivative Works as a whole, provided Your use,\n      reproduction, and distribution of the Work otherwise complies with\n      the conditions stated in this License.\n\n   5. Submission of Contributions. Unless You explicitly state otherwise,\n      any Contribution intentionally submitted for inclusion in the Work\n      by You to the Licensor shall be under the terms and conditions of\n      this License, without any additional terms or conditions.\n      Notwithstanding the above, nothing herein shall supersede or modify\n      the terms of any separate license agreement you may have executed\n      with Licensor regarding such Contributions.\n\n   6. Trademarks. This License does not grant permission to use the trade\n      names, trademarks, service marks, or product names of the Licensor,\n      except as required for reasonable and customary use in describing the\n      origin of the Work and reproducing the content of the NOTICE file.\n\n   7. Disclaimer of Warranty. Unless required by applicable law or\n      agreed to in writing, Licensor provides the Work (and each\n      Contributor provides its Contributions) on an "AS IS" BASIS,\n      WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or\n      implied, including, without limitation, any warranties or conditions\n      of TITLE, NON-INFRINGEMENT, MERCHANTABILITY, or FITNESS FOR A\n      PARTICULAR PURPOSE. You are solely responsible for determining the\n      appropriateness of using or redistributing the Work and assume any\n      risks associated with Your exercise of permissions under this License.\n\n   8. Limitation of Liability. In no event and under no legal theory,\n      whether in tort (including negligence), contract, or otherwise,\n      unless required by applicable law (such as deliberate and grossly\n      negligent acts) or agreed to in writing, shall any Contributor be\n      liable to You for damages, including any direct, indirect, special,\n      incidental, or consequential damages of any character arising as a\n      result of this License or out of the use or inability to use the\n      Work (including but not limited to damages for loss of goodwill,\n      work stoppage, computer failure or malfunction, or any and all\n      other commercial damages or losses), even if such Contributor\n      has been advised of the possibility of such damages.\n\n   9. Accepting Warranty or Additional Liability. While redistributing\n      the Work or Derivative Works thereof, You may choose to offer,\n      and charge a fee for, acceptance of support, warranty, indemnity,\n      or other liability obligations and/or rights consistent with this\n      License. However, in accepting such obligations, You may act only\n      on Your own behalf and on Your sole responsibility, not on behalf\n      of any other Contributor, and only if You agree to indemnify,\n      defend, and hold each Contributor harmless for any liability\n      incurred by, or claims asserted against, such Contributor by reason\n      of your accepting any such warranty or additional liability.\n\n   END OF TERMS AND CONDITIONS\n\n   APPENDIX: How to apply the Apache License to your work.\n\n      To apply the Apache License to your work, attach the following\n      boilerplate notice, with the fields enclosed by brackets "[]"\n      replaced with your own identifying information. (Don\'t include\n      the brackets!)  The text should be enclosed in the appropriate\n      comment syntax for the file format. We also recommend that a\n      file or class name and description of purpose be included on the\n      same "printed page" as the copyright notice for easier\n      identification within third-party archives.\n\n   Copyright [yyyy] [name of copyright owner]\n\n   Licensed under the Apache License, Version 2.0 (the "License");\n   you may not use this file except in compliance with the License.\n   You may obtain a copy of the License at\n\n       http://www.apache.org/licenses/LICENSE-2.0\n\n   Unless required by applicable law or agreed to in writing, software\n   distributed under the License is distributed on an "AS IS" BASIS,\n   WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.\n   See the License for the specific language governing permissions and\n   limitations under the License.\n'
               }
             </pre>
           </details>
@@ -1295,50 +934,12 @@ const ThirdPartyLicenses = () => {
         <hr />
 
         <div className="license-entry">
-          <h3>{"tunnel-agent"}</h3>
-          <p>
-            <strong>License:</strong> {"Apache-2.0"}
-          </p>
-          <p>
-            <strong>Version(s):</strong> {"0.6.0"}
-          </p>
-          <p>
-            <strong>Description:</strong>{" "}
-            {
-              "HTTP proxy tunneling agent. Formerly part of mikeal/request, now a standalone module."
-            }
-          </p>
-          <p>
-            <strong>Author:</strong> {"Mikeal Rogers"}
-          </p>
-          <p>
-            <strong>Homepage:</strong>{" "}
-            <a
-              href={"https://github.com/mikeal/tunnel-agent#readme"}
-              target="_blank"
-              rel="noopener noreferrer">
-              Link
-            </a>
-          </p>
-          <details>
-            <summary>Full License Text</summary>
-            <pre className="license-text">
-              {
-                'Apache License\n\nVersion 2.0, January 2004\n\nhttp://www.apache.org/licenses/\n\nTERMS AND CONDITIONS FOR USE, REPRODUCTION, AND DISTRIBUTION\n\n1. Definitions.\n\n"License" shall mean the terms and conditions for use, reproduction, and distribution as defined by Sections 1 through 9 of this document.\n\n"Licensor" shall mean the copyright owner or entity authorized by the copyright owner that is granting the License.\n\n"Legal Entity" shall mean the union of the acting entity and all other entities that control, are controlled by, or are under common control with that entity. For the purposes of this definition, "control" means (i) the power, direct or indirect, to cause the direction or management of such entity, whether by contract or otherwise, or (ii) ownership of fifty percent (50%) or more of the outstanding shares, or (iii) beneficial ownership of such entity.\n\n"You" (or "Your") shall mean an individual or Legal Entity exercising permissions granted by this License.\n\n"Source" form shall mean the preferred form for making modifications, including but not limited to software source code, documentation source, and configuration files.\n\n"Object" form shall mean any form resulting from mechanical transformation or translation of a Source form, including but not limited to compiled object code, generated documentation, and conversions to other media types.\n\n"Work" shall mean the work of authorship, whether in Source or Object form, made available under the License, as indicated by a copyright notice that is included in or attached to the work (an example is provided in the Appendix below).\n\n"Derivative Works" shall mean any work, whether in Source or Object form, that is based on (or derived from) the Work and for which the editorial revisions, annotations, elaborations, or other modifications represent, as a whole, an original work of authorship. For the purposes of this License, Derivative Works shall not include works that remain separable from, or merely link (or bind by name) to the interfaces of, the Work and Derivative Works thereof.\n\n"Contribution" shall mean any work of authorship, including the original version of the Work and any modifications or additions to that Work or Derivative Works thereof, that is intentionally submitted to Licensor for inclusion in the Work by the copyright owner or by an individual or Legal Entity authorized to submit on behalf of the copyright owner. For the purposes of this definition, "submitted" means any form of electronic, verbal, or written communication sent to the Licensor or its representatives, including but not limited to communication on electronic mailing lists, source code control systems, and issue tracking systems that are managed by, or on behalf of, the Licensor for the purpose of discussing and improving the Work, but excluding communication that is conspicuously marked or otherwise designated in writing by the copyright owner as "Not a Contribution."\n\n"Contributor" shall mean Licensor and any individual or Legal Entity on behalf of whom a Contribution has been received by Licensor and subsequently incorporated within the Work.\n\n2. Grant of Copyright License. Subject to the terms and conditions of this License, each Contributor hereby grants to You a perpetual, worldwide, non-exclusive, no-charge, royalty-free, irrevocable copyright license to reproduce, prepare Derivative Works of, publicly display, publicly perform, sublicense, and distribute the Work and such Derivative Works in Source or Object form.\n\n3. Grant of Patent License. Subject to the terms and conditions of this License, each Contributor hereby grants to You a perpetual, worldwide, non-exclusive, no-charge, royalty-free, irrevocable (except as stated in this section) patent license to make, have made, use, offer to sell, sell, import, and otherwise transfer the Work, where such license applies only to those patent claims licensable by such Contributor that are necessarily infringed by their Contribution(s) alone or by combination of their Contribution(s) with the Work to which such Contribution(s) was submitted. If You institute patent litigation against any entity (including a cross-claim or counterclaim in a lawsuit) alleging that the Work or a Contribution incorporated within the Work constitutes direct or contributory patent infringement, then any patent licenses granted to You under this License for that Work shall terminate as of the date such litigation is filed.\n\n4. Redistribution. You may reproduce and distribute copies of the Work or Derivative Works thereof in any medium, with or without modifications, and in Source or Object form, provided that You meet the following conditions:\n\nYou must give any other recipients of the Work or Derivative Works a copy of this License; and\n\nYou must cause any modified files to carry prominent notices stating that You changed the files; and\n\nYou must retain, in the Source form of any Derivative Works that You distribute, all copyright, patent, trademark, and attribution notices from the Source form of the Work, excluding those notices that do not pertain to any part of the Derivative Works; and\n\nIf the Work includes a "NOTICE" text file as part of its distribution, then any Derivative Works that You distribute must include a readable copy of the attribution notices contained within such NOTICE file, excluding those notices that do not pertain to any part of the Derivative Works, in at least one of the following places: within a NOTICE text file distributed as part of the Derivative Works; within the Source form or documentation, if provided along with the Derivative Works; or, within a display generated by the Derivative Works, if and wherever such third-party notices normally appear. The contents of the NOTICE file are for informational purposes only and do not modify the License. You may add Your own attribution notices within Derivative Works that You distribute, alongside or as an addendum to the NOTICE text from the Work, provided that such additional attribution notices cannot be construed as modifying the License. You may add Your own copyright statement to Your modifications and may provide additional or different license terms and conditions for use, reproduction, or distribution of Your modifications, or for any such Derivative Works as a whole, provided Your use, reproduction, and distribution of the Work otherwise complies with the conditions stated in this License.\n\n5. Submission of Contributions. Unless You explicitly state otherwise, any Contribution intentionally submitted for inclusion in the Work by You to the Licensor shall be under the terms and conditions of this License, without any additional terms or conditions. Notwithstanding the above, nothing herein shall supersede or modify the terms of any separate license agreement you may have executed with Licensor regarding such Contributions.\n\n6. Trademarks. This License does not grant permission to use the trade names, trademarks, service marks, or product names of the Licensor, except as required for reasonable and customary use in describing the origin of the Work and reproducing the content of the NOTICE file.\n\n7. Disclaimer of Warranty. Unless required by applicable law or agreed to in writing, Licensor provides the Work (and each Contributor provides its Contributions) on an "AS IS" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied, including, without limitation, any warranties or conditions of TITLE, NON-INFRINGEMENT, MERCHANTABILITY, or FITNESS FOR A PARTICULAR PURPOSE. You are solely responsible for determining the appropriateness of using or redistributing the Work and assume any risks associated with Your exercise of permissions under this License.\n\n8. Limitation of Liability. In no event and under no legal theory, whether in tort (including negligence), contract, or otherwise, unless required by applicable law (such as deliberate and grossly negligent acts) or agreed to in writing, shall any Contributor be liable to You for damages, including any direct, indirect, special, incidental, or consequential damages of any character arising as a result of this License or out of the use or inability to use the Work (including but not limited to damages for loss of goodwill, work stoppage, computer failure or malfunction, or any and all other commercial damages or losses), even if such Contributor has been advised of the possibility of such damages.\n\n9. Accepting Warranty or Additional Liability. While redistributing the Work or Derivative Works thereof, You may choose to offer, and charge a fee for, acceptance of support, warranty, indemnity, or other liability obligations and/or rights consistent with this License. However, in accepting such obligations, You may act only on Your own behalf and on Your sole responsibility, not on behalf of any other Contributor, and only if You agree to indemnify, defend, and hold each Contributor harmless for any liability incurred by, or claims asserted against, such Contributor by reason of your accepting any such warranty or additional liability.\n\nEND OF TERMS AND CONDITIONS'
-              }
-            </pre>
-          </details>
-        </div>
-
-        <hr />
-
-        <div className="license-entry">
           <h3>{"typescript"}</h3>
           <p>
             <strong>License:</strong> {"Apache-2.0"}
           </p>
           <p>
-            <strong>Version(s):</strong> {"5.2.2"}
+            <strong>Version(s):</strong> {"5.2.2, 5.8.2"}
           </p>
           <p>
             <strong>Description:</strong>{" "}
@@ -1361,6 +962,44 @@ const ThirdPartyLicenses = () => {
           <p className="warning">
             ⚠️ <em>No license text available for this package.</em>
           </p>
+        </div>
+
+        <hr />
+
+        <h2>License: {"Apache-2.0 AND LGPL-3.0-or-later"}</h2>
+
+        <div className="license-entry">
+          <h3>{"@img/sharp-win32-x64"}</h3>
+          <p>
+            <strong>License:</strong> {"Apache-2.0 AND LGPL-3.0-or-later"}
+          </p>
+          <p>
+            <strong>Version(s):</strong> {"0.33.5"}
+          </p>
+          <p>
+            <strong>Description:</strong>{" "}
+            {"Prebuilt sharp for use with Windows x64"}
+          </p>
+          <p>
+            <strong>Author:</strong> {"Lovell Fuller"}
+          </p>
+          <p>
+            <strong>Homepage:</strong>{" "}
+            <a
+              href={"https://sharp.pixelplumbing.com"}
+              target="_blank"
+              rel="noopener noreferrer">
+              Link
+            </a>
+          </p>
+          <details>
+            <summary>Full License Text</summary>
+            <pre className="license-text">
+              {
+                'Apache License\nVersion 2.0, January 2004\nhttp://www.apache.org/licenses/\n\nTERMS AND CONDITIONS FOR USE, REPRODUCTION, AND DISTRIBUTION\n\n1. Definitions.\n\n"License" shall mean the terms and conditions for use, reproduction, and\ndistribution as defined by Sections 1 through 9 of this document.\n\n"Licensor" shall mean the copyright owner or entity authorized by the copyright\nowner that is granting the License.\n\n"Legal Entity" shall mean the union of the acting entity and all other entities\nthat control, are controlled by, or are under common control with that entity.\nFor the purposes of this definition, "control" means (i) the power, direct or\nindirect, to cause the direction or management of such entity, whether by\ncontract or otherwise, or (ii) ownership of fifty percent (50%) or more of the\noutstanding shares, or (iii) beneficial ownership of such entity.\n\n"You" (or "Your") shall mean an individual or Legal Entity exercising\npermissions granted by this License.\n\n"Source" form shall mean the preferred form for making modifications, including\nbut not limited to software source code, documentation source, and configuration\nfiles.\n\n"Object" form shall mean any form resulting from mechanical transformation or\ntranslation of a Source form, including but not limited to compiled object code,\ngenerated documentation, and conversions to other media types.\n\n"Work" shall mean the work of authorship, whether in Source or Object form, made\navailable under the License, as indicated by a copyright notice that is included\nin or attached to the work (an example is provided in the Appendix below).\n\n"Derivative Works" shall mean any work, whether in Source or Object form, that\nis based on (or derived from) the Work and for which the editorial revisions,\nannotations, elaborations, or other modifications represent, as a whole, an\noriginal work of authorship. For the purposes of this License, Derivative Works\nshall not include works that remain separable from, or merely link (or bind by\nname) to the interfaces of, the Work and Derivative Works thereof.\n\n"Contribution" shall mean any work of authorship, including the original version\nof the Work and any modifications or additions to that Work or Derivative Works\nthereof, that is intentionally submitted to Licensor for inclusion in the Work\nby the copyright owner or by an individual or Legal Entity authorized to submit\non behalf of the copyright owner. For the purposes of this definition,\n"submitted" means any form of electronic, verbal, or written communication sent\nto the Licensor or its representatives, including but not limited to\ncommunication on electronic mailing lists, source code control systems, and\nissue tracking systems that are managed by, or on behalf of, the Licensor for\nthe purpose of discussing and improving the Work, but excluding communication\nthat is conspicuously marked or otherwise designated in writing by the copyright\nowner as "Not a Contribution."\n\n"Contributor" shall mean Licensor and any individual or Legal Entity on behalf\nof whom a Contribution has been received by Licensor and subsequently\nincorporated within the Work.\n\n2. Grant of Copyright License.\n\nSubject to the terms and conditions of this License, each Contributor hereby\ngrants to You a perpetual, worldwide, non-exclusive, no-charge, royalty-free,\nirrevocable copyright license to reproduce, prepare Derivative Works of,\npublicly display, publicly perform, sublicense, and distribute the Work and such\nDerivative Works in Source or Object form.\n\n3. Grant of Patent License.\n\nSubject to the terms and conditions of this License, each Contributor hereby\ngrants to You a perpetual, worldwide, non-exclusive, no-charge, royalty-free,\nirrevocable (except as stated in this section) patent license to make, have\nmade, use, offer to sell, sell, import, and otherwise transfer the Work, where\nsuch license applies only to those patent claims licensable by such Contributor\nthat are necessarily infringed by their Contribution(s) alone or by combination\nof their Contribution(s) with the Work to which such Contribution(s) was\nsubmitted. If You institute patent litigation against any entity (including a\ncross-claim or counterclaim in a lawsuit) alleging that the Work or a\nContribution incorporated within the Work constitutes direct or contributory\npatent infringement, then any patent licenses granted to You under this License\nfor that Work shall terminate as of the date such litigation is filed.\n\n4. Redistribution.\n\nYou may reproduce and distribute copies of the Work or Derivative Works thereof\nin any medium, with or without modifications, and in Source or Object form,\nprovided that You meet the following conditions:\n\nYou must give any other recipients of the Work or Derivative Works a copy of\nthis License; and\nYou must cause any modified files to carry prominent notices stating that You\nchanged the files; and\nYou must retain, in the Source form of any Derivative Works that You distribute,\nall copyright, patent, trademark, and attribution notices from the Source form\nof the Work, excluding those notices that do not pertain to any part of the\nDerivative Works; and\nIf the Work includes a "NOTICE" text file as part of its distribution, then any\nDerivative Works that You distribute must include a readable copy of the\nattribution notices contained within such NOTICE file, excluding those notices\nthat do not pertain to any part of the Derivative Works, in at least one of the\nfollowing places: within a NOTICE text file distributed as part of the\nDerivative Works; within the Source form or documentation, if provided along\nwith the Derivative Works; or, within a display generated by the Derivative\nWorks, if and wherever such third-party notices normally appear. The contents of\nthe NOTICE file are for informational purposes only and do not modify the\nLicense. You may add Your own attribution notices within Derivative Works that\nYou distribute, alongside or as an addendum to the NOTICE text from the Work,\nprovided that such additional attribution notices cannot be construed as\nmodifying the License.\nYou may add Your own copyright statement to Your modifications and may provide\nadditional or different license terms and conditions for use, reproduction, or\ndistribution of Your modifications, or for any such Derivative Works as a whole,\nprovided Your use, reproduction, and distribution of the Work otherwise complies\nwith the conditions stated in this License.\n\n5. Submission of Contributions.\n\nUnless You explicitly state otherwise, any Contribution intentionally submitted\nfor inclusion in the Work by You to the Licensor shall be under the terms and\nconditions of this License, without any additional terms or conditions.\nNotwithstanding the above, nothing herein shall supersede or modify the terms of\nany separate license agreement you may have executed with Licensor regarding\nsuch Contributions.\n\n6. Trademarks.\n\nThis License does not grant permission to use the trade names, trademarks,\nservice marks, or product names of the Licensor, except as required for\nreasonable and customary use in describing the origin of the Work and\nreproducing the content of the NOTICE file.\n\n7. Disclaimer of Warranty.\n\nUnless required by applicable law or agreed to in writing, Licensor provides the\nWork (and each Contributor provides its Contributions) on an "AS IS" BASIS,\nWITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied,\nincluding, without limitation, any warranties or conditions of TITLE,\nNON-INFRINGEMENT, MERCHANTABILITY, or FITNESS FOR A PARTICULAR PURPOSE. You are\nsolely responsible for determining the appropriateness of using or\nredistributing the Work and assume any risks associated with Your exercise of\npermissions under this License.\n\n8. Limitation of Liability.\n\nIn no event and under no legal theory, whether in tort (including negligence),\ncontract, or otherwise, unless required by applicable law (such as deliberate\nand grossly negligent acts) or agreed to in writing, shall any Contributor be\nliable to You for damages, including any direct, indirect, special, incidental,\nor consequential damages of any character arising as a result of this License or\nout of the use or inability to use the Work (including but not limited to\ndamages for loss of goodwill, work stoppage, computer failure or malfunction, or\nany and all other commercial damages or losses), even if such Contributor has\nbeen advised of the possibility of such damages.\n\n9. Accepting Warranty or Additional Liability.\n\nWhile redistributing the Work or Derivative Works thereof, You may choose to\noffer, and charge a fee for, acceptance of support, warranty, indemnity, or\nother liability obligations and/or rights consistent with this License. However,\nin accepting such obligations, You may act only on Your own behalf and on Your\nsole responsibility, not on behalf of any other Contributor, and only if You\nagree to indemnify, defend, and hold each Contributor harmless for any liability\nincurred by, or claims asserted against, such Contributor by reason of your\naccepting any such warranty or additional liability.\n\nEND OF TERMS AND CONDITIONS\n\nAPPENDIX: How to apply the Apache License to your work\n\nTo apply the Apache License to your work, attach the following boilerplate\nnotice, with the fields enclosed by brackets "[]" replaced with your own\nidentifying information. (Don\'t include the brackets!) The text should be\nenclosed in the appropriate comment syntax for the file format. We also\nrecommend that a file or class name and description of purpose be included on\nthe same "printed page" as the copyright notice for easier identification within\nthird-party archives.\n\n   Copyright [yyyy] [name of copyright owner]\n\n   Licensed under the Apache License, Version 2.0 (the "License");\n   you may not use this file except in compliance with the License.\n   You may obtain a copy of the License at\n\n     http://www.apache.org/licenses/LICENSE-2.0\n\n   Unless required by applicable law or agreed to in writing, software\n   distributed under the License is distributed on an "AS IS" BASIS,\n   WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.\n   See the License for the specific language governing permissions and\n   limitations under the License.\n'
+              }
+            </pre>
+          </details>
         </div>
 
         <hr />
@@ -1771,7 +1410,7 @@ const ThirdPartyLicenses = () => {
             <strong>License:</strong> {"BSD-2-Clause"}
           </p>
           <p>
-            <strong>Version(s):</strong> {"7.0.0, 16.3.1"}
+            <strong>Version(s):</strong> {"7.0.0, 16.4.7"}
           </p>
           <p>
             <strong>Description:</strong>{" "}
@@ -1804,7 +1443,7 @@ const ThirdPartyLicenses = () => {
             <strong>License:</strong> {"BSD-2-Clause"}
           </p>
           <p>
-            <strong>Version(s):</strong> {"5.1.0, 10.0.0"}
+            <strong>Version(s):</strong> {"5.1.0, 12.0.1"}
           </p>
           <p>
             <strong>Description:</strong>{" "}
@@ -2423,7 +2062,7 @@ const ThirdPartyLicenses = () => {
             <strong>License:</strong> {"CC-BY-4.0"}
           </p>
           <p>
-            <strong>Version(s):</strong> {"1.0.30001756"}
+            <strong>Version(s):</strong> {"1.0.30001757"}
           </p>
           <p>
             <strong>Description:</strong>{" "}
@@ -2664,41 +2303,6 @@ const ThirdPartyLicenses = () => {
         <hr />
 
         <div className="license-entry">
-          <h3>{"chownr"}</h3>
-          <p>
-            <strong>License:</strong> {"ISC"}
-          </p>
-          <p>
-            <strong>Version(s):</strong> {"1.1.4"}
-          </p>
-          <p>
-            <strong>Description:</strong> {"like `chown -R`"}
-          </p>
-          <p>
-            <strong>Author:</strong> {"Isaac Z. Schlueter"}
-          </p>
-          <p>
-            <strong>Homepage:</strong>{" "}
-            <a
-              href={"https://github.com/isaacs/chownr#readme"}
-              target="_blank"
-              rel="noopener noreferrer">
-              Link
-            </a>
-          </p>
-          <details>
-            <summary>Full License Text</summary>
-            <pre className="license-text">
-              {
-                'The ISC License\n\nCopyright (c) Isaac Z. Schlueter and Contributors\n\nPermission to use, copy, modify, and/or distribute this software for any\npurpose with or without fee is hereby granted, provided that the above\ncopyright notice and this permission notice appear in all copies.\n\nTHE SOFTWARE IS PROVIDED "AS IS" AND THE AUTHOR DISCLAIMS ALL WARRANTIES\nWITH REGARD TO THIS SOFTWARE INCLUDING ALL IMPLIED WARRANTIES OF\nMERCHANTABILITY AND FITNESS. IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR\nANY SPECIAL, DIRECT, INDIRECT, OR CONSEQUENTIAL DAMAGES OR ANY DAMAGES\nWHATSOEVER RESULTING FROM LOSS OF USE, DATA OR PROFITS, WHETHER IN AN\nACTION OF CONTRACT, NEGLIGENCE OR OTHER TORTIOUS ACTION, ARISING OUT OF OR\nIN CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.\n'
-              }
-            </pre>
-          </details>
-        </div>
-
-        <hr />
-
-        <div className="license-entry">
           <h3>{"cli-width"}</h3>
           <p>
             <strong>License:</strong> {"ISC"}
@@ -2742,7 +2346,7 @@ const ThirdPartyLicenses = () => {
             <strong>License:</strong> {"ISC"}
           </p>
           <p>
-            <strong>Version(s):</strong> {"1.5.259"}
+            <strong>Version(s):</strong> {"1.5.262"}
           </p>
           <p>
             <strong>Description:</strong>{" "}
@@ -3307,7 +2911,7 @@ const ThirdPartyLicenses = () => {
             <strong>License:</strong> {"ISC"}
           </p>
           <p>
-            <strong>Version(s):</strong> {"1.0.0"}
+            <strong>Version(s):</strong> {"2.0.0"}
           </p>
           <p>
             <strong>Description:</strong>{" "}
@@ -3488,7 +3092,7 @@ const ThirdPartyLicenses = () => {
             <strong>License:</strong> {"ISC"}
           </p>
           <p>
-            <strong>Version(s):</strong> {"5.7.2, 6.3.1, 7.5.4, 7.7.3"}
+            <strong>Version(s):</strong> {"5.7.2, 6.3.1, 7.5.4, 7.7.1, 7.7.3"}
           </p>
           <p>
             <strong>Description:</strong>{" "}
@@ -3524,7 +3128,7 @@ const ThirdPartyLicenses = () => {
             <strong>License:</strong> {"ISC"}
           </p>
           <p>
-            <strong>Version(s):</strong> {"3.0.7"}
+            <strong>Version(s):</strong> {"3.0.7, 4.1.0"}
           </p>
           <p>
             <strong>Description:</strong>{" "}
@@ -3536,7 +3140,7 @@ const ThirdPartyLicenses = () => {
           <p>
             <strong>Homepage:</strong>{" "}
             <a
-              href={"https://github.com/tapjs/signal-exit"}
+              href={"https://github.com/tapjs/signal-exit#readme"}
               target="_blank"
               rel="noopener noreferrer">
               Link
@@ -4550,6 +4154,596 @@ const ThirdPartyLicenses = () => {
         <hr />
 
         <div className="license-entry">
+          <h3>{"@inquirer/ansi"}</h3>
+          <p>
+            <strong>License:</strong> {"MIT"}
+          </p>
+          <p>
+            <strong>Version(s):</strong> {"1.0.2"}
+          </p>
+          <p>
+            <strong>Author:</strong> {"Simon Boudrias"}
+          </p>
+          <p>
+            <strong>Homepage:</strong>{" "}
+            <a
+              href={
+                "https://github.com/SBoudrias/Inquirer.js/blob/main/packages/ansi/README.md"
+              }
+              target="_blank"
+              rel="noopener noreferrer">
+              Link
+            </a>
+          </p>
+          <details>
+            <summary>Full License Text</summary>
+            <pre className="license-text">
+              {
+                'Copyright (c) 2025 Simon Boudrias\n\nPermission is hereby granted, free of charge, to any person\nobtaining a copy of this software and associated documentation\nfiles (the "Software"), to deal in the Software without\nrestriction, including without limitation the rights to use,\ncopy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the\nSoftware is furnished to do so, subject to the following\nconditions:\n\nThe above copyright notice and this permission notice shall be\nincluded in all copies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,\nEXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES\nOF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND\nNONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT\nHOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,\nWHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING\nFROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR\nOTHER DEALINGS IN THE SOFTWARE.\n'
+              }
+            </pre>
+          </details>
+        </div>
+
+        <hr />
+
+        <div className="license-entry">
+          <h3>{"@inquirer/checkbox"}</h3>
+          <p>
+            <strong>License:</strong> {"MIT"}
+          </p>
+          <p>
+            <strong>Version(s):</strong> {"4.3.2"}
+          </p>
+          <p>
+            <strong>Description:</strong> {"Inquirer checkbox prompt"}
+          </p>
+          <p>
+            <strong>Author:</strong> {"Simon Boudrias"}
+          </p>
+          <p>
+            <strong>Homepage:</strong>{" "}
+            <a
+              href={
+                "https://github.com/SBoudrias/Inquirer.js/blob/main/packages/checkbox/README.md"
+              }
+              target="_blank"
+              rel="noopener noreferrer">
+              Link
+            </a>
+          </p>
+          <details>
+            <summary>Full License Text</summary>
+            <pre className="license-text">
+              {
+                'Copyright (c) 2025 Simon Boudrias\n\nPermission is hereby granted, free of charge, to any person\nobtaining a copy of this software and associated documentation\nfiles (the "Software"), to deal in the Software without\nrestriction, including without limitation the rights to use,\ncopy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the\nSoftware is furnished to do so, subject to the following\nconditions:\n\nThe above copyright notice and this permission notice shall be\nincluded in all copies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,\nEXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES\nOF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND\nNONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT\nHOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,\nWHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING\nFROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR\nOTHER DEALINGS IN THE SOFTWARE.\n'
+              }
+            </pre>
+          </details>
+        </div>
+
+        <hr />
+
+        <div className="license-entry">
+          <h3>{"@inquirer/confirm"}</h3>
+          <p>
+            <strong>License:</strong> {"MIT"}
+          </p>
+          <p>
+            <strong>Version(s):</strong> {"5.1.21"}
+          </p>
+          <p>
+            <strong>Description:</strong> {"Inquirer confirm prompt"}
+          </p>
+          <p>
+            <strong>Author:</strong> {"Simon Boudrias"}
+          </p>
+          <p>
+            <strong>Homepage:</strong>{" "}
+            <a
+              href={
+                "https://github.com/SBoudrias/Inquirer.js/blob/main/packages/confirm/README.md"
+              }
+              target="_blank"
+              rel="noopener noreferrer">
+              Link
+            </a>
+          </p>
+          <details>
+            <summary>Full License Text</summary>
+            <pre className="license-text">
+              {
+                'Copyright (c) 2025 Simon Boudrias\n\nPermission is hereby granted, free of charge, to any person\nobtaining a copy of this software and associated documentation\nfiles (the "Software"), to deal in the Software without\nrestriction, including without limitation the rights to use,\ncopy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the\nSoftware is furnished to do so, subject to the following\nconditions:\n\nThe above copyright notice and this permission notice shall be\nincluded in all copies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,\nEXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES\nOF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND\nNONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT\nHOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,\nWHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING\nFROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR\nOTHER DEALINGS IN THE SOFTWARE.\n'
+              }
+            </pre>
+          </details>
+        </div>
+
+        <hr />
+
+        <div className="license-entry">
+          <h3>{"@inquirer/core"}</h3>
+          <p>
+            <strong>License:</strong> {"MIT"}
+          </p>
+          <p>
+            <strong>Version(s):</strong> {"10.3.2"}
+          </p>
+          <p>
+            <strong>Description:</strong> {"Core Inquirer prompt API"}
+          </p>
+          <p>
+            <strong>Author:</strong> {"Simon Boudrias"}
+          </p>
+          <p>
+            <strong>Homepage:</strong>{" "}
+            <a
+              href={
+                "https://github.com/SBoudrias/Inquirer.js/blob/main/packages/core/README.md"
+              }
+              target="_blank"
+              rel="noopener noreferrer">
+              Link
+            </a>
+          </p>
+          <details>
+            <summary>Full License Text</summary>
+            <pre className="license-text">
+              {
+                'Copyright (c) 2025 Simon Boudrias\n\nPermission is hereby granted, free of charge, to any person\nobtaining a copy of this software and associated documentation\nfiles (the "Software"), to deal in the Software without\nrestriction, including without limitation the rights to use,\ncopy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the\nSoftware is furnished to do so, subject to the following\nconditions:\n\nThe above copyright notice and this permission notice shall be\nincluded in all copies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,\nEXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES\nOF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND\nNONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT\nHOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,\nWHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING\nFROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR\nOTHER DEALINGS IN THE SOFTWARE.\n'
+              }
+            </pre>
+          </details>
+        </div>
+
+        <hr />
+
+        <div className="license-entry">
+          <h3>{"@inquirer/editor"}</h3>
+          <p>
+            <strong>License:</strong> {"MIT"}
+          </p>
+          <p>
+            <strong>Version(s):</strong> {"4.2.23"}
+          </p>
+          <p>
+            <strong>Description:</strong> {"Inquirer multiline editor prompt"}
+          </p>
+          <p>
+            <strong>Author:</strong> {"Simon Boudrias"}
+          </p>
+          <p>
+            <strong>Homepage:</strong>{" "}
+            <a
+              href={
+                "https://github.com/SBoudrias/Inquirer.js/blob/main/packages/editor/README.md"
+              }
+              target="_blank"
+              rel="noopener noreferrer">
+              Link
+            </a>
+          </p>
+          <details>
+            <summary>Full License Text</summary>
+            <pre className="license-text">
+              {
+                'Copyright (c) 2025 Simon Boudrias\n\nPermission is hereby granted, free of charge, to any person\nobtaining a copy of this software and associated documentation\nfiles (the "Software"), to deal in the Software without\nrestriction, including without limitation the rights to use,\ncopy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the\nSoftware is furnished to do so, subject to the following\nconditions:\n\nThe above copyright notice and this permission notice shall be\nincluded in all copies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,\nEXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES\nOF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND\nNONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT\nHOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,\nWHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING\nFROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR\nOTHER DEALINGS IN THE SOFTWARE.\n'
+              }
+            </pre>
+          </details>
+        </div>
+
+        <hr />
+
+        <div className="license-entry">
+          <h3>{"@inquirer/expand"}</h3>
+          <p>
+            <strong>License:</strong> {"MIT"}
+          </p>
+          <p>
+            <strong>Version(s):</strong> {"4.0.23"}
+          </p>
+          <p>
+            <strong>Description:</strong> {"Inquirer checkbox prompt"}
+          </p>
+          <p>
+            <strong>Author:</strong> {"Simon Boudrias"}
+          </p>
+          <p>
+            <strong>Homepage:</strong>{" "}
+            <a
+              href={
+                "https://github.com/SBoudrias/Inquirer.js/blob/main/packages/expand/README.md"
+              }
+              target="_blank"
+              rel="noopener noreferrer">
+              Link
+            </a>
+          </p>
+          <details>
+            <summary>Full License Text</summary>
+            <pre className="license-text">
+              {
+                'Copyright (c) 2025 Simon Boudrias\n\nPermission is hereby granted, free of charge, to any person\nobtaining a copy of this software and associated documentation\nfiles (the "Software"), to deal in the Software without\nrestriction, including without limitation the rights to use,\ncopy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the\nSoftware is furnished to do so, subject to the following\nconditions:\n\nThe above copyright notice and this permission notice shall be\nincluded in all copies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,\nEXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES\nOF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND\nNONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT\nHOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,\nWHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING\nFROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR\nOTHER DEALINGS IN THE SOFTWARE.\n'
+              }
+            </pre>
+          </details>
+        </div>
+
+        <hr />
+
+        <div className="license-entry">
+          <h3>{"@inquirer/external-editor"}</h3>
+          <p>
+            <strong>License:</strong> {"MIT"}
+          </p>
+          <p>
+            <strong>Version(s):</strong> {"1.0.3"}
+          </p>
+          <p>
+            <strong>Description:</strong>{" "}
+            {
+              "Edit a string with the users preferred text editor using $VISUAL or $ENVIRONMENT"
+            }
+          </p>
+          <p>
+            <strong>Author:</strong> {"Simon Boudrias"}
+          </p>
+          <p>
+            <strong>Homepage:</strong>{" "}
+            <a
+              href={
+                "https://github.com/SBoudrias/Inquirer.js/blob/main/packages/external-editor/README.md"
+              }
+              target="_blank"
+              rel="noopener noreferrer">
+              Link
+            </a>
+          </p>
+          <details>
+            <summary>Full License Text</summary>
+            <pre className="license-text">
+              {
+                'Copyright (c) 2025 Simon Boudrias\n\nPermission is hereby granted, free of charge, to any person\nobtaining a copy of this software and associated documentation\nfiles (the "Software"), to deal in the Software without\nrestriction, including without limitation the rights to use,\ncopy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the\nSoftware is furnished to do so, subject to the following\nconditions:\n\nThe above copyright notice and this permission notice shall be\nincluded in all copies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,\nEXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES\nOF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND\nNONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT\nHOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,\nWHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING\nFROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR\nOTHER DEALINGS IN THE SOFTWARE.\n'
+              }
+            </pre>
+          </details>
+        </div>
+
+        <hr />
+
+        <div className="license-entry">
+          <h3>{"@inquirer/figures"}</h3>
+          <p>
+            <strong>License:</strong> {"MIT"}
+          </p>
+          <p>
+            <strong>Version(s):</strong> {"1.0.15"}
+          </p>
+          <p>
+            <strong>Description:</strong>{" "}
+            {"Vendored version of figures, for CJS compatibility"}
+          </p>
+          <p>
+            <strong>Author:</strong> {"Simon Boudrias"}
+          </p>
+          <p>
+            <strong>Homepage:</strong>{" "}
+            <a
+              href={"https://github.com/SBoudrias/Inquirer.js#readme"}
+              target="_blank"
+              rel="noopener noreferrer">
+              Link
+            </a>
+          </p>
+          <details>
+            <summary>Full License Text</summary>
+            <pre className="license-text">
+              {
+                'Copyright (c) 2025 Simon Boudrias\n\nPermission is hereby granted, free of charge, to any person\nobtaining a copy of this software and associated documentation\nfiles (the "Software"), to deal in the Software without\nrestriction, including without limitation the rights to use,\ncopy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the\nSoftware is furnished to do so, subject to the following\nconditions:\n\nThe above copyright notice and this permission notice shall be\nincluded in all copies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,\nEXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES\nOF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND\nNONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT\nHOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,\nWHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING\nFROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR\nOTHER DEALINGS IN THE SOFTWARE.\n'
+              }
+            </pre>
+          </details>
+        </div>
+
+        <hr />
+
+        <div className="license-entry">
+          <h3>{"@inquirer/input"}</h3>
+          <p>
+            <strong>License:</strong> {"MIT"}
+          </p>
+          <p>
+            <strong>Version(s):</strong> {"4.3.1"}
+          </p>
+          <p>
+            <strong>Description:</strong> {"Inquirer input text prompt"}
+          </p>
+          <p>
+            <strong>Author:</strong> {"Simon Boudrias"}
+          </p>
+          <p>
+            <strong>Homepage:</strong>{" "}
+            <a
+              href={
+                "https://github.com/SBoudrias/Inquirer.js/blob/main/packages/input/README.md"
+              }
+              target="_blank"
+              rel="noopener noreferrer">
+              Link
+            </a>
+          </p>
+          <details>
+            <summary>Full License Text</summary>
+            <pre className="license-text">
+              {
+                'Copyright (c) 2025 Simon Boudrias\n\nPermission is hereby granted, free of charge, to any person\nobtaining a copy of this software and associated documentation\nfiles (the "Software"), to deal in the Software without\nrestriction, including without limitation the rights to use,\ncopy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the\nSoftware is furnished to do so, subject to the following\nconditions:\n\nThe above copyright notice and this permission notice shall be\nincluded in all copies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,\nEXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES\nOF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND\nNONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT\nHOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,\nWHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING\nFROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR\nOTHER DEALINGS IN THE SOFTWARE.\n'
+              }
+            </pre>
+          </details>
+        </div>
+
+        <hr />
+
+        <div className="license-entry">
+          <h3>{"@inquirer/number"}</h3>
+          <p>
+            <strong>License:</strong> {"MIT"}
+          </p>
+          <p>
+            <strong>Version(s):</strong> {"3.0.23"}
+          </p>
+          <p>
+            <strong>Description:</strong> {"Inquirer number prompt"}
+          </p>
+          <p>
+            <strong>Author:</strong> {"Simon Boudrias"}
+          </p>
+          <p>
+            <strong>Homepage:</strong>{" "}
+            <a
+              href={
+                "https://github.com/SBoudrias/Inquirer.js/blob/main/packages/number/README.md"
+              }
+              target="_blank"
+              rel="noopener noreferrer">
+              Link
+            </a>
+          </p>
+          <details>
+            <summary>Full License Text</summary>
+            <pre className="license-text">
+              {
+                'Copyright (c) 2025 Simon Boudrias\n\nPermission is hereby granted, free of charge, to any person\nobtaining a copy of this software and associated documentation\nfiles (the "Software"), to deal in the Software without\nrestriction, including without limitation the rights to use,\ncopy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the\nSoftware is furnished to do so, subject to the following\nconditions:\n\nThe above copyright notice and this permission notice shall be\nincluded in all copies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,\nEXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES\nOF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND\nNONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT\nHOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,\nWHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING\nFROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR\nOTHER DEALINGS IN THE SOFTWARE.\n'
+              }
+            </pre>
+          </details>
+        </div>
+
+        <hr />
+
+        <div className="license-entry">
+          <h3>{"@inquirer/password"}</h3>
+          <p>
+            <strong>License:</strong> {"MIT"}
+          </p>
+          <p>
+            <strong>Version(s):</strong> {"4.0.23"}
+          </p>
+          <p>
+            <strong>Description:</strong> {"Inquirer password prompt"}
+          </p>
+          <p>
+            <strong>Author:</strong> {"Simon Boudrias"}
+          </p>
+          <p>
+            <strong>Homepage:</strong>{" "}
+            <a
+              href={
+                "https://github.com/SBoudrias/Inquirer.js/blob/main/packages/password/README.md"
+              }
+              target="_blank"
+              rel="noopener noreferrer">
+              Link
+            </a>
+          </p>
+          <details>
+            <summary>Full License Text</summary>
+            <pre className="license-text">
+              {
+                'Copyright (c) 2025 Simon Boudrias\n\nPermission is hereby granted, free of charge, to any person\nobtaining a copy of this software and associated documentation\nfiles (the "Software"), to deal in the Software without\nrestriction, including without limitation the rights to use,\ncopy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the\nSoftware is furnished to do so, subject to the following\nconditions:\n\nThe above copyright notice and this permission notice shall be\nincluded in all copies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,\nEXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES\nOF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND\nNONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT\nHOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,\nWHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING\nFROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR\nOTHER DEALINGS IN THE SOFTWARE.\n'
+              }
+            </pre>
+          </details>
+        </div>
+
+        <hr />
+
+        <div className="license-entry">
+          <h3>{"@inquirer/prompts"}</h3>
+          <p>
+            <strong>License:</strong> {"MIT"}
+          </p>
+          <p>
+            <strong>Version(s):</strong> {"7.10.1"}
+          </p>
+          <p>
+            <strong>Description:</strong>{" "}
+            {"Inquirer prompts, combined in a single package"}
+          </p>
+          <p>
+            <strong>Author:</strong> {"Simon Boudrias"}
+          </p>
+          <p>
+            <strong>Homepage:</strong>{" "}
+            <a
+              href={
+                "https://github.com/SBoudrias/Inquirer.js/blob/main/packages/prompts/README.md"
+              }
+              target="_blank"
+              rel="noopener noreferrer">
+              Link
+            </a>
+          </p>
+          <details>
+            <summary>Full License Text</summary>
+            <pre className="license-text">
+              {
+                'Copyright (c) 2025 Simon Boudrias\n\nPermission is hereby granted, free of charge, to any person\nobtaining a copy of this software and associated documentation\nfiles (the "Software"), to deal in the Software without\nrestriction, including without limitation the rights to use,\ncopy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the\nSoftware is furnished to do so, subject to the following\nconditions:\n\nThe above copyright notice and this permission notice shall be\nincluded in all copies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,\nEXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES\nOF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND\nNONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT\nHOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,\nWHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING\nFROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR\nOTHER DEALINGS IN THE SOFTWARE.\n'
+              }
+            </pre>
+          </details>
+        </div>
+
+        <hr />
+
+        <div className="license-entry">
+          <h3>{"@inquirer/rawlist"}</h3>
+          <p>
+            <strong>License:</strong> {"MIT"}
+          </p>
+          <p>
+            <strong>Version(s):</strong> {"4.1.11"}
+          </p>
+          <p>
+            <strong>Description:</strong> {"Inquirer rawlist prompt"}
+          </p>
+          <p>
+            <strong>Author:</strong> {"Simon Boudrias"}
+          </p>
+          <p>
+            <strong>Homepage:</strong>{" "}
+            <a
+              href={
+                "https://github.com/SBoudrias/Inquirer.js/blob/main/packages/rawlist/README.md"
+              }
+              target="_blank"
+              rel="noopener noreferrer">
+              Link
+            </a>
+          </p>
+          <details>
+            <summary>Full License Text</summary>
+            <pre className="license-text">
+              {
+                'Copyright (c) 2025 Simon Boudrias\n\nPermission is hereby granted, free of charge, to any person\nobtaining a copy of this software and associated documentation\nfiles (the "Software"), to deal in the Software without\nrestriction, including without limitation the rights to use,\ncopy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the\nSoftware is furnished to do so, subject to the following\nconditions:\n\nThe above copyright notice and this permission notice shall be\nincluded in all copies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,\nEXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES\nOF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND\nNONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT\nHOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,\nWHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING\nFROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR\nOTHER DEALINGS IN THE SOFTWARE.\n'
+              }
+            </pre>
+          </details>
+        </div>
+
+        <hr />
+
+        <div className="license-entry">
+          <h3>{"@inquirer/search"}</h3>
+          <p>
+            <strong>License:</strong> {"MIT"}
+          </p>
+          <p>
+            <strong>Version(s):</strong> {"3.2.2"}
+          </p>
+          <p>
+            <strong>Description:</strong> {"Inquirer search prompt"}
+          </p>
+          <p>
+            <strong>Author:</strong> {"Simon Boudrias"}
+          </p>
+          <p>
+            <strong>Homepage:</strong>{" "}
+            <a
+              href={
+                "https://github.com/SBoudrias/Inquirer.js/blob/main/packages/search/README.md"
+              }
+              target="_blank"
+              rel="noopener noreferrer">
+              Link
+            </a>
+          </p>
+          <details>
+            <summary>Full License Text</summary>
+            <pre className="license-text">
+              {
+                'Copyright (c) 2025 Simon Boudrias\n\nPermission is hereby granted, free of charge, to any person\nobtaining a copy of this software and associated documentation\nfiles (the "Software"), to deal in the Software without\nrestriction, including without limitation the rights to use,\ncopy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the\nSoftware is furnished to do so, subject to the following\nconditions:\n\nThe above copyright notice and this permission notice shall be\nincluded in all copies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,\nEXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES\nOF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND\nNONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT\nHOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,\nWHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING\nFROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR\nOTHER DEALINGS IN THE SOFTWARE.\n'
+              }
+            </pre>
+          </details>
+        </div>
+
+        <hr />
+
+        <div className="license-entry">
+          <h3>{"@inquirer/select"}</h3>
+          <p>
+            <strong>License:</strong> {"MIT"}
+          </p>
+          <p>
+            <strong>Version(s):</strong> {"4.4.2"}
+          </p>
+          <p>
+            <strong>Description:</strong> {"Inquirer select/list prompt"}
+          </p>
+          <p>
+            <strong>Author:</strong> {"Simon Boudrias"}
+          </p>
+          <p>
+            <strong>Homepage:</strong>{" "}
+            <a
+              href={
+                "https://github.com/SBoudrias/Inquirer.js/blob/main/packages/select/README.md"
+              }
+              target="_blank"
+              rel="noopener noreferrer">
+              Link
+            </a>
+          </p>
+          <details>
+            <summary>Full License Text</summary>
+            <pre className="license-text">
+              {
+                'Copyright (c) 2025 Simon Boudrias\n\nPermission is hereby granted, free of charge, to any person\nobtaining a copy of this software and associated documentation\nfiles (the "Software"), to deal in the Software without\nrestriction, including without limitation the rights to use,\ncopy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the\nSoftware is furnished to do so, subject to the following\nconditions:\n\nThe above copyright notice and this permission notice shall be\nincluded in all copies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,\nEXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES\nOF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND\nNONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT\nHOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,\nWHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING\nFROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR\nOTHER DEALINGS IN THE SOFTWARE.\n'
+              }
+            </pre>
+          </details>
+        </div>
+
+        <hr />
+
+        <div className="license-entry">
+          <h3>{"@inquirer/type"}</h3>
+          <p>
+            <strong>License:</strong> {"MIT"}
+          </p>
+          <p>
+            <strong>Version(s):</strong> {"3.0.10"}
+          </p>
+          <p>
+            <strong>Description:</strong> {"Inquirer core TS types"}
+          </p>
+          <p>
+            <strong>Author:</strong> {"Simon Boudrias"}
+          </p>
+          <p>
+            <strong>Homepage:</strong>{" "}
+            <a
+              href={"https://github.com/SBoudrias/Inquirer.js#readme"}
+              target="_blank"
+              rel="noopener noreferrer">
+              Link
+            </a>
+          </p>
+          <details>
+            <summary>Full License Text</summary>
+            <pre className="license-text">
+              {
+                'Copyright (c) 2025 Simon Boudrias\n\nPermission is hereby granted, free of charge, to any person\nobtaining a copy of this software and associated documentation\nfiles (the "Software"), to deal in the Software without\nrestriction, including without limitation the rights to use,\ncopy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the\nSoftware is furnished to do so, subject to the following\nconditions:\n\nThe above copyright notice and this permission notice shall be\nincluded in all copies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,\nEXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES\nOF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND\nNONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT\nHOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,\nWHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING\nFROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR\nOTHER DEALINGS IN THE SOFTWARE.\n'
+              }
+            </pre>
+          </details>
+        </div>
+
+        <hr />
+
+        <div className="license-entry">
           <h3>{"@isaacs/balanced-match"}</h3>
           <p>
             <strong>License:</strong> {"MIT"}
@@ -4855,41 +5049,6 @@ const ThirdPartyLicenses = () => {
             <pre className="license-text">
               {
                 'MIT License\n\nCopyright (C) 2018 by Marijn Haverbeke <marijnh@gmail.com> and others\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the "Software"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in\nall copies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN\nTHE SOFTWARE.\n'
-              }
-            </pre>
-          </details>
-        </div>
-
-        <hr />
-
-        <div className="license-entry">
-          <h3>{"@ljharb/through"}</h3>
-          <p>
-            <strong>License:</strong> {"MIT"}
-          </p>
-          <p>
-            <strong>Version(s):</strong> {"2.3.14"}
-          </p>
-          <p>
-            <strong>Description:</strong> {"simplified stream construction"}
-          </p>
-          <p>
-            <strong>Author:</strong> {"Dominic Tarr"}
-          </p>
-          <p>
-            <strong>Homepage:</strong>{" "}
-            <a
-              href={"https://github.com/ljharb/through"}
-              target="_blank"
-              rel="noopener noreferrer">
-              Link
-            </a>
-          </p>
-          <details>
-            <summary>Full License Text</summary>
-            <pre className="license-text">
-              {
-                'The MIT License\n\nCopyright (c) 2011 Dominic Tarr\n\nPermission is hereby granted, free of charge,\nto any person obtaining a copy of this software and\nassociated documentation files (the "Software"), to\ndeal in the Software without restriction, including\nwithout limitation the rights to use, copy, modify,\nmerge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom\nthe Software is furnished to do so,\nsubject to the following conditions:\n\nThe above copyright notice and this permission notice\nshall be included in all copies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,\nEXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES\nOF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT.\nIN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR\nANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT,\nTORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE\nSOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.\n'
               }
             </pre>
           </details>
@@ -6785,7 +6944,7 @@ const ThirdPartyLicenses = () => {
             <strong>License:</strong> {"MIT"}
           </p>
           <p>
-            <strong>Version(s):</strong> {"2.2.0, 2.5.1"}
+            <strong>Version(s):</strong> {"2.5.1"}
           </p>
           <p>
             <strong>Description:</strong>{" "}
@@ -6820,7 +6979,7 @@ const ThirdPartyLicenses = () => {
             <strong>License:</strong> {"MIT"}
           </p>
           <p>
-            <strong>Version(s):</strong> {"2.2.0, 2.5.1"}
+            <strong>Version(s):</strong> {"2.5.1"}
           </p>
           <p>
             <strong>Description:</strong>{" "}
@@ -7019,7 +7178,7 @@ const ThirdPartyLicenses = () => {
             <strong>License:</strong> {"MIT"}
           </p>
           <p>
-            <strong>Version(s):</strong> {"0.41.1"}
+            <strong>Version(s):</strong> {"0.42.0"}
           </p>
           <p>
             <strong>Homepage:</strong>{" "}
@@ -7048,7 +7207,7 @@ const ThirdPartyLicenses = () => {
             <strong>License:</strong> {"MIT"}
           </p>
           <p>
-            <strong>Version(s):</strong> {"0.1.9"}
+            <strong>Version(s):</strong> {"0.1.11"}
           </p>
           <p>
             <strong>Description:</strong> {"Plasmo Parcel Core Fork"}
@@ -7298,7 +7457,7 @@ const ThirdPartyLicenses = () => {
             <strong>License:</strong> {"MIT"}
           </p>
           <p>
-            <strong>Version(s):</strong> {"0.25.1"}
+            <strong>Version(s):</strong> {"0.25.2"}
           </p>
           <p>
             <strong>Description:</strong> {"Plasmo Parcel Runtime"}
@@ -7405,7 +7564,7 @@ const ThirdPartyLicenses = () => {
             <strong>License:</strong> {"MIT"}
           </p>
           <p>
-            <strong>Version(s):</strong> {"0.20.1"}
+            <strong>Version(s):</strong> {"0.21.0"}
           </p>
           <p>
             <strong>Description:</strong>{" "}
@@ -7587,12 +7746,50 @@ const ThirdPartyLicenses = () => {
         <hr />
 
         <div className="license-entry">
+          <h3>{"@sec-ant/readable-stream"}</h3>
+          <p>
+            <strong>License:</strong> {"MIT"}
+          </p>
+          <p>
+            <strong>Version(s):</strong> {"0.4.1"}
+          </p>
+          <p>
+            <strong>Description:</strong>{" "}
+            {
+              "A tiny, zero-dependency yet spec-compliant asynchronous iterator polyfill/ponyfill for ReadableStreams."
+            }
+          </p>
+          <p>
+            <strong>Author:</strong> {"Ze-Zheng Wu"}
+          </p>
+          <p>
+            <strong>Homepage:</strong>{" "}
+            <a
+              href={"https://github.com/Sec-ant/readable-stream"}
+              target="_blank"
+              rel="noopener noreferrer">
+              Link
+            </a>
+          </p>
+          <details>
+            <summary>Full License Text</summary>
+            <pre className="license-text">
+              {
+                'MIT License\n\nCopyright (c) 2022 Ze-Zheng Wu\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the "Software"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n'
+              }
+            </pre>
+          </details>
+        </div>
+
+        <hr />
+
+        <div className="license-entry">
           <h3>{"@sindresorhus/is"}</h3>
           <p>
             <strong>License:</strong> {"MIT"}
           </p>
           <p>
-            <strong>Version(s):</strong> {"5.6.0"}
+            <strong>Version(s):</strong> {"5.6.0, 7.1.1"}
           </p>
           <p>
             <strong>Description:</strong> {"Type check values"}
@@ -8186,41 +8383,6 @@ const ThirdPartyLicenses = () => {
         <hr />
 
         <div className="license-entry">
-          <h3>{"@types/json-schema"}</h3>
-          <p>
-            <strong>License:</strong> {"MIT"}
-          </p>
-          <p>
-            <strong>Version(s):</strong> {"7.0.15"}
-          </p>
-          <p>
-            <strong>Description:</strong>{" "}
-            {"TypeScript definitions for json-schema"}
-          </p>
-          <p>
-            <strong>Homepage:</strong>{" "}
-            <a
-              href={
-                "https://github.com/DefinitelyTyped/DefinitelyTyped/tree/master/types/json-schema"
-              }
-              target="_blank"
-              rel="noopener noreferrer">
-              Link
-            </a>
-          </p>
-          <details>
-            <summary>Full License Text</summary>
-            <pre className="license-text">
-              {
-                '    MIT License\n\n    Copyright (c) Microsoft Corporation.\n\n    Permission is hereby granted, free of charge, to any person obtaining a copy\n    of this software and associated documentation files (the "Software"), to deal\n    in the Software without restriction, including without limitation the rights\n    to use, copy, modify, merge, publish, distribute, sublicense, and/or sell\n    copies of the Software, and to permit persons to whom the Software is\n    furnished to do so, subject to the following conditions:\n\n    The above copyright notice and this permission notice shall be included in all\n    copies or substantial portions of the Software.\n\n    THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\n    IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\n    FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\n    AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\n    LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\n    OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\n    SOFTWARE\n'
-              }
-            </pre>
-          </details>
-        </div>
-
-        <hr />
-
-        <div className="license-entry">
           <h3>{"@types/json5"}</h3>
           <p>
             <strong>License:</strong> {"MIT"}
@@ -8732,7 +8894,7 @@ const ThirdPartyLicenses = () => {
             <strong>License:</strong> {"MIT"}
           </p>
           <p>
-            <strong>Version(s):</strong> {"1.7.5, 1.7.8"}
+            <strong>Version(s):</strong> {"1.7.8"}
           </p>
           <p>
             <strong>Description:</strong>{" "}
@@ -9526,36 +9688,6 @@ const ThirdPartyLicenses = () => {
         <hr />
 
         <div className="license-entry">
-          <h3>{"bl"}</h3>
-          <p>
-            <strong>License:</strong> {"MIT"}
-          </p>
-          <p>
-            <strong>Version(s):</strong> {"4.1.0"}
-          </p>
-          <p>
-            <strong>Description:</strong>{" "}
-            {
-              "Buffer List: collect buffers and access with a standard readable Buffer interface, streamable too!"
-            }
-          </p>
-          <p>
-            <strong>Homepage:</strong>{" "}
-            <a
-              href={"https://github.com/rvagg/bl"}
-              target="_blank"
-              rel="noopener noreferrer">
-              Link
-            </a>
-          </p>
-          <p className="warning">
-            ⚠️ <em>No license text available for this package.</em>
-          </p>
-        </div>
-
-        <hr />
-
-        <div className="license-entry">
           <h3>{"bluebird"}</h3>
           <p>
             <strong>License:</strong> {"MIT"}
@@ -9711,7 +9843,7 @@ const ThirdPartyLicenses = () => {
             <strong>License:</strong> {"MIT"}
           </p>
           <p>
-            <strong>Version(s):</strong> {"5.7.1, 6.0.3"}
+            <strong>Version(s):</strong> {"6.0.3"}
           </p>
           <p>
             <strong>Description:</strong>{" "}
@@ -9878,7 +10010,7 @@ const ThirdPartyLicenses = () => {
             <strong>License:</strong> {"MIT"}
           </p>
           <p>
-            <strong>Version(s):</strong> {"10.2.14"}
+            <strong>Version(s):</strong> {"10.2.14, 12.0.1"}
           </p>
           <p>
             <strong>Description:</strong>{" "}
@@ -10094,7 +10226,7 @@ const ThirdPartyLicenses = () => {
             <strong>License:</strong> {"MIT"}
           </p>
           <p>
-            <strong>Version(s):</strong> {"4.1.2, 5.3.0"}
+            <strong>Version(s):</strong> {"4.1.2, 5.4.1"}
           </p>
           <p>
             <strong>Description:</strong> {"Terminal string styling done right"}
@@ -10126,7 +10258,7 @@ const ThirdPartyLicenses = () => {
             <strong>License:</strong> {"MIT"}
           </p>
           <p>
-            <strong>Version(s):</strong> {"5.1.2"}
+            <strong>Version(s):</strong> {"5.4.4"}
           </p>
           <p>
             <strong>Description:</strong>{" "}
@@ -10161,10 +10293,10 @@ const ThirdPartyLicenses = () => {
             <strong>License:</strong> {"MIT"}
           </p>
           <p>
-            <strong>Version(s):</strong> {"0.7.0"}
+            <strong>Version(s):</strong> {"2.1.1"}
           </p>
           <p>
-            <strong>Description:</strong> {"Character detector"}
+            <strong>Description:</strong> {"Character encoding detector"}
           </p>
           <p>
             <strong>Author:</strong> {"Dmitry Shirokov"}
@@ -10182,7 +10314,7 @@ const ThirdPartyLicenses = () => {
             <summary>Full License Text</summary>
             <pre className="license-text">
               {
-                'Copyright (C) 2018 Dmitry Shirokov\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the "Software"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in\nall copies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN\nTHE SOFTWARE.\n'
+                'Copyright (C) 2024 Dmitry Shirokov\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the "Software"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in\nall copies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN\nTHE SOFTWARE.\n'
               }
             </pre>
           </details>
@@ -10260,82 +10392,12 @@ const ThirdPartyLicenses = () => {
         <hr />
 
         <div className="license-entry">
-          <h3>{"cli-cursor"}</h3>
-          <p>
-            <strong>License:</strong> {"MIT"}
-          </p>
-          <p>
-            <strong>Version(s):</strong> {"3.1.0"}
-          </p>
-          <p>
-            <strong>Description:</strong> {"Toggle the CLI cursor"}
-          </p>
-          <p>
-            <strong>Author:</strong> {"Sindre Sorhus"}
-          </p>
-          <p>
-            <strong>Homepage:</strong>{" "}
-            <a
-              href={"https://github.com/sindresorhus/cli-cursor#readme"}
-              target="_blank"
-              rel="noopener noreferrer">
-              Link
-            </a>
-          </p>
-          <details>
-            <summary>Full License Text</summary>
-            <pre className="license-text">
-              {
-                'MIT License\n\nCopyright (c) Sindre Sorhus <sindresorhus@gmail.com> (sindresorhus.com)\n\nPermission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the "Software"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.\n'
-              }
-            </pre>
-          </details>
-        </div>
-
-        <hr />
-
-        <div className="license-entry">
-          <h3>{"cli-spinners"}</h3>
-          <p>
-            <strong>License:</strong> {"MIT"}
-          </p>
-          <p>
-            <strong>Version(s):</strong> {"2.9.2"}
-          </p>
-          <p>
-            <strong>Description:</strong> {"Spinners for use in the terminal"}
-          </p>
-          <p>
-            <strong>Author:</strong> {"Sindre Sorhus"}
-          </p>
-          <p>
-            <strong>Homepage:</strong>{" "}
-            <a
-              href={"https://github.com/sindresorhus/cli-spinners#readme"}
-              target="_blank"
-              rel="noopener noreferrer">
-              Link
-            </a>
-          </p>
-          <details>
-            <summary>Full License Text</summary>
-            <pre className="license-text">
-              {
-                'MIT License\n\nCopyright (c) Sindre Sorhus <sindresorhus@gmail.com> (https://sindresorhus.com)\n\nPermission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the "Software"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.\n'
-              }
-            </pre>
-          </details>
-        </div>
-
-        <hr />
-
-        <div className="license-entry">
           <h3>{"clone"}</h3>
           <p>
             <strong>License:</strong> {"MIT"}
           </p>
           <p>
-            <strong>Version(s):</strong> {"1.0.4, 2.1.2"}
+            <strong>Version(s):</strong> {"2.1.2"}
           </p>
           <p>
             <strong>Description:</strong> {"deep cloning of objects and arrays"}
@@ -11333,42 +11395,6 @@ const ThirdPartyLicenses = () => {
         <hr />
 
         <div className="license-entry">
-          <h3>{"defaults"}</h3>
-          <p>
-            <strong>License:</strong> {"MIT"}
-          </p>
-          <p>
-            <strong>Version(s):</strong> {"1.0.4"}
-          </p>
-          <p>
-            <strong>Description:</strong>{" "}
-            {"merge single level defaults over a config object"}
-          </p>
-          <p>
-            <strong>Author:</strong> {"Elijah Insua"}
-          </p>
-          <p>
-            <strong>Homepage:</strong>{" "}
-            <a
-              href={"https://github.com/sindresorhus/node-defaults#readme"}
-              target="_blank"
-              rel="noopener noreferrer">
-              Link
-            </a>
-          </p>
-          <details>
-            <summary>Full License Text</summary>
-            <pre className="license-text">
-              {
-                'The MIT License (MIT)\n\nCopyright (c) 2022 Sindre Sorhus\nCopyright (c) 2015 Elijah Insua\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the "Software"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in\nall copies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN\nTHE SOFTWARE.\n'
-              }
-            </pre>
-          </details>
-        </div>
-
-        <hr />
-
-        <div className="license-entry">
           <h3>{"defer-to-connect"}</h3>
           <p>
             <strong>License:</strong> {"MIT"}
@@ -11619,44 +11645,6 @@ const ThirdPartyLicenses = () => {
           <p className="warning">
             ⚠️ <em>No license text available for this package.</em>
           </p>
-        </div>
-
-        <hr />
-
-        <div className="license-entry">
-          <h3>{"end-of-stream"}</h3>
-          <p>
-            <strong>License:</strong> {"MIT"}
-          </p>
-          <p>
-            <strong>Version(s):</strong> {"1.4.5"}
-          </p>
-          <p>
-            <strong>Description:</strong>{" "}
-            {
-              "Call a callback when a readable/writable/duplex stream has completed or failed."
-            }
-          </p>
-          <p>
-            <strong>Author:</strong> {"Mathias Buus"}
-          </p>
-          <p>
-            <strong>Homepage:</strong>{" "}
-            <a
-              href={"https://github.com/mafintosh/end-of-stream"}
-              target="_blank"
-              rel="noopener noreferrer">
-              Link
-            </a>
-          </p>
-          <details>
-            <summary>Full License Text</summary>
-            <pre className="license-text">
-              {
-                'The MIT License (MIT)\n\nCopyright (c) 2014 Mathias Buus\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the "Software"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in\nall copies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN\nTHE SOFTWARE.'
-              }
-            </pre>
-          </details>
         </div>
 
         <hr />
@@ -12089,7 +12077,7 @@ const ThirdPartyLicenses = () => {
             <strong>License:</strong> {"MIT"}
           </p>
           <p>
-            <strong>Version(s):</strong> {"4.0.0, 5.0.0"}
+            <strong>Version(s):</strong> {"4.0.0"}
           </p>
           <p>
             <strong>Description:</strong> {"Escape RegExp special characters"}
@@ -12412,44 +12400,6 @@ const ThirdPartyLicenses = () => {
         <hr />
 
         <div className="license-entry">
-          <h3>{"external-editor"}</h3>
-          <p>
-            <strong>License:</strong> {"MIT"}
-          </p>
-          <p>
-            <strong>Version(s):</strong> {"3.1.0"}
-          </p>
-          <p>
-            <strong>Description:</strong>{" "}
-            {
-              "Edit a string with the users preferred text editor using $VISUAL or $ENVIRONMENT"
-            }
-          </p>
-          <p>
-            <strong>Author:</strong> {"Kevin Gravier"}
-          </p>
-          <p>
-            <strong>Homepage:</strong>{" "}
-            <a
-              href={"https://github.com/mrkmg/node-external-editor#readme"}
-              target="_blank"
-              rel="noopener noreferrer">
-              Link
-            </a>
-          </p>
-          <details>
-            <summary>Full License Text</summary>
-            <pre className="license-text">
-              {
-                'The MIT License (MIT)\n\nCopyright (c) 2016 Kevin Gravier\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the "Software"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n'
-              }
-            </pre>
-          </details>
-        </div>
-
-        <hr />
-
-        <div className="license-entry">
           <h3>{"fast-deep-equal"}</h3>
           <p>
             <strong>License:</strong> {"MIT"}
@@ -12485,50 +12435,12 @@ const ThirdPartyLicenses = () => {
         <hr />
 
         <div className="license-entry">
-          <h3>{"fast-fifo"}</h3>
-          <p>
-            <strong>License:</strong> {"MIT"}
-          </p>
-          <p>
-            <strong>Version(s):</strong> {"1.3.2"}
-          </p>
-          <p>
-            <strong>Description:</strong>{" "}
-            {
-              "A fast fifo implementation similar to the one powering nextTick in Node.js core"
-            }
-          </p>
-          <p>
-            <strong>Author:</strong> {"Mathias Buus"}
-          </p>
-          <p>
-            <strong>Homepage:</strong>{" "}
-            <a
-              href={"https://github.com/mafintosh/fast-fifo"}
-              target="_blank"
-              rel="noopener noreferrer">
-              Link
-            </a>
-          </p>
-          <details>
-            <summary>Full License Text</summary>
-            <pre className="license-text">
-              {
-                'The MIT License (MIT)\n\nCopyright (c) 2019 Mathias Buus\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the "Software"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in\nall copies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN\nTHE SOFTWARE.\n'
-              }
-            </pre>
-          </details>
-        </div>
-
-        <hr />
-
-        <div className="license-entry">
           <h3>{"fast-glob"}</h3>
           <p>
             <strong>License:</strong> {"MIT"}
           </p>
           <p>
-            <strong>Version(s):</strong> {"3.3.2"}
+            <strong>Version(s):</strong> {"3.3.2, 3.3.3"}
           </p>
           <p>
             <strong>Description:</strong>{" "}
@@ -12673,7 +12585,7 @@ const ThirdPartyLicenses = () => {
             <strong>License:</strong> {"MIT"}
           </p>
           <p>
-            <strong>Version(s):</strong> {"0.8.1"}
+            <strong>Version(s):</strong> {"0.8.2"}
           </p>
           <p>
             <strong>Description:</strong>{" "}
@@ -12696,42 +12608,6 @@ const ThirdPartyLicenses = () => {
             <pre className="license-text">
               {
                 'MIT License\n\nCopyright (c) 2023 Arjun Barrett\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the "Software"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.'
-              }
-            </pre>
-          </details>
-        </div>
-
-        <hr />
-
-        <div className="license-entry">
-          <h3>{"figures"}</h3>
-          <p>
-            <strong>License:</strong> {"MIT"}
-          </p>
-          <p>
-            <strong>Version(s):</strong> {"5.0.0"}
-          </p>
-          <p>
-            <strong>Description:</strong>{" "}
-            {"Unicode symbols with fallbacks for older terminals"}
-          </p>
-          <p>
-            <strong>Author:</strong> {"Sindre Sorhus"}
-          </p>
-          <p>
-            <strong>Homepage:</strong>{" "}
-            <a
-              href={"https://github.com/sindresorhus/figures#readme"}
-              target="_blank"
-              rel="noopener noreferrer">
-              Link
-            </a>
-          </p>
-          <details>
-            <summary>Full License Text</summary>
-            <pre className="license-text">
-              {
-                'MIT License\n\nCopyright (c) Sindre Sorhus <sindresorhus@gmail.com> (https://sindresorhus.com)\n\nPermission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the "Software"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.\n'
               }
             </pre>
           </details>
@@ -12930,7 +12806,7 @@ const ThirdPartyLicenses = () => {
             <strong>License:</strong> {"MIT"}
           </p>
           <p>
-            <strong>Version(s):</strong> {"2.1.4"}
+            <strong>Version(s):</strong> {"2.1.4, 4.1.0"}
           </p>
           <p>
             <strong>Description:</strong>{" "}
@@ -12953,42 +12829,6 @@ const ThirdPartyLicenses = () => {
             <pre className="license-text">
               {
                 'The MIT License (MIT)\n\nCopyright (c) 2021-present Nick K.\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the "Software"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n'
-              }
-            </pre>
-          </details>
-        </div>
-
-        <hr />
-
-        <div className="license-entry">
-          <h3>{"fs-constants"}</h3>
-          <p>
-            <strong>License:</strong> {"MIT"}
-          </p>
-          <p>
-            <strong>Version(s):</strong> {"1.0.0"}
-          </p>
-          <p>
-            <strong>Description:</strong>{" "}
-            {"Require constants across node and the browser"}
-          </p>
-          <p>
-            <strong>Author:</strong> {"Mathias Buus"}
-          </p>
-          <p>
-            <strong>Homepage:</strong>{" "}
-            <a
-              href={"https://github.com/mafintosh/fs-constants"}
-              target="_blank"
-              rel="noopener noreferrer">
-              Link
-            </a>
-          </p>
-          <details>
-            <summary>Full License Text</summary>
-            <pre className="license-text">
-              {
-                'The MIT License (MIT)\n\nCopyright (c) 2018 Mathias Buus\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the "Software"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in\nall copies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN\nTHE SOFTWARE.\n'
               }
             </pre>
           </details>
@@ -13297,7 +13137,7 @@ const ThirdPartyLicenses = () => {
             <strong>License:</strong> {"MIT"}
           </p>
           <p>
-            <strong>Version(s):</strong> {"7.0.0"}
+            <strong>Version(s):</strong> {"7.1.0"}
           </p>
           <p>
             <strong>Description:</strong> {"Get an available port"}
@@ -13368,11 +13208,11 @@ const ThirdPartyLicenses = () => {
             <strong>License:</strong> {"MIT"}
           </p>
           <p>
-            <strong>Version(s):</strong> {"6.0.1"}
+            <strong>Version(s):</strong> {"6.0.1, 9.0.1"}
           </p>
           <p>
             <strong>Description:</strong>{" "}
-            {"Get a stream as a string, buffer, or array"}
+            {"Get a stream as a string, Buffer, ArrayBuffer or array"}
           </p>
           <p>
             <strong>Author:</strong> {"Sindre Sorhus"}
@@ -13431,42 +13271,6 @@ const ThirdPartyLicenses = () => {
             <pre className="license-text">
               {
                 'MIT License\n\nCopyright (c) 2021 Inspect JS\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the "Software"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n'
-              }
-            </pre>
-          </details>
-        </div>
-
-        <hr />
-
-        <div className="license-entry">
-          <h3>{"github-from-package"}</h3>
-          <p>
-            <strong>License:</strong> {"MIT"}
-          </p>
-          <p>
-            <strong>Version(s):</strong> {"0.0.0"}
-          </p>
-          <p>
-            <strong>Description:</strong>{" "}
-            {"return the github url from a package.json file"}
-          </p>
-          <p>
-            <strong>Author:</strong> {"James Halliday"}
-          </p>
-          <p>
-            <strong>Homepage:</strong>{" "}
-            <a
-              href={"https://github.com/substack/github-from-package"}
-              target="_blank"
-              rel="noopener noreferrer">
-              Link
-            </a>
-          </p>
-          <details>
-            <summary>Full License Text</summary>
-            <pre className="license-text">
-              {
-                'This software is released under the MIT license:\n\nPermission is hereby granted, free of charge, to any person obtaining a copy of\nthis software and associated documentation files (the "Software"), to deal in\nthe Software without restriction, including without limitation the rights to\nuse, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of\nthe Software, and to permit persons to whom the Software is furnished to do so,\nsubject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS\nFOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR\nCOPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER\nIN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN\nCONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.\n'
               }
             </pre>
           </details>
@@ -13625,7 +13429,7 @@ const ThirdPartyLicenses = () => {
             <strong>License:</strong> {"MIT"}
           </p>
           <p>
-            <strong>Version(s):</strong> {"12.6.1, 13.0.0"}
+            <strong>Version(s):</strong> {"13.0.0, 14.4.6"}
           </p>
           <p>
             <strong>Description:</strong>{" "}
@@ -14128,7 +13932,7 @@ const ThirdPartyLicenses = () => {
             <strong>License:</strong> {"MIT"}
           </p>
           <p>
-            <strong>Version(s):</strong> {"0.4.24, 0.6.3"}
+            <strong>Version(s):</strong> {"0.6.3, 0.7.0"}
           </p>
           <p>
             <strong>Description:</strong>{" "}
@@ -14140,7 +13944,7 @@ const ThirdPartyLicenses = () => {
           <p>
             <strong>Homepage:</strong>{" "}
             <a
-              href={"https://github.com/ashtuchkin/iconv-lite"}
+              href={"https://github.com/pillarjs/iconv-lite"}
               target="_blank"
               rel="noopener noreferrer">
               Link
@@ -14164,7 +13968,7 @@ const ThirdPartyLicenses = () => {
             <strong>License:</strong> {"MIT"}
           </p>
           <p>
-            <strong>Version(s):</strong> {"5.2.4, 5.3.2"}
+            <strong>Version(s):</strong> {"5.3.2, 7.0.3"}
           </p>
           <p>
             <strong>Description:</strong>{" "}
@@ -14361,7 +14165,7 @@ const ThirdPartyLicenses = () => {
             <strong>License:</strong> {"MIT"}
           </p>
           <p>
-            <strong>Version(s):</strong> {"9.2.12"}
+            <strong>Version(s):</strong> {"12.5.0"}
           </p>
           <p>
             <strong>Description:</strong>{" "}
@@ -14374,7 +14178,7 @@ const ThirdPartyLicenses = () => {
             <strong>Homepage:</strong>{" "}
             <a
               href={
-                "https://github.com/SBoudrias/Inquirer.js/blob/master/packages/inquirer/README.md"
+                "https://github.com/SBoudrias/Inquirer.js/blob/main/packages/inquirer/README.md"
               }
               target="_blank"
               rel="noopener noreferrer">
@@ -14385,7 +14189,7 @@ const ThirdPartyLicenses = () => {
             <summary>Full License Text</summary>
             <pre className="license-text">
               {
-                'Copyright (c) 2023 Simon Boudrias\n\nPermission is hereby granted, free of charge, to any person\nobtaining a copy of this software and associated documentation\nfiles (the "Software"), to deal in the Software without\nrestriction, including without limitation the rights to use,\ncopy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the\nSoftware is furnished to do so, subject to the following\nconditions:\n\nThe above copyright notice and this permission notice shall be\nincluded in all copies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,\nEXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES\nOF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND\nNONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT\nHOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,\nWHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING\nFROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR\nOTHER DEALINGS IN THE SOFTWARE.\n'
+                'Copyright (c) 2025 Simon Boudrias\n\nPermission is hereby granted, free of charge, to any person\nobtaining a copy of this software and associated documentation\nfiles (the "Software"), to deal in the Software without\nrestriction, including without limitation the rights to use,\ncopy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the\nSoftware is furnished to do so, subject to the following\nconditions:\n\nThe above copyright notice and this permission notice shall be\nincluded in all copies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,\nEXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES\nOF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND\nNONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT\nHOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,\nWHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING\nFROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR\nOTHER DEALINGS IN THE SOFTWARE.\n'
               }
             </pre>
           </details>
@@ -15023,42 +14827,6 @@ const ThirdPartyLicenses = () => {
         <hr />
 
         <div className="license-entry">
-          <h3>{"is-interactive"}</h3>
-          <p>
-            <strong>License:</strong> {"MIT"}
-          </p>
-          <p>
-            <strong>Version(s):</strong> {"1.0.0"}
-          </p>
-          <p>
-            <strong>Description:</strong>{" "}
-            {"Check if stdout or stderr is interactive"}
-          </p>
-          <p>
-            <strong>Author:</strong> {"Sindre Sorhus"}
-          </p>
-          <p>
-            <strong>Homepage:</strong>{" "}
-            <a
-              href={"https://github.com/sindresorhus/is-interactive#readme"}
-              target="_blank"
-              rel="noopener noreferrer">
-              Link
-            </a>
-          </p>
-          <details>
-            <summary>Full License Text</summary>
-            <pre className="license-text">
-              {
-                'MIT License\n\nCopyright (c) Sindre Sorhus <sindresorhus@gmail.com> (sindresorhus.com)\n\nPermission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the "Software"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.\n'
-              }
-            </pre>
-          </details>
-        </div>
-
-        <hr />
-
-        <div className="license-entry">
           <h3>{"is-map"}</h3>
           <p>
             <strong>License:</strong> {"MIT"}
@@ -15395,7 +15163,7 @@ const ThirdPartyLicenses = () => {
             <strong>License:</strong> {"MIT"}
           </p>
           <p>
-            <strong>Version(s):</strong> {"2.0.1, 3.0.0"}
+            <strong>Version(s):</strong> {"2.0.1, 3.0.0, 4.0.1"}
           </p>
           <p>
             <strong>Description:</strong>{" "}
@@ -15530,44 +15298,6 @@ const ThirdPartyLicenses = () => {
             <pre className="license-text">
               {
                 'The MIT License (MIT)\n\nCopyright (c) 2015 Jordan Harband\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the "Software"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n\n'
-              }
-            </pre>
-          </details>
-        </div>
-
-        <hr />
-
-        <div className="license-entry">
-          <h3>{"is-unicode-supported"}</h3>
-          <p>
-            <strong>License:</strong> {"MIT"}
-          </p>
-          <p>
-            <strong>Version(s):</strong> {"0.1.0, 1.3.0"}
-          </p>
-          <p>
-            <strong>Description:</strong>{" "}
-            {"Detect whether the terminal supports Unicode"}
-          </p>
-          <p>
-            <strong>Author:</strong> {"Sindre Sorhus"}
-          </p>
-          <p>
-            <strong>Homepage:</strong>{" "}
-            <a
-              href={
-                "https://github.com/sindresorhus/is-unicode-supported#readme"
-              }
-              target="_blank"
-              rel="noopener noreferrer">
-              Link
-            </a>
-          </p>
-          <details>
-            <summary>Full License Text</summary>
-            <pre className="license-text">
-              {
-                'MIT License\n\nCopyright (c) Sindre Sorhus <sindresorhus@gmail.com> (https://sindresorhus.com)\n\nPermission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the "Software"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.\n'
               }
             </pre>
           </details>
@@ -16032,7 +15762,7 @@ const ThirdPartyLicenses = () => {
             <strong>License:</strong> {"MIT"}
           </p>
           <p>
-            <strong>Version(s):</strong> {"2.9.2"}
+            <strong>Version(s):</strong> {"3.1.1"}
           </p>
           <p>
             <strong>Description:</strong>{" "}
@@ -16230,6 +15960,42 @@ const ThirdPartyLicenses = () => {
           <p className="warning">
             ⚠️ <em>No license text available for this package.</em>
           </p>
+        </div>
+
+        <hr />
+
+        <div className="license-entry">
+          <h3>{"ky"}</h3>
+          <p>
+            <strong>License:</strong> {"MIT"}
+          </p>
+          <p>
+            <strong>Version(s):</strong> {"1.14.0"}
+          </p>
+          <p>
+            <strong>Description:</strong>{" "}
+            {"Tiny and elegant HTTP client based on the Fetch API"}
+          </p>
+          <p>
+            <strong>Author:</strong> {"Sindre Sorhus"}
+          </p>
+          <p>
+            <strong>Homepage:</strong>{" "}
+            <a
+              href={"https://github.com/sindresorhus/ky#readme"}
+              target="_blank"
+              rel="noopener noreferrer">
+              Link
+            </a>
+          </p>
+          <details>
+            <summary>Full License Text</summary>
+            <pre className="license-text">
+              {
+                'MIT License\n\nCopyright (c) Sindre Sorhus <sindresorhus@gmail.com> (https://sindresorhus.com)\n\nPermission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the "Software"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.\n'
+              }
+            </pre>
+          </details>
         </div>
 
         <hr />
@@ -16602,42 +16368,6 @@ const ThirdPartyLicenses = () => {
             <pre className="license-text">
               {
                 'Copyright jQuery Foundation and other contributors <https://jquery.org/>\n\nBased on Underscore.js, copyright Jeremy Ashkenas,\nDocumentCloud and Investigative Reporters & Editors <http://underscorejs.org/>\n\nThis software consists of voluntary contributions made by many\nindividuals. For exact contribution history, see the revision history\navailable at https://github.com/lodash/lodash\n\nThe following license applies to all parts of this software except as\ndocumented below:\n\n====\n\nPermission is hereby granted, free of charge, to any person obtaining\na copy of this software and associated documentation files (the\n"Software"), to deal in the Software without restriction, including\nwithout limitation the rights to use, copy, modify, merge, publish,\ndistribute, sublicense, and/or sell copies of the Software, and to\npermit persons to whom the Software is furnished to do so, subject to\nthe following conditions:\n\nThe above copyright notice and this permission notice shall be\nincluded in all copies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,\nEXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF\nMERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND\nNONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE\nLIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION\nOF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION\nWITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.\n\n====\n\nCopyright and related rights for sample code are waived via CC0. Sample\ncode is defined as all source code displayed within the prose of the\ndocumentation.\n\nCC0: http://creativecommons.org/publicdomain/zero/1.0/\n\n====\n\nFiles located in the node_modules and vendor directories are externally\nmaintained libraries used by this software which have their own\nlicenses; we recommend you read them, as their terms may differ from the\nterms above.\n'
-              }
-            </pre>
-          </details>
-        </div>
-
-        <hr />
-
-        <div className="license-entry">
-          <h3>{"log-symbols"}</h3>
-          <p>
-            <strong>License:</strong> {"MIT"}
-          </p>
-          <p>
-            <strong>Version(s):</strong> {"4.1.0"}
-          </p>
-          <p>
-            <strong>Description:</strong>{" "}
-            {"Colored symbols for various log levels. Example: `✔︎ Success`"}
-          </p>
-          <p>
-            <strong>Author:</strong> {"Sindre Sorhus"}
-          </p>
-          <p>
-            <strong>Homepage:</strong>{" "}
-            <a
-              href={"https://github.com/sindresorhus/log-symbols#readme"}
-              target="_blank"
-              rel="noopener noreferrer">
-              Link
-            </a>
-          </p>
-          <details>
-            <summary>Full License Text</summary>
-            <pre className="license-text">
-              {
-                'MIT License\n\nCopyright (c) Sindre Sorhus <sindresorhus@gmail.com> (https://sindresorhus.com)\n\nPermission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the "Software"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.\n'
               }
             </pre>
           </details>
@@ -17076,41 +16806,6 @@ const ThirdPartyLicenses = () => {
         <hr />
 
         <div className="license-entry">
-          <h3>{"mkdirp-classic"}</h3>
-          <p>
-            <strong>License:</strong> {"MIT"}
-          </p>
-          <p>
-            <strong>Version(s):</strong> {"0.5.3"}
-          </p>
-          <p>
-            <strong>Description:</strong> {"Mirror of mkdirp 0.5.2"}
-          </p>
-          <p>
-            <strong>Author:</strong> {"Mathias Buus"}
-          </p>
-          <p>
-            <strong>Homepage:</strong>{" "}
-            <a
-              href={"https://github.com/mafintosh/mkdirp-classic"}
-              target="_blank"
-              rel="noopener noreferrer">
-              Link
-            </a>
-          </p>
-          <details>
-            <summary>Full License Text</summary>
-            <pre className="license-text">
-              {
-                'The MIT License (MIT)\n\nCopyright (c) 2020 James Halliday (mail@substack.net) and Mathias Buus\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the "Software"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in\nall copies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN\nTHE SOFTWARE.\n'
-              }
-            </pre>
-          </details>
-        </div>
-
-        <hr />
-
-        <div className="license-entry">
           <h3>{"mnemonic-id"}</h3>
           <p>
             <strong>License:</strong> {"MIT"}
@@ -17325,44 +17020,6 @@ const ThirdPartyLicenses = () => {
         <hr />
 
         <div className="license-entry">
-          <h3>{"napi-build-utils"}</h3>
-          <p>
-            <strong>License:</strong> {"MIT"}
-          </p>
-          <p>
-            <strong>Version(s):</strong> {"2.0.0"}
-          </p>
-          <p>
-            <strong>Description:</strong>{" "}
-            {
-              "A set of utilities to assist developers of tools that build N-API native add-ons"
-            }
-          </p>
-          <p>
-            <strong>Author:</strong> {"Jim Schlight"}
-          </p>
-          <p>
-            <strong>Homepage:</strong>{" "}
-            <a
-              href={"https://github.com/inspiredware/napi-build-utils#readme"}
-              target="_blank"
-              rel="noopener noreferrer">
-              Link
-            </a>
-          </p>
-          <details>
-            <summary>Full License Text</summary>
-            <pre className="license-text">
-              {
-                'MIT License\n\nCopyright (c) 2018 inspiredware\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the "Software"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n'
-              }
-            </pre>
-          </details>
-        </div>
-
-        <hr />
-
-        <div className="license-entry">
           <h3>{"natural-compare"}</h3>
           <p>
             <strong>License:</strong> {"MIT"}
@@ -17427,48 +17084,12 @@ const ThirdPartyLicenses = () => {
         <hr />
 
         <div className="license-entry">
-          <h3>{"node-abi"}</h3>
-          <p>
-            <strong>License:</strong> {"MIT"}
-          </p>
-          <p>
-            <strong>Version(s):</strong> {"3.85.0"}
-          </p>
-          <p>
-            <strong>Description:</strong>{" "}
-            {"Get the Node ABI for a given target and runtime, and vice versa."}
-          </p>
-          <p>
-            <strong>Author:</strong> {"Lukas Geiger"}
-          </p>
-          <p>
-            <strong>Homepage:</strong>{" "}
-            <a
-              href={"https://github.com/electron/node-abi#readme"}
-              target="_blank"
-              rel="noopener noreferrer">
-              Link
-            </a>
-          </p>
-          <details>
-            <summary>Full License Text</summary>
-            <pre className="license-text">
-              {
-                'MIT License\n\nCopyright (c) 2016 Lukas Geiger\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the "Software"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n'
-              }
-            </pre>
-          </details>
-        </div>
-
-        <hr />
-
-        <div className="license-entry">
           <h3>{"node-addon-api"}</h3>
           <p>
             <strong>License:</strong> {"MIT"}
           </p>
           <p>
-            <strong>Version(s):</strong> {"4.3.0, 6.1.0, 7.1.1"}
+            <strong>Version(s):</strong> {"4.3.0, 7.1.1"}
           </p>
           <p>
             <strong>Description:</strong> {"Node.js API (Node-API)"}
@@ -17533,7 +17154,7 @@ const ThirdPartyLicenses = () => {
             <strong>License:</strong> {"MIT"}
           </p>
           <p>
-            <strong>Version(s):</strong> {"3.0.0"}
+            <strong>Version(s):</strong> {"3.1.1"}
           </p>
           <p>
             <strong>Description:</strong>{" "}
@@ -18073,41 +17694,6 @@ const ThirdPartyLicenses = () => {
         <hr />
 
         <div className="license-entry">
-          <h3>{"ora"}</h3>
-          <p>
-            <strong>License:</strong> {"MIT"}
-          </p>
-          <p>
-            <strong>Version(s):</strong> {"5.4.1"}
-          </p>
-          <p>
-            <strong>Description:</strong> {"Elegant terminal spinner"}
-          </p>
-          <p>
-            <strong>Author:</strong> {"Sindre Sorhus"}
-          </p>
-          <p>
-            <strong>Homepage:</strong>{" "}
-            <a
-              href={"https://github.com/sindresorhus/ora#readme"}
-              target="_blank"
-              rel="noopener noreferrer">
-              Link
-            </a>
-          </p>
-          <details>
-            <summary>Full License Text</summary>
-            <pre className="license-text">
-              {
-                'MIT License\n\nCopyright (c) Sindre Sorhus <sindresorhus@gmail.com> (https://sindresorhus.com)\n\nPermission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the "Software"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.\n'
-              }
-            </pre>
-          </details>
-        </div>
-
-        <hr />
-
-        <div className="license-entry">
           <h3>{"ordered-binary"}</h3>
           <p>
             <strong>License:</strong> {"MIT"}
@@ -18138,41 +17724,6 @@ const ThirdPartyLicenses = () => {
             <pre className="license-text">
               {
                 'MIT License\n\nCopyright (c) 2018 Kris Zyp\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the "Software"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n'
-              }
-            </pre>
-          </details>
-        </div>
-
-        <hr />
-
-        <div className="license-entry">
-          <h3>{"os-tmpdir"}</h3>
-          <p>
-            <strong>License:</strong> {"MIT"}
-          </p>
-          <p>
-            <strong>Version(s):</strong> {"1.0.2"}
-          </p>
-          <p>
-            <strong>Description:</strong> {"Node.js os.tmpdir() ponyfill"}
-          </p>
-          <p>
-            <strong>Author:</strong> {"Sindre Sorhus"}
-          </p>
-          <p>
-            <strong>Homepage:</strong>{" "}
-            <a
-              href={"https://github.com/sindresorhus/os-tmpdir#readme"}
-              target="_blank"
-              rel="noopener noreferrer">
-              Link
-            </a>
-          </p>
-          <details>
-            <summary>Full License Text</summary>
-            <pre className="license-text">
-              {
-                'The MIT License (MIT)\n\nCopyright (c) Sindre Sorhus <sindresorhus@gmail.com> (sindresorhus.com)\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the "Software"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in\nall copies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN\nTHE SOFTWARE.\n'
               }
             </pre>
           </details>
@@ -18224,7 +17775,7 @@ const ThirdPartyLicenses = () => {
             <strong>License:</strong> {"MIT"}
           </p>
           <p>
-            <strong>Version(s):</strong> {"3.0.0"}
+            <strong>Version(s):</strong> {"3.0.0, 4.0.1"}
           </p>
           <p>
             <strong>Description:</strong>{" "}
@@ -18336,7 +17887,7 @@ const ThirdPartyLicenses = () => {
             <strong>License:</strong> {"MIT"}
           </p>
           <p>
-            <strong>Version(s):</strong> {"8.1.1"}
+            <strong>Version(s):</strong> {"10.0.1"}
           </p>
           <p>
             <strong>Description:</strong>{" "}
@@ -18801,7 +18352,7 @@ const ThirdPartyLicenses = () => {
             <strong>License:</strong> {"MIT"}
           </p>
           <p>
-            <strong>Version(s):</strong> {"0.89.3"}
+            <strong>Version(s):</strong> {"0.90.5"}
           </p>
           <p>
             <strong>Description:</strong> {"The Plasmo Framework CLI"}
@@ -19081,44 +18632,6 @@ const ThirdPartyLicenses = () => {
         <hr />
 
         <div className="license-entry">
-          <h3>{"prebuild-install"}</h3>
-          <p>
-            <strong>License:</strong> {"MIT"}
-          </p>
-          <p>
-            <strong>Version(s):</strong> {"7.1.3"}
-          </p>
-          <p>
-            <strong>Description:</strong>{" "}
-            {
-              "A command line tool to easily install prebuilt binaries for multiple version of node/iojs on a specific platform"
-            }
-          </p>
-          <p>
-            <strong>Author:</strong> {"Mathias Buus"}
-          </p>
-          <p>
-            <strong>Homepage:</strong>{" "}
-            <a
-              href={"https://github.com/prebuild/prebuild-install"}
-              target="_blank"
-              rel="noopener noreferrer">
-              Link
-            </a>
-          </p>
-          <details>
-            <summary>Full License Text</summary>
-            <pre className="license-text">
-              {
-                'The MIT License (MIT)\n\nCopyright (c) 2015 Mathias Buus\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the "Software"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in\nall copies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN\nTHE SOFTWARE.\n'
-              }
-            </pre>
-          </details>
-        </div>
-
-        <hr />
-
-        <div className="license-entry">
           <h3>{"prelude-ls"}</h3>
           <p>
             <strong>License:</strong> {"MIT"}
@@ -19282,44 +18795,6 @@ const ThirdPartyLicenses = () => {
           <p className="warning">
             ⚠️ <em>No license text available for this package.</em>
           </p>
-        </div>
-
-        <hr />
-
-        <div className="license-entry">
-          <h3>{"pump"}</h3>
-          <p>
-            <strong>License:</strong> {"MIT"}
-          </p>
-          <p>
-            <strong>Version(s):</strong> {"3.0.3"}
-          </p>
-          <p>
-            <strong>Description:</strong>{" "}
-            {
-              "pipe streams together and close all of them if one of them closes"
-            }
-          </p>
-          <p>
-            <strong>Author:</strong> {"Mathias Buus Madsen"}
-          </p>
-          <p>
-            <strong>Homepage:</strong>{" "}
-            <a
-              href={"https://github.com/mafintosh/pump#readme"}
-              target="_blank"
-              rel="noopener noreferrer">
-              Link
-            </a>
-          </p>
-          <details>
-            <summary>Full License Text</summary>
-            <pre className="license-text">
-              {
-                'The MIT License (MIT)\n\nCopyright (c) 2014 Mathias Buus\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the "Software"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in\nall copies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN\nTHE SOFTWARE.'
-              }
-            </pre>
-          </details>
         </div>
 
         <hr />
@@ -19570,7 +19045,7 @@ const ThirdPartyLicenses = () => {
             <strong>License:</strong> {"MIT"}
           </p>
           <p>
-            <strong>Version(s):</strong> {"2.3.8, 3.6.2"}
+            <strong>Version(s):</strong> {"2.3.8"}
           </p>
           <p>
             <strong>Description:</strong>{" "}
@@ -19956,42 +19431,6 @@ const ThirdPartyLicenses = () => {
             <pre className="license-text">
               {
                 'MIT License\n\nCopyright (c) Sindre Sorhus <sindresorhus@gmail.com> (https://sindresorhus.com)\nCopyright (c) Luke Childs <lukechilds123@gmail.com> (https://lukechilds.co.uk)\n\nPermission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the "Software"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.\n'
-              }
-            </pre>
-          </details>
-        </div>
-
-        <hr />
-
-        <div className="license-entry">
-          <h3>{"restore-cursor"}</h3>
-          <p>
-            <strong>License:</strong> {"MIT"}
-          </p>
-          <p>
-            <strong>Version(s):</strong> {"3.1.0"}
-          </p>
-          <p>
-            <strong>Description:</strong>{" "}
-            {"Gracefully restore the CLI cursor on exit"}
-          </p>
-          <p>
-            <strong>Author:</strong> {"Sindre Sorhus"}
-          </p>
-          <p>
-            <strong>Homepage:</strong>{" "}
-            <a
-              href={"https://github.com/sindresorhus/restore-cursor#readme"}
-              target="_blank"
-              rel="noopener noreferrer">
-              Link
-            </a>
-          </p>
-          <details>
-            <summary>Full License Text</summary>
-            <pre className="license-text">
-              {
-                'MIT License\n\nCopyright (c) Sindre Sorhus <sindresorhus@gmail.com> (sindresorhus.com)\n\nPermission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the "Software"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.\n'
               }
             </pre>
           </details>
@@ -20754,80 +20193,6 @@ const ThirdPartyLicenses = () => {
         <hr />
 
         <div className="license-entry">
-          <h3>{"simple-concat"}</h3>
-          <p>
-            <strong>License:</strong> {"MIT"}
-          </p>
-          <p>
-            <strong>Version(s):</strong> {"1.0.1"}
-          </p>
-          <p>
-            <strong>Description:</strong>{" "}
-            {"Super-minimalist version of `concat-stream`. Less than 15 lines!"}
-          </p>
-          <p>
-            <strong>Author:</strong> {"Feross Aboukhadijeh"}
-          </p>
-          <p>
-            <strong>Homepage:</strong>{" "}
-            <a
-              href={"https://github.com/feross/simple-concat"}
-              target="_blank"
-              rel="noopener noreferrer">
-              Link
-            </a>
-          </p>
-          <details>
-            <summary>Full License Text</summary>
-            <pre className="license-text">
-              {
-                'The MIT License (MIT)\n\nCopyright (c) Feross Aboukhadijeh\n\nPermission is hereby granted, free of charge, to any person obtaining a copy of\nthis software and associated documentation files (the "Software"), to deal in\nthe Software without restriction, including without limitation the rights to\nuse, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of\nthe Software, and to permit persons to whom the Software is furnished to do so,\nsubject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS\nFOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR\nCOPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER\nIN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN\nCONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.\n'
-              }
-            </pre>
-          </details>
-        </div>
-
-        <hr />
-
-        <div className="license-entry">
-          <h3>{"simple-get"}</h3>
-          <p>
-            <strong>License:</strong> {"MIT"}
-          </p>
-          <p>
-            <strong>Version(s):</strong> {"4.0.1"}
-          </p>
-          <p>
-            <strong>Description:</strong>{" "}
-            {
-              "Simplest way to make http get requests. Supports HTTPS, redirects, gzip/deflate, streams in < 100 lines."
-            }
-          </p>
-          <p>
-            <strong>Author:</strong> {"Feross Aboukhadijeh"}
-          </p>
-          <p>
-            <strong>Homepage:</strong>{" "}
-            <a
-              href={"https://github.com/feross/simple-get"}
-              target="_blank"
-              rel="noopener noreferrer">
-              Link
-            </a>
-          </p>
-          <details>
-            <summary>Full License Text</summary>
-            <pre className="license-text">
-              {
-                'The MIT License (MIT)\n\nCopyright (c) Feross Aboukhadijeh\n\nPermission is hereby granted, free of charge, to any person obtaining a copy of\nthis software and associated documentation files (the "Software"), to deal in\nthe Software without restriction, including without limitation the rights to\nuse, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of\nthe Software, and to permit persons to whom the Software is furnished to do so,\nsubject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS\nFOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR\nCOPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER\nIN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN\nCONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.\n'
-              }
-            </pre>
-          </details>
-        </div>
-
-        <hr />
-
-        <div className="license-entry">
           <h3>{"simple-swizzle"}</h3>
           <p>
             <strong>License:</strong> {"MIT"}
@@ -21040,50 +20405,12 @@ const ThirdPartyLicenses = () => {
         <hr />
 
         <div className="license-entry">
-          <h3>{"streamx"}</h3>
-          <p>
-            <strong>License:</strong> {"MIT"}
-          </p>
-          <p>
-            <strong>Version(s):</strong> {"2.23.0"}
-          </p>
-          <p>
-            <strong>Description:</strong>{" "}
-            {
-              "An iteration of the Node.js core streams with a series of improvements"
-            }
-          </p>
-          <p>
-            <strong>Author:</strong> {"Mathias Buus"}
-          </p>
-          <p>
-            <strong>Homepage:</strong>{" "}
-            <a
-              href={"https://github.com/mafintosh/streamx"}
-              target="_blank"
-              rel="noopener noreferrer">
-              Link
-            </a>
-          </p>
-          <details>
-            <summary>Full License Text</summary>
-            <pre className="license-text">
-              {
-                'The MIT License (MIT)\n\nCopyright (c) 2019 Mathias Buus\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the "Software"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in\nall copies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN\nTHE SOFTWARE.\n'
-              }
-            </pre>
-          </details>
-        </div>
-
-        <hr />
-
-        <div className="license-entry">
           <h3>{"string_decoder"}</h3>
           <p>
             <strong>License:</strong> {"MIT"}
           </p>
           <p>
-            <strong>Version(s):</strong> {"1.1.1, 1.3.0"}
+            <strong>Version(s):</strong> {"1.1.1"}
           </p>
           <p>
             <strong>Description:</strong>{" "}
@@ -21622,79 +20949,6 @@ const ThirdPartyLicenses = () => {
         <hr />
 
         <div className="license-entry">
-          <h3>{"tar-fs"}</h3>
-          <p>
-            <strong>License:</strong> {"MIT"}
-          </p>
-          <p>
-            <strong>Version(s):</strong> {"2.1.4, 3.1.1"}
-          </p>
-          <p>
-            <strong>Description:</strong> {"filesystem bindings for tar-stream"}
-          </p>
-          <p>
-            <strong>Author:</strong> {"Mathias Buus"}
-          </p>
-          <p>
-            <strong>Homepage:</strong>{" "}
-            <a
-              href={"https://github.com/mafintosh/tar-fs"}
-              target="_blank"
-              rel="noopener noreferrer">
-              Link
-            </a>
-          </p>
-          <details>
-            <summary>Full License Text</summary>
-            <pre className="license-text">
-              {
-                'The MIT License (MIT)\n\nCopyright (c) 2014 Mathias Buus\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the "Software"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in\nall copies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN\nTHE SOFTWARE.'
-              }
-            </pre>
-          </details>
-        </div>
-
-        <hr />
-
-        <div className="license-entry">
-          <h3>{"tar-stream"}</h3>
-          <p>
-            <strong>License:</strong> {"MIT"}
-          </p>
-          <p>
-            <strong>Version(s):</strong> {"2.2.0, 3.1.7"}
-          </p>
-          <p>
-            <strong>Description:</strong>{" "}
-            {
-              "tar-stream is a streaming tar parser and generator and nothing else. It operates purely using streams which means you can easily extract/parse tarballs without ever hitting the file system."
-            }
-          </p>
-          <p>
-            <strong>Author:</strong> {"Mathias Buus"}
-          </p>
-          <p>
-            <strong>Homepage:</strong>{" "}
-            <a
-              href={"https://github.com/mafintosh/tar-stream"}
-              target="_blank"
-              rel="noopener noreferrer">
-              Link
-            </a>
-          </p>
-          <details>
-            <summary>Full License Text</summary>
-            <pre className="license-text">
-              {
-                'The MIT License (MIT)\n\nCopyright (c) 2014 Mathias Buus\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the "Software"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in\nall copies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN\nTHE SOFTWARE.'
-              }
-            </pre>
-          </details>
-        </div>
-
-        <hr />
-
-        <div className="license-entry">
           <h3>{"temp-dir"}</h3>
           <p>
             <strong>License:</strong> {"MIT"}
@@ -21911,42 +21165,6 @@ const ThirdPartyLicenses = () => {
         <hr />
 
         <div className="license-entry">
-          <h3>{"tmp"}</h3>
-          <p>
-            <strong>License:</strong> {"MIT"}
-          </p>
-          <p>
-            <strong>Version(s):</strong> {"0.0.33"}
-          </p>
-          <p>
-            <strong>Description:</strong>{" "}
-            {"Temporary file and directory creator"}
-          </p>
-          <p>
-            <strong>Author:</strong> {"KARASZI István"}
-          </p>
-          <p>
-            <strong>Homepage:</strong>{" "}
-            <a
-              href={"http://github.com/raszi/node-tmp"}
-              target="_blank"
-              rel="noopener noreferrer">
-              Link
-            </a>
-          </p>
-          <details>
-            <summary>Full License Text</summary>
-            <pre className="license-text">
-              {
-                'The MIT License (MIT)\n\nCopyright (c) 2014 KARASZI István\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the "Software"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n'
-              }
-            </pre>
-          </details>
-        </div>
-
-        <hr />
-
-        <div className="license-entry">
           <h3>{"to-regex-range"}</h3>
           <p>
             <strong>License:</strong> {"MIT"}
@@ -22056,7 +21274,7 @@ const ThirdPartyLicenses = () => {
             <strong>License:</strong> {"MIT"}
           </p>
           <p>
-            <strong>Version(s):</strong> {"1.2.2"}
+            <strong>Version(s):</strong> {"2.0.0"}
           </p>
           <p>
             <strong>Description:</strong> {"Types on steroids 💊"}
@@ -22640,42 +21858,6 @@ const ThirdPartyLicenses = () => {
         <hr />
 
         <div className="license-entry">
-          <h3>{"wcwidth"}</h3>
-          <p>
-            <strong>License:</strong> {"MIT"}
-          </p>
-          <p>
-            <strong>Version(s):</strong> {"1.0.1"}
-          </p>
-          <p>
-            <strong>Description:</strong>{" "}
-            {"Port of C's wcwidth() and wcswidth()"}
-          </p>
-          <p>
-            <strong>Author:</strong> {"Tim Oxley"}
-          </p>
-          <p>
-            <strong>Homepage:</strong>{" "}
-            <a
-              href={"https://github.com/timoxley/wcwidth#readme"}
-              target="_blank"
-              rel="noopener noreferrer">
-              Link
-            </a>
-          </p>
-          <details>
-            <summary>Full License Text</summary>
-            <pre className="license-text">
-              {
-                "wcwidth.js: JavaScript Portng of Markus Kuhn's wcwidth() Implementation\n=======================================================================\n\nCopyright (C) 2012 by Jun Woong.\n\nThis package is a JavaScript porting of `wcwidth()` implementation\n[by Markus Kuhn](http://www.cl.cam.ac.uk/~mgk25/ucs/wcwidth.c).\n\nPermission is hereby granted, free of charge, to any person obtaining a copy of\nthis software and associated documentation files (the \"Software\"), to deal in\nthe Software without restriction, including without limitation the rights to\nuse, copy, modify, merge, publish, distribute, sublicense, and/or sell copies\nof the Software, and to permit persons to whom the Software is furnished to do\nso, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\n\nTHIS SOFTWARE IS PROVIDED ``AS IS'' AND ANY EXPRESS OR IMPLIED WARRANTIES,\nINCLUDING, BUT NOT LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND\nFITNESS FOR A PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE AUTHOR\nOR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL,\nEXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT LIMITED TO,\nPROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE, DATA, OR PROFITS; OR\nBUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER\nIN CONTRACT, STRICT LIABILITY, OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE)\nARISING IN ANY WAY OUT OF THE USE OF THIS SOFTWARE, EVEN IF ADVISED OF THE\nPOSSIBILITY OF SUCH DAMAGE.\n\n"
-              }
-            </pre>
-          </details>
-        </div>
-
-        <hr />
-
-        <div className="license-entry">
           <h3>{"weak-lru-cache"}</h3>
           <p>
             <strong>License:</strong> {"MIT"}
@@ -23008,6 +22190,44 @@ const ThirdPartyLicenses = () => {
             <strong>Homepage:</strong>{" "}
             <a
               href={"https://github.com/sindresorhus/yocto-queue#readme"}
+              target="_blank"
+              rel="noopener noreferrer">
+              Link
+            </a>
+          </p>
+          <details>
+            <summary>Full License Text</summary>
+            <pre className="license-text">
+              {
+                'MIT License\n\nCopyright (c) Sindre Sorhus <sindresorhus@gmail.com> (https://sindresorhus.com)\n\nPermission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the "Software"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.\n'
+              }
+            </pre>
+          </details>
+        </div>
+
+        <hr />
+
+        <div className="license-entry">
+          <h3>{"yoctocolors-cjs"}</h3>
+          <p>
+            <strong>License:</strong> {"MIT"}
+          </p>
+          <p>
+            <strong>Version(s):</strong> {"2.1.3"}
+          </p>
+          <p>
+            <strong>Description:</strong>{" "}
+            {
+              "CommonJS version - The smallest and fastest command-line coloring package on the internet"
+            }
+          </p>
+          <p>
+            <strong>Author:</strong> {"Sindre Sorhus"}
+          </p>
+          <p>
+            <strong>Homepage:</strong>{" "}
+            <a
+              href={"https://github.com/sindresorhus/yoctocolors#readme"}
               target="_blank"
               rel="noopener noreferrer">
               Link
