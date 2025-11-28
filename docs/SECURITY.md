@@ -35,6 +35,60 @@ Provide as much detail as possible, including steps to reproduce and any potenti
 - Optional AI and Perplexity integrations communicate directly from the browser to the selected provider.
 - Significant effort was taken to follow content security policy and Chrome extension best practices to limit exposure.
 
+## Development Environment vs. Built Extension
+
+This project uses the Plasmo / Parcel / esbuild toolchain during development. GitHub may report security alerts for some of these development-only dependencies.
+
+It is important to distinguish between the built extension and the development environment:
+
+### 1. The built extension (`pnpm build`)
+
+Running `pnpm build` produces a static Chrome Manifest V3 bundle in `build/chrome-mv3-prod/`. This output:
+
+- contains only static JavaScript/HTML/CSS files, plus resource files such as images and license texts
+- contains no development server and runs only in the Chrome extension runtime
+- contains small Parcel runtime loader snippets (e.g. `parcelRequire`) that resolve modules inside the bundle
+
+  - these snippets do **not** include any dev-server or build-tool functionality
+  - they do **not** include msgpackr, the CSP parser, esbuild dev server, Svelte tooling, tsup, or similar
+
+- lists all third-party licenses (including development dependencies) as plain text, which has no security effect
+
+The runtime code of the extension does not parse untrusted MessagePack, CSP headers, or untrusted HTML. Therefore, the vulnerabilities reported for msgpackr, the CSP parser, esbuild dev server, Parcel dev server, Svelte SSR, or tsup do not affect the built MV3 extension.
+
+### 2. The development environment (`pnpm dev`)
+
+When running `pnpm dev`, Plasmo starts a local development server on `localhost` to provide hot reload and fast rebuilds. Some of the vulnerabilities reported for Parcel or esbuild relate specifically to such development servers.
+
+These issues:
+
+- apply only while the developer is running `pnpm dev`,
+- affect only the local development machine,
+- and do not affect users who build or use the generated extension.
+
+Recommended precautions during development:
+
+- Use a separate browser profile when running `pnpm dev`.
+- Avoid opening untrusted websites in the same profile while the dev server is running.
+- The dev server is bound to `localhost` and cannot be accessed externally.
+
+#### Optional: Development without any dev server (`pnpm build` workflow)
+
+Developers who prefer to avoid dev-server functionality entirely can work using:
+
+```
+pnpm build
+```
+
+and manually reload the unpacked extension in Chrome. This produces the same static MV3 bundle that users receive and avoids all dev-server code paths altogether. This workflow is slightly less convenient (no hot reload), but fully eliminates the dev-server class of vulnerabilities during development.
+
+### Summary
+
+- The built MV3 extension is static, does not embed any dev-server functionality, and does not include code paths affected by the reported vulnerabilities.
+- The alerts concern tools used only during development.
+- Developers who prefer to avoid dev-server behaviour entirely can develop using repeated `pnpm build` runs.
+- We monitor upstream updates (Plasmo, Parcel, esbuild, Svelte) and upgrade when patched versions become available.
+
 ## Contact
 
 For responsible disclosure, contact: `strafanzeiger@tutamail.com` or open a private advisory. Do not report vulnerabilities via public issues.
